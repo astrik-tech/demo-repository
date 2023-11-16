@@ -1,0 +1,69 @@
+@import "./veriables.scss";
+
+body {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  outline: none;
+  color: $color-light-black !important;
+  font-family: $regulerFont !important;
+
+  .header-font{
+    font-size: 16px !important;
+    line-height: 18.8px !important;
+    font-weight: 500 !important;
+  }
+  .main-header-container {
+    // display: flex;
+    // justify-content: space-between;
+    // align-items: center;
+    // padding: 29px 50px;
+    // height: 50px;
+    display: flex;
+    justify-content: space-between;
+    padding: 29px 50px 29px 50px;
+    background-color: #222222;
+    color: $color-white;
+  }
+
+  .header-center-container{
+    display: flex;
+    gap: 25px;
+  }
+  .header-right-container{
+    border-radius: 12px;
+    background-color: $color-green;
+    color: $color-white;
+    padding: 8px 16px;
+    border: 0.5px;
+    font-size: 16px;
+  }
+
+  .layout-wrapper {
+    background-image: url(../images/dot_bg.png);
+    background-position: center;
+    background-repeat: no-repeat;
+    width: 100%;
+    height: calc(100vh - 50px);
+    background-color: $color-black;
+    color: white;
+  }
+}
+a{
+  text-decoration: none;
+  color: white;
+}
+/* Add styles for the active and hover states */
+.active-link {
+  color: green; /* Color for the active link */
+}
+
+/* Hover styles */
+.active-link:hover {
+  background-color: lightgreen; /* Background color when hovering over the active link */
+}
+
+/* Add a style for the regular (non-active) link on hover */
+.nav-link:hover {
+  background-color: lightgray; /* Background color on hover for non-active links */
+}
