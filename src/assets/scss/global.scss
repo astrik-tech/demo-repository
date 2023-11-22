@@ -8,10 +8,14 @@ body {
   color: $color-light-black !important;
   font-family: $regulerFont !important;
 
-  .header-font{
+  .header-font {
     font-size: 16px !important;
     line-height: 18.8px !important;
     font-weight: 500 !important;
+  }
+
+  .t-center{
+    text-align: center;
   }
   .main-header-container {
     // display: flex;
@@ -21,16 +25,27 @@ body {
     // height: 50px;
     display: flex;
     justify-content: space-between;
-    padding: 29px 50px 29px 50px;
+    align-items: center;
+    padding: 0px 50px;
     background-color: #222222;
     color: $color-white;
+    height: 50px;
+    .header-logo {
+      max-width: 150px;
+      width: 100%;
+    }
   }
-
-  .header-center-container{
+.responsive-header{
+  padding: 0 10px;
+  svg{
+    color: $color-white;
+  }
+}
+  .header-center-container {
     display: flex;
     gap: 25px;
   }
-  .header-right-container{
+  .header-right-container {
     border-radius: 12px;
     background-color: $color-green;
     color: $color-white;
@@ -44,26 +59,28 @@ body {
     background-position: center;
     background-repeat: no-repeat;
     width: 100%;
-    height: calc(100vh - 50px);
+    // height: calc(100vh - 50px);
     background-color: $color-black;
     color: white;
   }
+  // .main-wrapper {
+  //   padding: 123px 85px 0px 85px;
+  //   @media (max-width: 1024px) {
+  //     padding: 100px 20px 0px 20px;
+  //   }
+  // }
 }
-a{
+a {
   text-decoration: none;
   color: white;
+  @media screen and (min-width: 320px) and (max-width: 425px) {
+    color: black;
+  }
 }
-/* Add styles for the active and hover states */
+
 .active-link {
-  color: green; /* Color for the active link */
+  color: green;
 }
-
-/* Hover styles */
-.active-link:hover {
-  background-color: lightgreen; /* Background color when hovering over the active link */
-}
-
-/* Add a style for the regular (non-active) link on hover */
-.nav-link:hover {
-  background-color: lightgray; /* Background color on hover for non-active links */
+.home-link.active-link {
+  color: green;
 }

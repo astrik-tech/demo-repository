@@ -8,17 +8,12 @@ import TopBar from "./TopBar";
 const DashboardLayout = () => {
   return (
     <>
-      <div>
-        <ToastContainer style={{ padding: "5px" }} limit={1} />
-        <TopBar />
+      <ToastContainer style={{ padding: "5px" }} limit={1} />
+      <TopBar />
 
-        <div className="layout-wrapper">
-          <div className="">
-            <div className="">
-              rtr
-              <Outlet />
-            </div>
-          </div>
+      <div className="layout-wrapper">
+        <div className="">
+          <Outlet />
         </div>
       </div>
     </>

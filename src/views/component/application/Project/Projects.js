@@ -1,0 +1,149 @@
+import { Box, Divider, Typography } from "@mui/material";
+import Project1 from "../../../../assets/images/project1.png";
+import Project2 from "../../../../assets/images/project2.png";
+import Project3 from "../../../../assets/images/project3.png";
+import Project4 from "../../../../assets/images/project4.png";
+import Vector from "../../../../assets/images/Vector.png";
+import React from "react";
+import "./projects.scss";
+
+const ProjectsPage = () => {
+  return (
+    <>
+      <Box className="main-wrapper-projects">
+        <Box className="all-projects-container">
+          <Typography className="heading-projects-text">
+            All Projects
+          </Typography>
+          <p className="text-font">
+            Our portfolio showcases a range of stunning, innovative projects
+            that exemplify our creativity, expertise, and attention to detail.
+            Each project is a unique blend of thoughtful design, cutting-edge
+            technology, and flawless execution, and every one is a testament to
+            our passion for delivering exceptional results. Come see for
+            yourself what makes our work truly stand out.
+          </p>
+          <Divider style={{ backgroundColor: "white" }} />
+        </Box>
+        <Box className="projects-info-container">
+          <Box className="projects-detail-sec">
+            <Box>
+              <p className="heading-text">Instatickets</p>
+              <p className="title-text">WEB APP & MOBILE APP</p>
+              <p className="info-text">
+                Say goodbye to long queues and hello to hassle-free ticket
+                booking for movies, operas, concerts, and more. With a
+                delightful and user-friendly interface, InstaTickets brings joy
+                and excitement to your fingertips. Get ready to dive into a
+                world of entertainment with just a few taps. Fro..
+              </p>
+              <p className="info-text" style={{ paddingTop: "84.7px" }}>
+                View complete Presentation
+                <span>
+                  <img
+                    className="projects-img"
+                    style={{ marginLeft: "12.09px" }}
+                    src={Vector}
+                    alt=""
+                  />
+                </span>
+              </p>
+            </Box>
+            <Box>
+              <img className="projects-img" src={Project1} alt="" />
+            </Box>
+          </Box>
+        </Box>
+        <Box className="projects-info-container">
+          <Box className="projects-detail-sec">
+            <Box>
+              <p className="heading-text">Instatickets</p>
+              <p className="title-text">WEB APP & MOBILE APP</p>
+              <p className="info-text">
+                Say goodbye to long queues and hello to hassle-free ticket
+                booking for movies, operas, concerts, and more. With a
+                delightful and user-friendly interface, InstaTickets brings joy
+                and excitement to your fingertips. Get ready to dive into a
+                world of entertainment with just a few taps. Fro..
+              </p>
+              <p className="info-text" style={{ paddingTop: "84.7px" }}>
+                View complete Presentation
+                <span>
+                  <img
+                    className="projects-img"
+                    style={{ marginLeft: "12.09px" }}
+                    src={Vector}
+                    alt=""
+                  />
+                </span>
+              </p>
+            </Box>
+            <Box>
+              <img className="projects-img" src={Project2} alt="" />
+            </Box>
+          </Box>
+        </Box>
+        <Box className="projects-info-container">
+          <Box className="projects-detail-sec">
+            <Box>
+              <p className="heading-text">Instatickets</p>
+              <p className="title-text">WEB APP & MOBILE APP</p>
+              <p className="info-text">
+                Say goodbye to long queues and hello to hassle-free ticket
+                booking for movies, operas, concerts, and more. With a
+                delightful and user-friendly interface, InstaTickets brings joy
+                and excitement to your fingertips. Get ready to dive into a
+                world of entertainment with just a few taps. Fro..
+              </p>
+              <p className="info-text" style={{ paddingTop: "84.7px" }}>
+                View complete Presentation
+                <span>
+                  <img
+                    className="projects-img"
+                    style={{ marginLeft: "12.09px" }}
+                    src={Vector}
+                    alt=""
+                  />
+                </span>
+              </p>
+            </Box>
+            <Box>
+              <img className="projects-img" src={Project3} alt="" />
+            </Box>
+          </Box>
+        </Box>
+        <Box className="projects-info-container">
+          <Box className="projects-detail-sec">
+            <Box>
+              <p className="heading-text">Instatickets</p>
+              <p className="title-text">WEB APP & MOBILE APP</p>
+              <p className="info-text">
+                Say goodbye to long queues and hello to hassle-free ticket
+                booking for movies, operas, concerts, and more. With a
+                delightful and user-friendly interface, InstaTickets brings joy
+                and excitement to your fingertips. Get ready to dive into a
+                world of entertainment with just a few taps. Fro..
+              </p>
+              <p className="info-text" style={{ paddingTop: "84.7px" }}>
+                View complete Presentation
+                <span>
+                  <img
+                    className="projects-img"
+                    style={{ marginLeft: "12.09px" }}
+                    src={Vector}
+                    alt=""
+                  />
+                </span>
+              </p>
+            </Box>
+            <Box>
+              <img className="projects-img" src={Project4} alt="" />
+            </Box>
+          </Box>
+        </Box>
+      </Box>
+    </>
+  );
+};
+
+export default ProjectsPage;

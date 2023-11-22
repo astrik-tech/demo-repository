@@ -4,8 +4,9 @@ import { Navigate } from "react-router-dom";
 // LAYOUT
 import MainLayout from "../src/layouts/MainLayout";
 
-import DashboardPage from "./views/pages/application/Dashboard";
-import ProjectsPage from "./views/pages/application/Projects";
+import HomeView from "./views/pages/application/Home";
+import ProjectsView from "./views/pages/application/Projects";
+import AboutView from "./views/pages/application/About";
 
 // USER ROUTES
 export const adminRoutes = [
@@ -13,16 +14,19 @@ export const adminRoutes = [
     path: "/",
     element: <MainLayout />,
     children: [
-      { path: "/", element: <Navigate to="/" /> },
       {
         path: "/",
-        element: <DashboardPage />,
+        element: <HomeView />,
       },
       {
         path: "/project",
-        element: <ProjectsPage />,
+        element: <ProjectsView />,
       },
-      { path: "*", element: <Navigate to="/dashboard" /> },
+      {
+        path: "/about",
+        element: <AboutView />,
+      },
+      { path: "*", element: <Navigate to="/" /> },
     ],
   },
 ];
