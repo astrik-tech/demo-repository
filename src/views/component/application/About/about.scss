@@ -1,0 +1,104 @@
+@import "../../../../assets/scss/veriables.scss";
+
+.main-wrapper-about {
+  padding: 98px 156px 0px 156px;
+  @media (max-width: 1024px) {
+    padding: 30px 58px 0px 58px;
+  }
+  @media screen and (min-width: 320px) and (max-width: 425px) {
+    padding: 24px 34px 0px 34px;
+  }
+  .heading-about-text {
+    font-size: 36px;
+    font-weight: 500;
+    color: #f0f0dc;
+    word-wrap: break-word;
+    font-family: $dmSansFont;
+  }
+  .text-font {
+    margin: 20px 0px 100px 0px;
+    font-size: 20px;
+    font-weight: 400;
+    font-family: $regulerFont;
+    text-align: start;
+    @media screen and (min-width: 320px) and (max-width: 425px) {
+      font-size: 17px;
+    }
+  }
+  .main-who-astrik-container {
+    margin: 100px 0px 100px 0px;
+    .who-astrik-container {
+      align-items: center;
+      display: flex;
+      justify-content: center;
+      .who-astrik-title {
+        font-size: 32.4px;
+        font-weight: 400;
+        font-family: $soraFont;
+        padding-left: 18px;
+      }
+    }
+    .who-astrik-para {
+      font-size: 28px;
+      font-weight: 400;
+      font-family: $dmSansFont;
+      padding-bottom: 50px;
+    }
+    .abouts-img {
+      max-width: 100%;
+      height: 100%;
+    }
+  }
+  .abouts-diffrents-main-section {
+    margin: 0px 175px 0px 175px;
+    @media screen and (min-width: 320px) and (max-width: 425px) {
+      margin: 0px;
+    }
+    @media (max-width: 1024px) {
+      margin: 0px;
+    }
+    .abouts-diffrents-container {
+      max-width: 850px;
+      background-color: #222222;
+      min-height: 145px;
+      border-radius: 8px;
+      padding: 26px 25px 26px 25px;
+      display: flex;
+      justify-content: space-between;
+      margin-bottom: 25px;
+      @media screen and (min-width: 320px) and (max-width: 425px) {
+        display: block;
+      }
+      .diffrents-imgs {
+        padding: 32.5px;
+        @media screen and (min-width: 320px) and (max-width: 425px) {
+          padding: 0px;
+        }
+      }
+      .diffrents-title {
+        font-size: 24px;
+        line-height: 26px;
+        font-weight: 500;
+        font-family: $dmSansFont;
+      }
+      .diffrents-para {
+        font-size: 20px;
+        line-height: 26px;
+        font-weight: 500;
+        font-family: $regulerFont;
+      }
+      .t-end {
+        text-align: end;
+        @media screen and (min-width: 320px) and (max-width: 425px) {
+          text-align: start;
+        }
+      }
+      .t-start {
+        text-align: start;
+        @media screen and (min-width: 320px) and (max-width: 425px) {
+          text-align: start;
+        }
+      }
+    }
+  }
+}

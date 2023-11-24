@@ -25,16 +25,16 @@ const TopBar = () => {
     <>
       <Hidden smDown>
         <Box className="main-header-container header-font">
-          <Box className="header-logo">ASTRIK</Box>
+          <Box className="header-logo heading-public-text">ASTRIK</Box>
           <Box className="header-center-container">
             <NavLink to={"/home"} activeClassName="active-link">
-              <Box>HOME</Box>
+              <Box className="heading-sans-text">HOME</Box>
             </NavLink>
             <NavLink to={"/project"} activeClassName="active-link">
-              <Box>PROJECTS</Box>
+              <Box className="heading-sans-text">PROJECTS</Box>
             </NavLink>
             <NavLink to={"/about"} activeClassName="active-link">
-              <Box>ABOUT US</Box>
+              <Box className="heading-sans-text">ABOUT US</Box>
             </NavLink>
           </Box>
           <Box className="header-right-container">Get in Touch !</Box>
@@ -50,7 +50,12 @@ const TopBar = () => {
             <MenuIcon />
           </IconButton>
 
-          <Drawer anchor="left" open={drawerOpen} onClose={handleDrawerClose}>
+          <Drawer
+            className="drawer-main-sec"
+            anchor="left"
+            open={drawerOpen}
+            onClose={handleDrawerClose}
+          >
             <List>
               <ListItem onClick={handleDrawerClose}>
                 <NavLink to={"/home"} activeClassName="active-link">

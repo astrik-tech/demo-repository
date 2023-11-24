@@ -45,19 +45,42 @@ body {
     display: flex;
     gap: 25px;
   }
+  .heading-public-text{
+    color: #F0F0DC;
+    font-size: 16px;
+    font-family: $regulerFont;
+    font-weight: 500;
+    word-wrap: break-word
+  }
+  .heading-sans-text{
+    color: #F0F0DC;
+    font-size: 16px;
+    font-family: $dmSansFont;
+    font-weight: 500;
+    word-wrap: break-word
+  }
   .header-right-container {
     border-radius: 12px;
-    background-color: $color-green;
+    background-color: rgba(49, 116, 45, 0.25);
     color: $color-white;
     padding: 8px 16px;
-    border: 0.5px;
+    border: 1px solid #31742D;
     font-size: 16px;
+    cursor: pointer;
+    font-family: $dmSansFont;
   }
 
+//  .drawer-main-sec{
+//   .MuiDrawer-paper{
+//     background-color: #222222;
+//     color: #ffffff;
+//   }
+//  }
+
   .layout-wrapper {
-    background-image: url(../images/dot_bg.png);
-    background-position: center;
-    background-repeat: no-repeat;
+    background-image: url(../images/Dot_Background.png);
+    // background-position: center;
+    background-repeat:repeat;
     width: 100%;
     // height: calc(100vh - 50px);
     background-color: $color-black;
@@ -78,9 +101,4 @@ a {
   }
 }
 
-.active-link {
-  color: green;
-}
-.home-link.active-link {
-  color: green;
-}
+
