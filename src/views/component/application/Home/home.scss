@@ -2,39 +2,76 @@
 
 .main-wrapper-home {
   padding: 123px 85px 0px 85px;
+
   @media (max-width: 1024px) {
     padding: 100px 20px 0px 20px;
   }
+
   @media screen and (min-width: 320px) and (max-width: 425px) {
     padding: 55px 34px 0px 34px;
   }
 }
+
 .home-img-container {
   text-align: center;
+  position: relative;
+  padding-bottom: 75px;
+  .logo-content-text {
+    font-size: 28.8px;
+    font-weight: 500;
+    font-family: $dmSansFont;
+    word-wrap: break-word;
+  }
+  .logo-content-text-astrik {
+    font-style: italic;
+    font-family: $montBlancFont;
+    font-size: 60px;
+    font-weight: 700;
+  }
+  .logo-content-subtext {
+    font-size: 36px;
+    font-family: $dmSansFont;
+    font-weight: 500;
+    @media (max-width: 425px) {
+      font-size: 25px;
+    }
+  }
+
   .home-img {
     max-width: 100%;
     height: 100%;
+    margin: 0px 50px;
+
+    @media (max-width: 768px) {
+      margin: 0px 0px 25px 0px;
+    }
   }
 }
+
 .info-main-container {
   display: flex;
   justify-content: space-between;
   align-items: center;
   margin: 0px 171px;
   flex-wrap: wrap;
+
   @media (max-width: 1024px) {
     margin: 0px 20px;
   }
+
   @media (max-width: 425px) {
     margin: 0px;
   }
+
   .info-container {
     max-width: 430px;
+
     // height: 125px;
     @media (max-width: 768px) {
       max-width: 100%;
     }
   }
+
   .text-font-public {
     font-size: 18px;
     font-weight: 200;
@@ -43,6 +80,7 @@
     font-family: $regulerFont;
     word-wrap: break-word;
   }
+
   .text-font-sans {
     font-size: 18px;
     font-weight: 400;
@@ -51,6 +89,7 @@
     font-family: $dmSansFont;
     word-wrap: break-word;
   }
+
   .create-something {
     // width: 294px;
     padding: 12px 24px 12px 24px;
@@ -62,25 +101,34 @@
     font-family: $dmSansFont;
     background-color: rgba(49, 116, 45, 0.25);
     border: 1px solid #31742d;
+    @media (max-width: 425px) {
+      padding: 14px 16px ;
+    }
+
   }
 }
 
 .our-process-container {
   // text-align: center;
   margin: 0px 71px 0px 71px;
+
   @media (max-width: 1024px) {
     margin: 0px 20px;
   }
+
   @media (max-width: 425px) {
     margin: 0px;
   }
+
   .process-container {
     // height: 125px;
     margin-bottom: 40px;
+
     @media (max-width: 768px) {
       max-width: 100%;
     }
   }
+
   .heading-our-text {
     margin: 200px 0px 170px 0px;
     font-size: 38px;
@@ -88,13 +136,16 @@
     color: #f0f0dc;
     word-wrap: break-word;
     font-family: $dmSansFont;
+
     @media (max-width: 1024px) {
       margin: 100px 0px 20px 0px;
     }
+
     @media screen and (min-width: 320px) and (max-width: 425px) {
       font-size: 28px;
     }
   }
+
   .text-font {
     font-size: 21px;
     font-weight: 400;
@@ -103,56 +154,72 @@
     font-family: $regulerFont;
     word-wrap: break-word;
     margin: 0px;
+
     @media screen and (min-width: 320px) and (max-width: 425px) {
       font-size: 17px;
     }
   }
 
-  // .process-box-main{
-  //   display: flex;
-  //   gap: 81.5px;
-  //   .process-box{
-  //     max-width: 175px;
-  //       min-height: 175px;
-  //       background-color: #222222;
-  //       padding: 36px 32px;
-  //       border-radius: 12px;
-  //    }
-  //    .box-para{
-  //     font-size: 20 !important;
-  //   }
-  //    .box-text {
-  //     text-align: center;
-  //     font-size: 30px;
-  //     font-weight: 500;
-  //     word-wrap: break-word;
-  //     font-family: $dmSansFont;
-  //     @media screen and (min-width: 320px) and (max-width: 425px) {
-  //       font-size: 15px;
-  //     }
-
-  //   }
-  // }
+  .our-process-box-container {
+    // display: flex;
+    // justify-content: center;
+    // align-items: center;
+    // flex-wrap: wrap;
+    display: grid;
+    justify-content: center;
+    align-items: center;
+    justify-items: center;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 40px;
+    @media (max-width: 1024px) {
+      grid-template-columns: repeat(4, 1fr);
+    }
+    @media (max-width: 768px) {
+      grid-template-columns: repeat(3, 1fr);
+    }
+    @media (max-width: 426px) {
+      grid-template-columns: repeat(2, 1fr);
+    }
+    @media (max-width: 320px) {
+      grid-template-columns: repeat(1, 1fr);
+    }
+  }
 
   .process-box {
-    width: 175px;
+    max-width: 111px;
+    max-height: 103px;
+    width: 100%;
+    height: 100%;
     background-color: rgba(39, 36, 30, 1);
-    height: 175px;
+    border: 1px solid rgba(106, 102, 94, 1);
     border-radius: 12px;
-    @media (max-width: 425px) {
-      width: 85px;
-      height: 85px;
+    padding: 36px 32px;
+    @media (max-width: 768px) {
+      max-width: 90px;
+      max-height: 84px;
+      padding: 28px 25px;
     }
+    // @media (max-width: 426px) {
+    //   width: 85px;
+    //   height: 85px;
+    // }
+
     .box-para {
-      font-size: 20 !important;
+      font-size: 20px !important;
+      @media (max-width: 768px) {
+        font-size: 16px !important;
+      }
     }
+
     .box-text {
       text-align: center;
       font-size: 30px;
       font-weight: 500;
       word-wrap: break-word;
       font-family: $dmSansFont;
-      @media screen and (min-width: 320px) and (max-width: 425px) {
+      margin-top: 0px;
+      margin-bottom: 10px;
+      @media screen and (min-width: 320px) and (max-width: 426px) {
         font-size: 15px;
       }
     }
@@ -161,41 +228,55 @@
 
 .what-do-container {
   margin: 200px 71px 0px 71px;
+
   @media screen and (min-width: 320px) and (max-width: 426px) {
     margin: 200px 17px 0px 24px;
   }
+
   .what-do-text {
     font-size: 38px;
     font-weight: 500;
     color: #f0f0dc;
     word-wrap: break-word;
     font-family: $dmSansFont;
+
     @media (max-width: 1024px) {
       margin: 100px 0px 20px 0px;
     }
+
     @media screen and (min-width: 320px) and (max-width: 425px) {
-      font-size: 28px;
+      font-size: 27px;
     }
   }
+
   .text-font {
     font-size: 20.5px;
     font-weight: 300;
     color: #fffee0;
     font-family: $regulerFont;
   }
+
   .what-do-title-container {
     display: flex;
     margin: 200px 0px 20px 0px;
     justify-content: space-between;
-    @media screen and (min-width: 320px) and (max-width: 426px){
+
+    @media screen and (min-width: 320px) and (max-width: 426px) {
       display: block;
       margin: 0px;
     }
+    @media (max-width: 768px) {
+      display: block;
+      margin: 0px;
+    }
+
   }
+
   .learn-text {
     font-size: 18px;
     font-family: $regulerFont;
     font-weight: 400;
+
     .more-text {
       text-decoration: underline;
       font-style: italic;
@@ -204,66 +285,237 @@
 }
 
 .what-do-boxs {
-  margin: 0px 143px 0px 143px;
-  @media screen and (min-width: 320px) and (max-width: 426px) {
-    margin: 0px;
+  .faq-grid {
+    display: grid;
+    grid-template-columns: repeat(12, 1fr);
+    gap: 40px;
+
+    @media (max-width: 768px) {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-direction: column;
+    }
+
+    @media (max-width: 425px) {
+      display: block;
+    }
+
+    .faq-content-box {
+      overflow: hidden;
+
+      @media (max-width: 425px) {
+        height: 30px;
+        // .hover-faq-content-box{
+        //   height: auto;
+        // }
+      }
+    }
+
+    .box-logo-container {
+      width: 100%;
+      display: flex;
+      justify-content: flex-end;
+
+      .box-logo {
+        margin-right: 40px;
+
+        @media (max-width: 425px) {
+          display: none;
+          // .hover-box-logo{
+          //   display: block;
+          // }
+        }
+      }
+    }
   }
-  .first-column-box {
-    display: flex;
-    justify-content: space-between;
-    @media screen and (min-width: 320px) and (max-width: 425px) {
-      display: block;
-    }
-    @media (max-width: 1024px) {
-      display: block;
-    }
-  }
-  .second-column-box {
-    display: flex;
-    justify-content: space-evenly;
-    margin-top: 160px;
-    @media screen and (min-width: 320px) and (max-width: 425px) {
-      display: block;
-    }
-    @media (max-width: 1024px) {
-      display: block;
-    }
-  }
-  .box-logo {
-    padding: 15px 50px 50px 150px;
-    @media screen and (min-width: 320px) and (max-width: 425px) {
-      padding: 0px;
-      display: block;
-      margin-left: auto;
-      margin-right: auto;
-    }
-    @media (max-width: 1024px) {
-      padding: 0px;
-      display: block;
-      margin-left: auto;
-      margin-right: auto;
-    }
-  }
+
+  // margin: 0px 143px 0px 143px;
+
+  // @media screen and (min-width: 320px) and (max-width: 426px) {
+  //   margin: 0px;
+  // }
+
+  // .first-column-box {
+  //   display: flex;
+  //   justify-content: space-between;
+
+  //   @media screen and (min-width: 320px) and (max-width: 426px) {
+  //     display: block;
+  //   }
+
+  //   @media (max-width: 1024px) {
+  //     display: block;
+  //   }
+  // }
+
+  // .second-column-box {
+  //   display: flex;
+  //   justify-content: space-evenly;
+  //   margin: 160px 0px 200px;
+
+  //   @media screen and (min-width: 320px) and (max-width: 425px) {
+  //     display: block;
+  //   }
+
+  //   @media (max-width: 1024px) {
+  //     display: block;
+  //   }
+  // }
+
   .box-text {
     font-size: 20.5px;
     font-weight: 300;
     color: #fffee0;
     font-family: $regulerFont;
     padding: 0px 25px 0px 25px;
-    @media screen and (min-width: 320px) and (max-width: 425px) {
+
+    @media screen and (min-width: 320px) and (max-width: 426px) {
       padding: 0px 20px 0px 25px;
     }
   }
+
   .web-title-box {
     display: flex;
     justify-content: space-around;
     background-color: rgba(39, 36, 30, 1);
     align-items: center;
     border-radius: 0px 0px 12px 12px;
+
     .box-title {
       font-size: 22px;
       font-weight: 500;
       font-family: $regulerFont;
     }
+  }
+}
+
+.our-work-container {
+  margin-top: 200px;
+
+  .heading-work-text {
+    margin: 0px 0px 15px 0px;
+    font-size: 40px;
+    font-weight: 500;
+    color: rgba(240, 240, 220, 1);
+    word-wrap: break-word;
+    font-family: $dmSansFont;
+
+    @media (max-width: 1024px) {
+      margin: 100px 0px 20px 0px;
+    }
+
+    @media screen and (min-width: 320px) and (max-width: 425px) {
+      font-size: 28px;
+    }
+  }
+
+  .text-font {
+    font-size: 24px;
+    font-weight: 400;
+    color: #f0f0dc;
+    font-family: $regulerFont;
+    word-wrap: break-word;
+    margin: 0px;
+
+    @media screen and (min-width: 320px) and (max-width: 425px) {
+      font-size: 17px;
+    }
+  }
+
+  .work-img-container {
+    text-align: center;
+    margin: 45px 0px 45px;
+
+    .work-img {
+      max-width: 100%;
+      height: 100%;
+    }
+  }
+
+  .work-title-sec {
+    background-color: rgba(39, 36, 30, 1);
+    padding: 30px 25px;
+    border-radius: 0px 0px 12px 12px;
+    border: 1px solid rgba(106, 102, 94, 1);
+    border-top: none;
+
+    .work-title {
+      font-size: 26px;
+      font-weight: 500;
+      font-family: $dmSansFont;
+      text-transform: uppercase;
+      text-align: start;
+    }
+
+    .work-para {
+      font-size: 18px;
+      font-family: $regulerFont;
+      font-weight: 400;
+      text-align: start;
+    }
+  }
+
+  .lets-work-together {
+    margin: 0 auto;
+    max-width: 212px;
+    padding: 12px 24px 12px 24px;
+    text-align: center;
+    border-radius: 50px;
+    cursor: pointer;
+    color: white;
+    font-size: 18px;
+    font-weight: 500;
+    font-family: $dmSansFont;
+    background-color: rgba(49, 116, 45, 0.25);
+    border: 1px solid #31742d;
+  }
+
+  .people-think-container {
+    max-width: 1000px;
+    height: 1131px;
+    border: 1px solid rgba(106, 102, 94, 1);
+    border-radius: 24px;
+    padding: 47.5px;
+    margin: 0 auto;
+
+    .people-think-title {
+      color: #f0f0dc;
+      font-size: 30px;
+      font-family: $interFont;
+      font-weight: 500;
+      text-align: center;
+    }
+  }
+}
+
+.footer-main-container {
+  max-width: 1512px;
+  height: 386px;
+  background-color: rgba(39, 36, 30, 1);
+  padding: 75px 156px;
+}
+
+.logo-main-conainer {
+  // background-image: url('../../../../assets/images/logo-bg.svg');
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: -20px;
+
+  // background-repeat: no-repeat;
+  // background-size: cover;
+  // background-position: center;
+  @media (max-width: 768px) {
+    display: none;
+  }
+}
+
+.responsive-logo-main-conainer {
+  display: none;
+
+  @media (max-width: 768px) {
+    display: block;
+    margin-top: -20px;
   }
 }

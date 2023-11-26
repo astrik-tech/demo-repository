@@ -1,6 +1,6 @@
-import React from "react";
+import React, { useState } from "react";
 import { Box, Grid, Typography } from "@mui/material";
-import astrikLogo from "../../../../assets/images/astrik_logo.png";
+import logo from "../../../../assets/images/logo.svg";
 import webDev from "../../../../assets/images/web_dev.png";
 import appDev from "../../../../assets/images/app_dev.png";
 import cloudServiceLogo from "../../../../assets/images/cloud_service_logo.png";
@@ -8,15 +8,120 @@ import aiMlProduct from "../../../../assets/images/ai_ml_product.png";
 import webDevService from "../../../../assets/images/web_dev_service.svg";
 import cloudService from "../../../../assets/images/cloud_service.svg";
 import aiMiService from "../../../../assets/images/ai_ml_service.svg";
+import work from "../../../../assets/images/work-img.png";
 import AnimationBox from "../../../component/UI/animationBox";
+import star from "../../../../assets/images/star.svg";
 import "./home.scss";
 
 const HomePage = () => {
+  const [isHovered, setIsHovered] = useState(true);
+  const [hoveredId, setHoveredId] = useState(1);
+  const whatToDoList = [
+    {
+      id: 1,
+      image: webDev,
+      subText: `Unleashing the magic of code to shape immersive digital experiences, one pixel at a time.`,
+      title: "Web Development",
+      icon: webDevService,
+      gridColumn: "span 4",
+    },
+    {
+      id: 2,
+      image: appDev,
+      subText: `Architecting innovative app solutions that redefine user experiences and drive business success.`,
+      title: "App Development",
+      icon: webDevService,
+      gridColumn: "span 4",
+    },
+    {
+      id: 3,
+      image: webDev,
+      subText: `Unleashing the magic of code to shape immersive digital experiences, one pixel at a time.`,
+      title: "Web Development",
+      icon: webDevService,
+      gridColumn: "span 4",
+    },
+    {
+      id: 7,
+      gridColumn: "span 2",
+    },
+    {
+      id: 4,
+      image: aiMlProduct,
+      subText: `Architecting innovative app solutions that redefine user experiences and drive business success.`,
+      title: "AI/ML Products",
+      icon: aiMiService,
+      gridColumn: "span 4",
+    },
+    {
+      id: 5,
+      image: cloudServiceLogo,
+      subText: `Unlocking the digital sky's power to securely store, scale, and elevate your business to new horizons.`,
+      title: "Cloud Services",
+      icon: cloudService,
+      gridColumn: "span 4",
+    },
+    {
+      id: 6,
+      gridColumn: "span 2",
+    },
+  ];
+
+  const ourProcess = [
+    {
+      id: 1,
+      title: "Explore & Understand",
+    },
+    {
+      id: 2,
+      title: "Create & Develop",
+    },
+    {
+      id: 3,
+      title: "Refine & Reflect",
+    },
+    {
+      id: 4,
+      title: "Launch & Support",
+    },
+    {
+      id: 5,
+      title: "Thrive & Adapt",
+    },
+  ];
+
+  const handleToggleView = (id) => {
+    setHoveredId(id);
+    setIsHovered(true);
+  };
+
   return (
     <>
       <Box className="main-wrapper-home">
         <Box className="home-img-container">
-          <img className="home-img" src={astrikLogo} alt="" />
+          <Box className="logo-content">
+            <Typography variant="h6" className="logo-content-text">
+              Welcome to
+            </Typography>
+            <Typography variant="h2" className="logo-content-text-astrik">
+              ASTRIK
+            </Typography>
+          </Box>
+          <Box className="logo-main-conainer">
+            <Typography variant="h6" className="logo-content-subtext">
+              We define
+            </Typography>
+            <img className="home-img" src={logo} alt="" />
+            <Typography variant="h6" className="logo-content-subtext">
+              the future.
+            </Typography>
+          </Box>
+          <Box className="responsive-logo-main-conainer">
+            <img className="home-img" src={logo} alt="" />
+            <Typography variant="h6" className="logo-content-subtext">
+              We define the future.
+            </Typography>
+          </Box>
         </Box>
         <Box className="info-main-container">
           <Box className="info-container">
@@ -27,8 +132,8 @@ const HomePage = () => {
               for our clients.
             </p>
           </Box>
-          <Box>
-            <p className="text-font-sans">Got an Idea? Jump in!</p>
+          <Box className="content-center">
+            <p className="text-font-sans t-center">Got an Idea? Jump in!</p>
             <Box className="create-something">Let’s Create Something Cool!</Box>
           </Box>
         </Box>
@@ -46,62 +151,16 @@ const HomePage = () => {
               solutions that exceed expectations.
             </p>
           </Box>
-
-          {/* <Box className="process-box-main">
-            <Box className="process-box">
-              <p className="box-text">1</p>
-              <p className="box-para box-text">Explore & Understand</p>
-            </Box>
-            <Box className="process-box">
-              <p className="box-text">2</p>
-              <p className="box-para box-text">Create & Develop</p>
-            </Box>
-            <Box className="process-box">
-              <p className="box-text">3</p>
-              <p className="box-para box-text">Refine & Reflect</p>
-            </Box>
-            <Box className="process-box">
-              <p className="box-text">4</p>
-              <p className="box-para box-text">Launch & Support</p>
-            </Box>
-            <Box className="process-box">
-              <p className="box-text">5</p>
-              <p className="box-para box-text">Thrive & Adapt</p>
-            </Box>
-          </Box> */}
-
-          <Grid container spacing={8} columns={16}>
-            <Grid item xs={12} sm={6} md={4} lg={3}>
-              <Box className="process-box" p={4}>
-                <p className="box-text">1</p>
-                <p className="box-para box-text">Explore & Understand</p>
-              </Box>
-            </Grid>
-            <Grid item xs={12} sm={6} md={4} lg={3}>
-              <Box className="process-box" p={4}>
-                <p className="box-text">2</p>
-                <p className="box-para box-text">Create & Develop</p>
-              </Box>
-            </Grid>
-            <Grid item xs={12} sm={6} md={4} lg={3}>
-              <Box className="process-box" p={4}>
-                <p className="box-text">3</p>
-                <p className="box-para box-text">Refine & Reflect</p>
-              </Box>
-            </Grid>
-            <Grid item xs={12} sm={6} md={4} lg={3}>
-              <Box className="process-box" p={4}>
-                <p className="box-text">4</p>
-                <p className="box-para box-text">Launch & Support</p>
-              </Box>
-            </Grid>
-            <Grid item xs={12} sm={6} md={4} lg={3}>
-              <Box className="process-box" p={4}>
-                <p className="box-text">5</p>
-                <p className="box-para box-text">Thrive & Adapt</p>
-              </Box>
-            </Grid>
-          </Grid>
+          <Box className="our-process-box-container">
+            {ourProcess?.map((item) => {
+              return (
+                <Box className="process-box">
+                  <p className="box-text">{item?.id}</p>
+                  <p className="box-para box-text">{item?.title}</p>
+                </Box>
+              );
+            })}
+          </Box>
         </Box>
         <Box className="what-do-container">
           <Box className="what-do-title-container">
@@ -117,80 +176,121 @@ const HomePage = () => {
           </p>
         </Box>
         <Box className="what-do-boxs">
-          <Box className="first-column-box">
-            <AnimationBox>
-              <img className="box-logo" src={webDev} alt="" />
-              <p className="box-text">
-                "Unleashing the magic of code to shape immersive digital
-                experiences, one pixel at a time."
-              </p>
-              <Box className="web-title-box">
-                <p className="box-title">Web Development</p>
-                <span>
-                  <img className="service-logo" src={webDevService} alt="" />
-                </span>
-              </Box>
-            </AnimationBox>
-
-            <AnimationBox>
-              <img className="box-logo" src={appDev} alt="" />
-              <p className="box-text">
-                "Architecting innovative app solutions that redefine user
-                experiences and drive business success."
-              </p>
-              <Box className="web-title-box">
-                <p className="box-title">App Development</p>
-                <span>
-                  <img className="service-logo" src={webDevService} alt="" />
-                </span>
-              </Box>
-            </AnimationBox>
-
-            <AnimationBox>
-              <img className="box-logo" src={webDev} alt="" />
-              <p className="box-text">
-                "Unleashing the magic of code to shape immersive digital
-                experiences, one pixel at a time."
-              </p>
-              <Box className="web-title-box">
-                <p className="box-title">Web Development</p>
-                <span>
-                  <img className="service-logo" src={webDevService} alt="" />
-                </span>
-              </Box>
-            </AnimationBox>
+          <Box className="faq-grid">
+            {whatToDoList?.map((item) => {
+              return (
+                <Box gridColumn={item?.gridColumn}>
+                  {item?.title && (
+                    <AnimationBox>
+                      <Box
+                        className={`faq-content-box`}
+                        style={{
+                          height:
+                            isHovered && item?.id === hoveredId ? "auto" : "",
+                        }}
+                        onClick={() => handleToggleView(item?.id)}
+                      >
+                        <Box className="box-logo-container">
+                          <img
+                            className={`box-logo`}
+                            style={{
+                              display:
+                                isHovered && item?.id === hoveredId
+                                  ? "block"
+                                  : "",
+                            }}
+                            src={item?.image}
+                            alt=""
+                          />
+                        </Box>
+                        <p className="box-text">{item?.subText}</p>
+                      </Box>
+                      <Box
+                        className="web-title-box"
+                        onClick={() => handleToggleView(item?.id)}
+                      >
+                        <p className="box-title">{item?.title}</p>
+                        <span>
+                          <img
+                            className="service-logo"
+                            src={item?.icon}
+                            alt=""
+                          />
+                        </span>
+                      </Box>
+                    </AnimationBox>
+                  )}
+                </Box>
+              );
+            })}
           </Box>
-          <Box className="second-column-box">
-            <AnimationBox>
-              <img className="box-logo" src={aiMlProduct} alt="" />
-              <p className="box-text">
-                "Architecting innovative app solutions that redefine user
-                experiences and drive business success."
-              </p>
-              <Box className="web-title-box">
-                <p className="box-title">AI/ML Products</p>
-                <span>
-                  <img className="service-logo" src={aiMiService} alt="" />
-                </span>
+          <Box className="our-work-container">
+            <Typography className="heading-work-text t-center">
+              Our Work
+            </Typography>
+            <p className="text-font t-center">
+              A few handpicked projects for your pleasure
+            </p>
+            <Box className="work-img-container">
+              <img className="work-img" src={work} alt="" />
+              <Box className="work-title-sec">
+                <p className="work-title">InstaTickets</p>
+                <p className="work-para">
+                  Say goodbye to long queues and hello to hassle-free ticket
+                  booking for movies, operas, concerts, and more. With a
+                  delightful and user-friendly interface, InstaTickets brings
+                  joy and excitement to your fingertips. Get ready to dive into
+                  a world of entertainment with just a few taps. From
+                  blockbuster movies to show-stopping performances, InstaTickets
+                  is your go-to companion for all things fun and fabulous!
+                </p>
               </Box>
-            </AnimationBox>
-
-            <AnimationBox>
-              <img className="box-logo" src={cloudServiceLogo} alt="" />
-              <p className="box-text">
-                "Unlocking the digital sky's power to securely store, scale, and
-                elevate your business to new horizons."
-              </p>
-              <Box className="web-title-box">
-                <p className="box-title">Cloud Services</p>
-                <span>
-                  <img className="service-logo" src={cloudService} alt="" />
-                </span>
+            </Box>
+            <Box className="lets-work-together">Let’s work Together</Box>
+            <Box className="mt-200">
+              <Box className="people-think-container content-center">
+                <Typography className="people-think-title">
+                  What people think about us?
+                </Typography>
               </Box>
-            </AnimationBox>
+            </Box>
           </Box>
         </Box>
       </Box>
+      {/* <Box className="footer-main-container">
+        <Grid container spacing={11} columns={15}>
+          <Grid item xs={6} sm={6} md={6} lg={3}>
+            <Box>
+              <img className="home-img" src={star} alt="" />
+              <span>Astrik</span>
+              <p className="footer-para">
+                No. 2, Park St. Avenue, New York, USA
+              </p>
+              <p className="footer-para">astrik1234@gmail.com</p>
+            </Box>
+          </Grid>
+          <Grid item xs={6} sm={6} md={6} lg={3}>
+            <Box>
+              <p>Main</p>
+              <p>Home</p>
+              <p>About Us</p>
+              <p>Support</p>
+            </Box>
+          </Grid>
+          <Grid item xs={6} sm={6} md={6} lg={3}>
+            <Box>
+              <p>Contact Us</p>
+              <p>Email</p>
+              <p>Contact</p>
+            </Box>
+          </Grid>
+          <Grid item xs={6} sm={6} md={6} lg={3}>
+            <Box>
+              <p>Subscribe to our newsletter!</p>
+            </Box>
+          </Grid>
+        </Grid>
+      </Box> */}
     </>
   );
 };
