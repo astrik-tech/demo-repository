@@ -1,17 +1,33 @@
 import React from "react";
-import { Outlet } from "react-router-dom";
+import { Outlet, useLocation } from "react-router-dom";
 
 import { ToastContainer } from "react-toastify";
 
 import TopBar from "./TopBar";
 
 const DashboardLayout = () => {
+  const location = useLocation();
+
+  const isAboutRoute = location.pathname === "/about";
+  const isProjectsRoute = location.pathname === "/project";
+  const isContactRoute = location.pathname === "/contact";
+
   return (
     <>
       <ToastContainer style={{ padding: "5px" }} limit={1} />
       <TopBar />
 
-      <div className="layout-wrapper">
+      <div
+        className={`layout-wrapper ${
+          isContactRoute
+            ? "contact-layout-wrapper"
+            : isAboutRoute
+            ? "about-layout-wrapper"
+            : isProjectsRoute
+            ? "project-layout-wrapper"
+            : ""
+        }`}
+      >
         <div className="">
           <Outlet />
         </div>

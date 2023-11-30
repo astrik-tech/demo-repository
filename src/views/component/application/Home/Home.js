@@ -1,5 +1,5 @@
 import React, { useState } from "react";
-import { Box, Grid, Typography } from "@mui/material";
+import { Avatar, Box, Grid, Typography } from "@mui/material";
 import logo from "../../../../assets/images/logo.svg";
 import webDev from "../../../../assets/images/web_dev.png";
 import appDev from "../../../../assets/images/app_dev.png";
@@ -8,10 +8,14 @@ import aiMlProduct from "../../../../assets/images/ai_ml_product.png";
 import webDevService from "../../../../assets/images/web_dev_service.svg";
 import cloudService from "../../../../assets/images/cloud_service.svg";
 import aiMiService from "../../../../assets/images/ai_ml_service.svg";
+import lisaDp from "../../../../assets/images/lisa_dp.svg";
+import adithDp from "../../../../assets/images/adith_dp.svg";
+import michaelhDp from "../../../../assets/images/michael_dp.svg";
+import sarahhDp from "../../../../assets/images/sarah_dp.svg";
 import work from "../../../../assets/images/work-img.png";
 import AnimationBox from "../../../component/UI/animationBox";
-import star from "../../../../assets/images/star.svg";
 import "./home.scss";
+import Footer from "../../UI/footer";
 
 const HomePage = () => {
   const [isHovered, setIsHovered] = useState(true);
@@ -247,50 +251,260 @@ const HomePage = () => {
               </Box>
             </Box>
             <Box className="lets-work-together">Let’s work Together</Box>
-            <Box className="mt-200">
+            <Box className="mt-200 mb-50">
               <Box className="people-think-container content-center">
                 <Typography className="people-think-title">
                   What people think about us?
                 </Typography>
+                <Grid container spacing={2}>
+                  <Grid item lg={6} md={6} sm={12} xs={12}>
+                    <Box className="people-think-main-sec">
+                      <Box className="people-user-profile-sec">
+                        <Box className="people-profile-img-sec">
+                          <Box className="people-profile-img">
+                            <Avatar src={sarahhDp} alt="" />
+                          </Box>
+                          <Box className="people-profile-name">
+                            <Typography className="profile-name-text">
+                              Sarah Johnson
+                            </Typography>
+                            <Typography className="profile-role-text">
+                              Marketing Manager
+                            </Typography>
+                          </Box>
+                        </Box>
+                        <Box className="people-profile-info">
+                          <Typography className="profile-mail-text">
+                            @SarahMarketer
+                          </Typography>
+                        </Box>
+                      </Box>
+                      <Box className="people-profile-dec">
+                        <Typography className="profile-dec-text">
+                          My experience working with XYZ company was top-notch!
+                          5 stars all the way. ⭐️⭐️⭐️⭐️⭐️
+                        </Typography>
+                      </Box>
+                    </Box>
+                  </Grid>
+                  <Grid item lg={6} md={6} sm={12} xs={12}>
+                    <Box className="people-think-main-sec">
+                      <Box className="people-user-profile-sec">
+                        <Box className="people-profile-img-sec">
+                          <Box className="people-profile-img">
+                            <Avatar src={adithDp} alt="" />
+                          </Box>
+                          <Box className="people-profile-name">
+                            <Typography className="profile-name-text">
+                              Adith Narein T
+                            </Typography>
+                            <Typography className="profile-role-text">
+                              CEO of Awesome Inc
+                            </Typography>
+                          </Box>
+                        </Box>
+                        <Box className="people-profile-info">
+                          <Typography className="profile-mail-text">
+                            @an1305
+                          </Typography>
+                        </Box>
+                      </Box>
+                      <Box className="people-profile-dec">
+                        <Typography className="profile-dec-text">
+                          The team at XYZ was super responsive and delivered a
+                          high-quality product that exceeded my expectations.
+                          Highly recommend!
+                        </Typography>
+                      </Box>
+                    </Box>
+                  </Grid>
+                  <Grid item lg={6} md={6} sm={12} xs={12}>
+                    <Box className="people-think-main-sec">
+                      <Box className="people-user-profile-sec">
+                        <Box className="people-profile-img-sec">
+                          <Box className="people-profile-img">
+                            <Avatar src={michaelhDp} alt="" />
+                          </Box>
+                          <Box className="people-profile-name">
+                            <Typography className="profile-name-text">
+                              Michael Davis
+                            </Typography>
+                            <Typography className="profile-role-text">
+                              Sales Representative
+                            </Typography>
+                          </Box>
+                        </Box>
+                        <Box className="people-profile-info">
+                          <Typography className="profile-mail-text">
+                            @MikeSales
+                          </Typography>
+                        </Box>
+                      </Box>
+                      <Box className="people-profile-dec">
+                        <Typography className="profile-dec-text">
+                          Working with XYZ has been a game-changer for our
+                          business. Their expertise and professionalism were
+                          unmatched.
+                        </Typography>
+                      </Box>
+                    </Box>
+                  </Grid>
+                  <Grid item lg={6} md={6} sm={12} xs={12}>
+                    <Box className="people-think-main-sec">
+                      <Box className="people-user-profile-sec">
+                        <Box className="people-profile-img-sec">
+                          <Box className="people-profile-img">
+                            <Avatar src={lisaDp} alt="" />
+                          </Box>
+                          <Box className="people-profile-name">
+                            <Typography className="profile-name-text">
+                              Lisa Anderson
+                            </Typography>
+                            <Typography className="profile-role-text">
+                              Product Manager
+                            </Typography>
+                          </Box>
+                        </Box>
+                        <Box className="people-profile-info">
+                          <Typography className="profile-mail-text">
+                            @LisaProd
+                          </Typography>
+                        </Box>
+                      </Box>
+                      <Box className="people-profile-dec">
+                        <Typography className="profile-dec-text">
+                          XYZ helped us take our product to the next level.
+                        </Typography>
+                      </Box>
+                    </Box>
+                  </Grid>
+                  <Grid item lg={6} md={6} sm={12} xs={12}>
+                    <Box className="people-think-main-sec">
+                      <Box className="people-user-profile-sec">
+                        <Box className="people-profile-img-sec">
+                          <Box className="people-profile-img">
+                            <Avatar src={lisaDp} alt="" />
+                          </Box>
+                          <Box className="people-profile-name">
+                            <Typography className="profile-name-text">
+                              Lisa Anderson
+                            </Typography>
+                            <Typography className="profile-role-text">
+                              Product Manager
+                            </Typography>
+                          </Box>
+                        </Box>
+                        <Box className="people-profile-info">
+                          <Typography className="profile-mail-text">
+                            @LisaProd
+                          </Typography>
+                        </Box>
+                      </Box>
+                      <Box className="people-profile-dec">
+                        <Typography className="profile-dec-text">
+                          XYZ helped us take our product to the next level.
+                        </Typography>
+                      </Box>
+                    </Box>
+                  </Grid>
+                  <Grid item lg={6} md={6} sm={12} xs={12}>
+                    <Box className="people-think-main-sec">
+                      <Box className="people-user-profile-sec">
+                        <Box className="people-profile-img-sec">
+                          <Box className="people-profile-img">
+                            <Avatar src={michaelhDp} alt="" />
+                          </Box>
+                          <Box className="people-profile-name">
+                            <Typography className="profile-name-text">
+                              Michael Davis
+                            </Typography>
+                            <Typography className="profile-role-text">
+                              Sales Representative
+                            </Typography>
+                          </Box>
+                        </Box>
+                        <Box className="people-profile-info">
+                          <Typography className="profile-mail-text">
+                            @MikeSales
+                          </Typography>
+                        </Box>
+                      </Box>
+                      <Box className="people-profile-dec">
+                        <Typography className="profile-dec-text">
+                          Working with XYZ has been a game-changer for our
+                          business. Their expertise and professionalism were
+                          unmatched.
+                        </Typography>
+                      </Box>
+                    </Box>
+                  </Grid>
+                  <Grid item lg={6} md={6} sm={12} xs={12}>
+                    <Box className="people-think-main-sec">
+                      <Box className="people-user-profile-sec">
+                        <Box className="people-profile-img-sec">
+                          <Box className="people-profile-img">
+                            <Avatar src={michaelhDp} alt="" />
+                          </Box>
+                          <Box className="people-profile-name">
+                            <Typography className="profile-name-text">
+                              Michael Davis
+                            </Typography>
+                            <Typography className="profile-role-text">
+                              Sales Representative
+                            </Typography>
+                          </Box>
+                        </Box>
+                        <Box className="people-profile-info">
+                          <Typography className="profile-mail-text">
+                            @MikeSales
+                          </Typography>
+                        </Box>
+                      </Box>
+                      <Box className="people-profile-dec">
+                        <Typography className="profile-dec-text">
+                          Working with XYZ has been a game-changer for our
+                          business. Their expertise and professionalism were
+                          unmatched.
+                        </Typography>
+                      </Box>
+                    </Box>
+                  </Grid>
+                  <Grid item lg={6} md={6} sm={12} xs={12}>
+                    <Box className="people-think-main-sec">
+                      <Box className="people-user-profile-sec">
+                        <Box className="people-profile-img-sec">
+                          <Box className="people-profile-img">
+                            <Avatar src={lisaDp} alt="" />
+                          </Box>
+                          <Box className="people-profile-name">
+                            <Typography className="profile-name-text">
+                              Lisa Anderson
+                            </Typography>
+                            <Typography className="profile-role-text">
+                              Product Manager
+                            </Typography>
+                          </Box>
+                        </Box>
+                        <Box className="people-profile-info">
+                          <Typography className="profile-mail-text">
+                            @LisaProd
+                          </Typography>
+                        </Box>
+                      </Box>
+                      <Box className="people-profile-dec">
+                        <Typography className="profile-dec-text">
+                          XYZ helped us take our product to the next level.
+                        </Typography>
+                      </Box>
+                    </Box>
+                  </Grid>
+                </Grid>
               </Box>
             </Box>
           </Box>
         </Box>
       </Box>
-      {/* <Box className="footer-main-container">
-        <Grid container spacing={11} columns={15}>
-          <Grid item xs={6} sm={6} md={6} lg={3}>
-            <Box>
-              <img className="home-img" src={star} alt="" />
-              <span>Astrik</span>
-              <p className="footer-para">
-                No. 2, Park St. Avenue, New York, USA
-              </p>
-              <p className="footer-para">astrik1234@gmail.com</p>
-            </Box>
-          </Grid>
-          <Grid item xs={6} sm={6} md={6} lg={3}>
-            <Box>
-              <p>Main</p>
-              <p>Home</p>
-              <p>About Us</p>
-              <p>Support</p>
-            </Box>
-          </Grid>
-          <Grid item xs={6} sm={6} md={6} lg={3}>
-            <Box>
-              <p>Contact Us</p>
-              <p>Email</p>
-              <p>Contact</p>
-            </Box>
-          </Grid>
-          <Grid item xs={6} sm={6} md={6} lg={3}>
-            <Box>
-              <p>Subscribe to our newsletter!</p>
-            </Box>
-          </Grid>
-        </Grid>
-      </Box> */}
+      <Footer />
     </>
   );
 };

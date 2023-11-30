@@ -32,7 +32,7 @@ const AnimationBox = styled(Box)`
   //   margin-bottom : 100px;
   //   height:auto;
   // }
-  @media (max-width:425px) {
+  @media (max-width:426px) {
     max-width:100%
   }
   &:hover {

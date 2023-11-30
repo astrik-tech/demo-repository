@@ -1,0 +1,157 @@
+@import "../../../../assets/scss/veriables.scss";
+
+.main-wrapper-contact {
+  padding: 98px 156px 95px 156px;
+  @media screen and (min-width: 320px) and (max-width: 426px){
+    padding :98px 20px 95px 20px;
+  }
+  .mb-35{
+    margin-bottom: 35px;
+  }
+  .logo-main-container {
+    text-align: center;
+    max-width: 72%;
+    margin: 0 auto;
+  }
+  .light-img {
+    // position: absolute;
+    // right: -1%;
+    // top: 0%;
+    // z-index: 1;
+    position: absolute;
+    right: 0%;
+    top: 74%;
+    z-index: 1;
+  }
+  .contact-img {
+    padding-bottom: 30px;
+  }
+  .logo-content-title {
+    font-size: 42px;
+    font-family: $spaceGrotesk;
+    font-weight: 700;
+    line-height: 52px;
+    padding-bottom: 15px;
+    @media (max-width: 320px) {
+      font-size: 19px;
+      line-height:35px ;
+    }
+    @media screen and (min-width: 375px) and (max-width: 426px) {
+      font-size: 22px;
+      line-height: 45px;
+    }
+
+  }
+  .logo-content-para {
+    font-size: 24px;
+    font-family: $dmSansFont;
+    font-weight: 400;
+    padding-bottom: 150px;
+    @media screen and (min-width: 325px) and (max-width: 426px) {
+      font-size: 18px;
+    }
+  }
+  .make-it-happen-container {
+    // max-width: 1200px;
+    // width: 100%;
+    // height: 100%;
+    padding: 50px 35px;
+    border-radius: 14px;
+    border: 1px solid;
+    background-color: rgba(39, 36, 30, 1);
+    z-index: 11;
+    position: relative;
+    @media screen and (min-width: 320px) and (max-width: 426px){
+      padding: 30px 28px;
+    }
+    .make-it-happen-title {
+      font-size: 30px;
+      font-family: $dmSansFont;
+      font-weight: 500;
+      line-height: 22.5px;
+      padding-bottom: 20px;
+      @media screen and (min-width: 320px) and (max-width: 376px) {
+        font-size: 20px;
+      }
+    }
+    .make-it-happen-para {
+      font-size: 20px;
+      font-family: $dmSansFont;
+      font-weight: 400;
+      padding-bottom: 25px;
+      @media screen and (min-width: 320px) and (max-width: 376px) {
+        font-size: 17px;
+      }
+    }
+    .make-it-happen-info {
+      display: flex;
+      gap: 50px;
+      @media screen and (min-width: 320px) and (max-width: 426px) {
+        display: block;
+      }
+      .make-it-happen-details {
+        .field-title-text {
+          font-size: 20px;
+          font-family: $regulerFont;
+          font-weight: 400;
+          padding-bottom: 10px;
+        }
+        .field-label-text {
+          width: 100%;
+          .MuiInputBase-root {
+            border-radius: 12px;
+            background-color: rgba(32, 29, 23, 1);
+          }
+          .MuiInputLabel-root {
+            font-size: 18px;
+            font-family: $regulerFont;
+            font-weight: 300;
+          }
+        }
+      }
+      .make-it-subject-dicussion{
+        width: 100%;
+        @media screen and (min-width: 320px) and (max-width: 426px) {
+          margin-top: 20px;
+        }
+        .subject-discussion-text{
+          font-size: 20px;
+          font-family: $regulerFont;
+          font-weight: 400;
+          padding-bottom: 10px;
+        }
+        .field-label-text {
+          width: 100%;
+          .MuiInputBase-root {
+            border-radius: 12px;
+            background-color: rgba(32, 29, 23, 1);
+          }
+          .MuiInputLabel-root {
+            font-size: 18px;
+            font-family: $regulerFont;
+            font-weight: 300;
+          }
+        }
+      }
+    
+    }
+    .make-it-happen-box{
+      margin-top: 50px;
+      .make-it-happen {
+        margin: 0 auto;
+        max-width: 212px;
+        padding: 12px 24px 12px 24px;
+        text-align: center;
+        border-radius: 50px;
+        cursor: pointer;
+        color: white;
+        font-size: 18px;
+        font-weight: 500;
+        font-family: $dmSansFont;
+        background-color: rgba(49, 116, 45, 0.25);
+        border: 1px solid #31742d;
+      }
+    }
+
+  }
+}

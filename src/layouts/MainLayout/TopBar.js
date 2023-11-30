@@ -7,10 +7,20 @@ import Drawer from "@mui/material/Drawer";
 import List from "@mui/material/List";
 import ListItem from "@mui/material/ListItem";
 import ListItemText from "@mui/material/ListItemText";
-import { NavLink } from "react-router-dom";
+import { NavLink, useLocation, useNavigate } from "react-router-dom";
 import star from "../../assets/images/star.svg";
 
 const TopBar = () => {
+  const location = useLocation();
+  const navigate = useNavigate();
+
+  const isHomeRoute =
+    location.pathname === "" ||
+    location.pathname === "/" ||
+    location.pathname === "/home";
+  const isAboutRoute = location.pathname === "/about";
+  const isProjectsRoute = location.pathname === "/project";
+
   const [drawerOpen, setDrawerOpen] = useState(false);
 
   const handleDrawerOpen = () => {
@@ -28,16 +38,39 @@ const TopBar = () => {
           <Box className="header-logo heading-public-text">ASTRIK</Box>
           <Box className="header-center-container">
             <NavLink to={"/home"} activeClassName="active-link">
-              <Box className="heading-sans-text">HOME</Box>
+              <Box
+                className={`heading-sans-text ${
+                  isHomeRoute ? "active-link" : ""
+                }`}
+              >
+                HOME
+              </Box>
             </NavLink>
             <NavLink to={"/project"} activeClassName="active-link">
-              <Box className="heading-sans-text">PROJECTS</Box>
+              <Box
+                className={`heading-sans-text ${
+                  isProjectsRoute ? "active-link" : ""
+                }`}
+              >
+                PROJECTS
+              </Box>
             </NavLink>
             <NavLink to={"/about"} activeClassName="active-link">
-              <Box className="heading-sans-text">ABOUT US</Box>
+              <Box
+                className={`heading-sans-text ${
+                  isAboutRoute ? "active-link" : ""
+                }`}
+              >
+                ABOUT US
+              </Box>
             </NavLink>
           </Box>
-          <Box className="header-right-container">Get in Touch !</Box>
+          <Box
+            className="header-right-container"
+            onClick={() => navigate("/contact")}
+          >
+            Get in Touch !
+          </Box>
         </Box>
       </Hidden>
       <Hidden smUp>
@@ -59,17 +92,32 @@ const TopBar = () => {
             <List>
               <ListItem onClick={handleDrawerClose}>
                 <NavLink to={"/home"} activeClassName="active-link">
-                  <ListItemText primary="HOME" />
+                  <ListItemText
+                    className={`heading-sans-text ${
+                      isHomeRoute ? "active-link" : ""
+                    }`}
+                    primary="HOME"
+                  />
                 </NavLink>
               </ListItem>
               <ListItem onClick={handleDrawerClose}>
                 <NavLink to={"/project"} activeClassName="active-link">
-                  <ListItemText primary="PROJECTS" />
+                  <ListItemText
+                    className={`heading-sans-text ${
+                      isProjectsRoute ? "active-link" : ""
+                    }`}
+                    primary="PROJECTS"
+                  />
                 </NavLink>
               </ListItem>
               <ListItem onClick={handleDrawerClose}>
                 <NavLink to={"/about"} activeClassName="active-link">
-                  <ListItemText primary="ABOUT US" />
+                  <ListItemText
+                    className={`heading-sans-text ${
+                      isAboutRoute ? "active-link" : ""
+                    }`}
+                    primary="ABOUT US"
+                  />
                 </NavLink>
               </ListItem>
             </List>

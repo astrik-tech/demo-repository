@@ -7,6 +7,7 @@ import MainLayout from "../src/layouts/MainLayout";
 import HomeView from "./views/pages/application/Home";
 import ProjectsView from "./views/pages/application/Projects";
 import AboutView from "./views/pages/application/About";
+import ContactUsView from "./views/pages/application/ContactUs";
 
 // USER ROUTES
 export const adminRoutes = [
@@ -25,6 +26,10 @@ export const adminRoutes = [
       {
         path: "/about",
         element: <AboutView />,
+      },
+      {
+        path: "/contact",
+        element: <ContactUsView />,
       },
       { path: "*", element: <Navigate to="/" /> },
     ],

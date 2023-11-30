@@ -6,6 +6,7 @@ import Project4 from "../../../../assets/images/project4.png";
 import Vector from "../../../../assets/images/Vector.png";
 import React from "react";
 import "./projects.scss";
+import Footer from "../../UI/footer";
 
 const ProjectsPage = () => {
   return (
@@ -142,6 +143,7 @@ const ProjectsPage = () => {
           </Box>
         </Box>
       </Box>
+      <Footer />
     </>
   );
 };

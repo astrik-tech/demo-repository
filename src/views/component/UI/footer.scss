@@ -1,0 +1,156 @@
+@import "../../../assets/scss/veriables.scss";
+
+.footer-main-container {
+  // max-width: 1512px;
+  // max-height: 386px;
+  background-color: rgba(39, 36, 30, 1);
+  padding: 75px 156px;
+  @media screen and (min-width: 320px) and (max-width: 426px) {
+    padding: 25px 40px 100px 40px;
+  }
+  @media (width: 768px) {
+    padding: 75px 55px;
+  }
+
+  .divider {
+    background-color: white !important;
+  }
+  .footer-first-sec {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    padding-bottom: 40px;
+    @media screen and (min-width: 320px) and (max-width: 426px) {
+      display: block;
+    }
+    .footer-first-sub-part {
+      max-width: 180px;
+      @media screen and (min-width: 320px) and (max-width: 426px) {
+        margin: 0 auto;
+        text-align: center;
+        max-width: none;
+      }
+    }
+    .footer-first-sub-sec {
+      display: flex;
+      gap: 191px;
+      @media screen and (min-width: 320px) and (max-width: 426px) {
+        gap: 60px;
+        justify-content: space-around;
+      }
+      //   @media (max-width: 768px) {
+      //    gap: 40px;
+      //   }
+      @media (max-width: 1024px) {
+        gap: 60px;
+      }
+    }
+    .astrik-img {
+      padding-right: 10px;
+    }
+    .astrik-title-text {
+      font-size: 18px;
+      font-family: $soraFont;
+      font-weight: 400;
+      text-transform: uppercase;
+      vertical-align: top;
+    }
+    .astrik-add-text {
+      font-size: 14px;
+      font-family: $regulerFont;
+      font-weight: 300;
+      line-height: 18px;
+    }
+    .astrik-email-text {
+      font-size: 14px;
+      font-family: $dmSansFont;
+      font-weight: 400;
+      line-height: 18px;
+    }
+    .footer-head-text {
+      font-size: 16px;
+      font-family: $dmSansFont;
+      font-weight: 700;
+      text-transform: uppercase;
+    }
+    .footer-para-text {
+      font-size: 16px;
+      font-weight: 400;
+      font-family: $regulerFont;
+    }
+    .field-label-text {
+      width: 100%;
+      .MuiInputBase-root {
+        border-radius: 12px;
+        background-color: rgba(32, 29, 23, 1);
+        max-height: 43px;
+      }
+      .MuiInputLabel-root {
+        font-size: 18px;
+        font-family: $regulerFont;
+        font-weight: 300;
+        top: -3px;
+      }
+
+    }
+    .enter-underline-text{
+      text-decoration: underline;
+    }
+    .press-enter-text {
+      font-size: 10px;
+      font-family: $regulerFont;
+      font-weight: 400;
+      text-align: end;
+    }
+  }
+  .footer-second-sec {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-top: 40px;
+    @media screen and (min-width: 320px) and (max-width: 426px) {
+      display: block;
+      padding-top: 5px;
+    }
+    .astrik-copy-right-text {
+      font-size: 14px;
+      font-family: $regulerFont;
+      font-weight: 500;
+      word-wrap: break-word;
+      @media screen and (min-width: 320px) and (max-width: 426px) {
+        text-align: center;
+      }
+    }
+    .astrik-policy-sec {
+      display: flex;
+      justify-content: space-between;
+      .astrik-policy-text {
+        font-size: 12px;
+        font-family: $regulerFont;
+        font-weight: 300;
+        word-wrap: break-word;
+        @media (max-width: 320px) {
+          font-size: 9px;
+        }
+      }
+    }
+
+    @media screen and (min-width: 320px) and (max-width: 426px) {
+      .social-media-icons {
+        padding: 10px 0px 10px 0px;
+        text-align: center;
+      }
+    }
+  }
+}
+
+.footer-illustrations-text {
+  font-size: 10px;
+  font-family: $regulerFont;
+  font-weight: 400;
+  word-wrap: break-word;
+  margin-top: 12px;
+  @media screen and (min-width: 320px) and (max-width: 426px) {
+    display: none;
+  }
+}

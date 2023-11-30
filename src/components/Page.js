@@ -1,16 +1,16 @@
-import React, { forwardRef } from 'react';
-import { Helmet } from 'react-helmet';
-import PropTypes from 'prop-types';
-import ScrollToTop from './ScrollTop';
+import React, { forwardRef } from "react";
+import { Helmet } from "react-helmet";
+import PropTypes from "prop-types";
+// import ScrollToTop from "./ScrollTop";
 
 const Page = forwardRef(
-  ({ children, title = '', description = '', ...rest }, ref) => {
+  ({ children, title = "", description = "", ...rest }, ref) => {
     return (
       <div ref={ref} {...rest}>
-        <ScrollToTop />
+        {/* <ScrollToTop /> */}
         <Helmet>
           <title>{title}</title>
-          <meta name='description' content={description} />
+          <meta name="description" content={description} />
         </Helmet>
         {children}
       </div>

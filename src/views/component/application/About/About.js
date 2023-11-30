@@ -8,6 +8,7 @@ import purposeDriven from "../../../../assets/images/purpose_driven.png";
 import customerObsessed from "../../../../assets/images/customer_obsessed.png";
 import React from "react";
 import "./about.scss";
+import Footer from "../../UI/footer";
 
 const AboutPage = () => {
   return (
@@ -112,6 +113,7 @@ const AboutPage = () => {
           </Box>
         </Box>
       </Box>
+      <Footer />
     </>
   );
 };
