@@ -35,41 +35,43 @@ const TopBar = () => {
     <>
       <Hidden smDown>
         <Box className="main-header-container header-font">
-          <Box className="header-logo heading-public-text">ASTRIK</Box>
-          <Box className="header-center-container">
-            <NavLink to={"/home"} activeClassName="active-link">
-              <Box
-                className={`heading-sans-text ${
-                  isHomeRoute ? "active-link" : ""
-                }`}
-              >
-                HOME
-              </Box>
-            </NavLink>
-            <NavLink to={"/project"} activeClassName="active-link">
-              <Box
-                className={`heading-sans-text ${
-                  isProjectsRoute ? "active-link" : ""
-                }`}
-              >
-                PROJECTS
-              </Box>
-            </NavLink>
-            <NavLink to={"/about"} activeClassName="active-link">
-              <Box
-                className={`heading-sans-text ${
-                  isAboutRoute ? "active-link" : ""
-                }`}
-              >
-                ABOUT US
-              </Box>
-            </NavLink>
-          </Box>
-          <Box
-            className="header-right-container"
-            onClick={() => navigate("/contact")}
-          >
-            Get in Touch !
+          <Box className="main-header-row">
+            <Box className="header-logo heading-public-text">ASTRIK</Box>
+            <Box className="header-center-container">
+              <NavLink to={"/home"} activeClassName="active-link">
+                <Box
+                  className={`heading-sans-text ${
+                    isHomeRoute ? "active-link" : ""
+                  }`}
+                >
+                  HOME
+                </Box>
+              </NavLink>
+              <NavLink to={"/project"} activeClassName="active-link">
+                <Box
+                  className={`heading-sans-text ${
+                    isProjectsRoute ? "active-link" : ""
+                  }`}
+                >
+                  PROJECTS
+                </Box>
+              </NavLink>
+              <NavLink to={"/about"} activeClassName="active-link">
+                <Box
+                  className={`heading-sans-text ${
+                    isAboutRoute ? "active-link" : ""
+                  }`}
+                >
+                  ABOUT US
+                </Box>
+              </NavLink>
+            </Box>
+            <Box
+              className="header-right-container"
+              onClick={() => navigate("/contact")}
+            >
+              Get in Touch !
+            </Box>
           </Box>
         </Box>
       </Hidden>

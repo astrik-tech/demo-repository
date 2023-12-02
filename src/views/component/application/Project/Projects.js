@@ -142,6 +142,9 @@ const ProjectsPage = () => {
             </Box>
           </Box>
         </Box>
+        <Box className="lets-work-together-box">
+          <Box className="lets-work-togethe">Lets Work Together!</Box>
+        </Box>
       </Box>
       <Footer />
     </>

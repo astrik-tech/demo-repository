@@ -1,0 +1,98 @@
+@import "../../../assets/scss/veriables.scss";
+
+.work-title-sec {
+  background-color: rgba(39, 36, 30, 1);
+  //   padding: 30px 25px;
+  border-radius: 0px 0px 12px 12px;
+  border: 1px solid rgba(106, 102, 94, 1);
+  border-top: none;
+
+  .work-title {
+    font-size: 26px;
+    font-weight: 500;
+    font-family: $dmSansFont;
+    text-transform: uppercase;
+    text-align: start;
+  }
+
+  .work-para {
+    font-size: 18px;
+    font-family: $regulerFont;
+    font-weight: 400;
+    text-align: start;
+  }
+}
+
+.work-card-gallery {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  padding: 40.25px 0;
+}
+
+.work-card-back {
+  position: absolute;
+  top: 0;
+  width: 100%;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  display: flex;
+  justify-content: center;
+  background: transparent !important;
+}
+.work-card-back button {
+  border-radius: 20px !important;
+  border: 1px solid #f2f2e0 !important;
+  overflow: hidden;
+  height: 100%;
+}
+.work-card-main {
+  border-radius: 20px !important;
+  border: 1px solid #f2f2e0 !important;
+}
+.work-card-back img {
+  height: 450px !important;
+}
+
+.work-card-main img {
+  height: 396px !important;
+}
+
+.work-card-back .MuiCardContent-root p.work-title {
+  font-size: 26px;
+  text-transform: uppercase;
+}
+
+.work-card-main .MuiCardContent-root p.work-title {
+  font-size: 24px;
+  text-transform: uppercase;
+}
+
+.work-card-back .css-1oitmrd-MuiButtonBase-root-MuiCardActionArea-root {
+  width: 88%;
+  background: #27241e !important;
+}
+.work-card-back .MuiCardContent-root p {
+  font-size: 18px;
+}
+
+.work-card-box {
+  padding: 40px 0;
+}
+
+.work-card-back .MuiCardContent-root,
+.work-card-main .MuiCardContent-root {
+  background-color: #27241e;
+  color: #fff;
+}
+.work-card-back .MuiCardContent-root {
+  padding: 25px;
+}
+.work-card-main .MuiCardContent-root {
+  padding: 20px;
+}
+
+.work-card-main .MuiCardContent-root p {
+  font-size: 15.84px;
+}

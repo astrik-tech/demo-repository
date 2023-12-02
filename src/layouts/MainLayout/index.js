@@ -28,7 +28,7 @@ const DashboardLayout = () => {
             : ""
         }`}
       >
-        <div className="">
+        <div className="body-background">
           <Outlet />
         </div>
       </div>
