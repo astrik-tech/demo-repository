@@ -7,6 +7,7 @@ import Vector from "../../../../assets/images/Vector.png";
 import React from "react";
 import "./projects.scss";
 import Footer from "../../UI/footer";
+import CustomPagination from "../../UI/pagination";
 
 const ProjectsPage = () => {
   return (
@@ -142,6 +143,7 @@ const ProjectsPage = () => {
             </Box>
           </Box>
         </Box>
+        <CustomPagination />
         <Box className="lets-work-together-box">
           <Box className="lets-work-togethe">Lets Work Together!</Box>
         </Box>

@@ -1,6 +1,6 @@
 import { Box, Typography } from "@mui/material";
 import star from "../../../../assets/images/star_astrik.png";
-import about from "../../../../assets/images/about_img.png";
+import about from "../../../../assets/images/about_img.webp";
 import inclusive from "../../../../assets/images/inclusive.png";
 import bold from "../../../../assets/images/bold.png";
 import agile from "../../../../assets/images/agile.png";

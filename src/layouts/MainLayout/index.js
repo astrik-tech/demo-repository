@@ -25,7 +25,7 @@ const DashboardLayout = () => {
             ? "about-layout-wrapper"
             : isProjectsRoute
             ? "project-layout-wrapper"
-            : ""
+            : "home-layout-wrapper"
         }`}
       >
         <div className="body-background">

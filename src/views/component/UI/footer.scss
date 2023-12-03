@@ -82,7 +82,8 @@
       width: 100%;
       .MuiInputBase-root {
         border-radius: 12px;
-        background-color: rgba(32, 29, 23, 1);
+        // background-color: rgba(32, 29, 23, 1);
+        background-color: #fff;
         max-height: 43px;
       }
       .MuiInputLabel-root {
@@ -91,9 +92,8 @@
         font-weight: 300;
         top: -3px;
       }
-
     }
-    .enter-underline-text{
+    .enter-underline-text {
       text-decoration: underline;
     }
     .press-enter-text {

@@ -22,19 +22,20 @@ body {
   .t-center {
     text-align: center;
   }
+  .t-right {
+    text-align: right;
+  }
   .content-center {
     margin: 0 auto;
   }
   .main-header-container {
-    background-color: #0000;
     color: #ffffff;
     position: absolute;
     z-index: 999;
     width: 100%;
     left: 0;
     top: 0;
-
-    border-bottom: 1px solid #31742d;
+    border-bottom: 1px solid rgba(106, 102, 94, 1);
     .main-header-row {
       display: flex;
       justify-content: space-between;
@@ -44,11 +45,24 @@ body {
     }
     .header-logo {
       max-width: 150px;
-      width: 100%;
+      padding-left: 10px;
     }
   }
+
+  .project-header-container,
+  .about-header-container,
+  .contact-header-container {
+    background-color: #201e1a;
+  }
+
   .responsive-header {
     padding: 0 10px;
+    @media screen and (min-width: 320px) and (max-width: 426px) {
+      padding: 0px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
     svg {
       color: $color-white;
     }
@@ -56,12 +70,16 @@ body {
   .header-center-container {
     display: flex;
     gap: 25px;
+    width: 40%;
+    align-items: center;
+    justify-content: center;
   }
   .heading-public-text {
     color: #f0f0dc;
     font-size: 16px;
     font-family: $regulerFont;
     font-weight: 500;
+    width: 30%;
     word-wrap: break-word;
   }
   .heading-sans-text {
@@ -77,12 +95,13 @@ body {
   .header-right-container {
     border-radius: 12px;
     background-color: rgba(49, 116, 45, 0.25);
-    color: $color-white;
+    color: #ffffff;
     padding: 8px 16px;
-    border: 1px solid $color-green;
+    border: 1px solid #31742d;
     font-size: 16px;
     cursor: pointer;
-    font-family: $dmSansFont;
+    width: auto;
+    font-family: DM Sans;
   }
 
   //  .drawer-main-sec{
@@ -98,14 +117,18 @@ body {
     background-repeat: no-repeat;
     width: 100%;
     // height: calc(100vh - 50px);
-    background-color: $color-black;
+    top: 0px;
+    background-color: #201d17;
     background-size: cover;
     color: white;
     background-position: top;
     position: relative;
+    @media screen and (min-width: 320px) and (max-width: 426px) {
+      background-image: url(../images/black_background.png);
+    }
   }
 
-  .layout-wrapper::before {
+  .home-layout-wrapper::before {
     content: "";
     background-image: url(../images/doted_background.png);
     position: absolute;
@@ -113,25 +136,45 @@ body {
     top: 77px;
     left: 0px;
     width: 100%;
-    height: 100%;
+    height: 90%;
     background-repeat: repeat;
     z-index: 1;
+    @media screen and (min-width: 320px) and (max-width: 426px) {
+      background-size: auto;
+    }
   }
+
   .layout-wrapper > * {
     position: relative;
     z-index: 2;
   }
   .project-layout-wrapper {
-    background-color: #000000;
+    background-color: #201d17;
     background-image: none !important;
+    padding-top: 71px;
   }
 
   .about-layout-wrapper {
-    background-image: url(../images/About_Dot_Background.png);
+    background-image: none;
+    // background-image: url(../images/black_background.png);
+    // background-image: url(../images/About_Dot_Background.png);
   }
-
+  .about-layout-wrapper::before {
+    content: "";
+    background-image: url(../images/About_Dot_Background.png);
+    position: absolute;
+    // background-size: cover;
+    background-position: center;
+    top: 0px;
+    left: 0px;
+    width: 100%;
+    height: 90%;
+    background-repeat: repeat;
+    z-index: 1;
+  }
   .contact-layout-wrapper {
     background-image: url(../images/Contact_Dot_Background.png);
+    padding-top: 98px;
   }
 
   // .main-wrapper {

@@ -1,14 +1,14 @@
 @import "../../../../assets/scss/veriables.scss";
 
 .main-wrapper-home {
-  padding: 123px 85px 0px 85px;
+  padding: 200px 85px 0px 85px;
 
   @media (max-width: 1024px) {
-    padding: 100px 20px 0px 20px;
+    padding: 130px 20px 0px 20px;
   }
 
-  @media screen and (min-width: 320px) and (max-width: 425px) {
-    padding: 55px 20px 0px 20px;
+  @media screen and (min-width: 320px) and (max-width: 426px) {
+    padding: 0px 20px 0px 20px;
   }
 }
 
@@ -21,12 +21,18 @@
     font-weight: 500;
     font-family: $dmSansFont;
     word-wrap: break-word;
+    @media screen and (min-width: 320px) and (max-width: 426px) {
+      font-size: 18px;
+    }
   }
   .logo-content-text-astrik {
     font-style: italic;
     font-family: $montBlancFont;
     font-size: 60px;
     font-weight: 700;
+    @media screen and (min-width: 320px) and (max-width: 426px) {
+      font-size: 37.5px;
+    }
   }
   .logo-content-subtext {
     font-size: 36px;
@@ -36,7 +42,10 @@
       font-size: 25px;
     }
   }
-
+  @media (max-width: 768px) {
+    margin: 0 -20px;
+    padding-bottom: 50px;
+  }
   .home-img {
     max-width: 100%;
     height: 100%;
@@ -44,6 +53,12 @@
 
     @media (max-width: 768px) {
       margin: 0px 0px 25px 0px;
+    }
+  }
+  .logo-content {
+    @media screen and (min-width: 320px) and (max-width: 426px) {
+      position: relative;
+      top: 90px;
     }
   }
 }
@@ -241,7 +256,7 @@
   margin: 200px 71px 0px 71px;
 
   @media screen and (min-width: 320px) and (max-width: 426px) {
-    margin: 200px 17px 0px 24px;
+    margin: 100px 17px 0px 24px;
   }
 
   .what-do-text {
@@ -299,12 +314,13 @@
     display: grid;
     grid-template-columns: repeat(12, 1fr);
     gap: 40px;
-
+    margin: 0 71px;
     @media (max-width: 768px) {
       display: flex;
       justify-content: center;
       align-items: center;
       flex-direction: column;
+      margin: 0px;
     }
 
     @media (max-width: 559px) {
@@ -369,7 +385,9 @@
 
 .our-work-container {
   margin-top: 200px;
-
+  @media screen and (min-width: 320px) and (max-width: 426px) {
+    margin-top: 120px;
+  }
   .heading-work-text {
     margin: 0px 0px 15px 0px;
     font-size: 40px;
@@ -454,6 +472,7 @@
     padding: 47.5px;
     margin: 0 auto;
     max-width: 67%;
+    background-color: #201d17;
     // max-height: 500px;
     width: 100%;
     @media screen and (min-width: 320px) and (max-width: 426px) {
@@ -478,6 +497,7 @@
       border: 1px solid;
       border-radius: 14px;
       padding: 25px;
+      background-color: #27231d;
       @media screen and (min-width: 320px) and (max-width: 426px) {
         width: auto;
         padding: 20px;
@@ -568,7 +588,7 @@
   // background-repeat: no-repeat;
   // background-size: cover;
   // background-position: center;
-  @media (max-width: 768px) {
+  @media (max-width: 426px) {
     display: none;
   }
 }
@@ -576,7 +596,7 @@
 .responsive-logo-main-conainer {
   display: none;
 
-  @media (max-width: 768px) {
+  @media (max-width: 426px) {
     display: block;
     margin-top: -20px;
   }

@@ -2,7 +2,7 @@ import { Box, Divider, TextField, Typography } from "@mui/material";
 import React from "react";
 import Footer from "../../UI/footer";
 import logo from "../../../../assets/images/contact_logo.png";
-// import light from "../../../../assets/images/light-img.png";
+import light from "../../../../assets/images/light-img.png";
 import "./contact.scss";
 
 const ContactUsPage = () => {
@@ -22,7 +22,9 @@ const ContactUsPage = () => {
             work together to bring your idea to life.
           </Typography>
         </Box>
-        {/* <img className="light-img" src={light} alt="" /> */}
+        <Box className="t-right">
+          <img className="light-img" src={light} alt="" />
+        </Box>
         <Box className="make-it-happen-container">
           <Typography className="make-it-happen-title">
             Let's make it happen!

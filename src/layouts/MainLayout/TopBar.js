@@ -20,6 +20,7 @@ const TopBar = () => {
     location.pathname === "/home";
   const isAboutRoute = location.pathname === "/about";
   const isProjectsRoute = location.pathname === "/project";
+  const isContactRoute = location.pathname === "/contact";
 
   const [drawerOpen, setDrawerOpen] = useState(false);
 
@@ -34,7 +35,17 @@ const TopBar = () => {
   return (
     <>
       <Hidden smDown>
-        <Box className="main-header-container header-font">
+        <Box
+          className={`main-header-container header-font ${
+            isContactRoute
+              ? "contact-header-container"
+              : isAboutRoute
+              ? "about-header-container"
+              : isProjectsRoute
+              ? "project-header-container"
+              : ""
+          }`}
+        >
           <Box className="main-header-row">
             <Box className="header-logo heading-public-text">ASTRIK</Box>
             <Box className="header-center-container">
@@ -76,7 +87,17 @@ const TopBar = () => {
         </Box>
       </Hidden>
       <Hidden smUp>
-        <Box className="main-header-container responsive-header">
+        <Box
+          className={`main-header-container responsive-header ${
+            isContactRoute
+              ? "contact-header-container"
+              : isAboutRoute
+              ? "about-header-container"
+              : isProjectsRoute
+              ? "project-header-container"
+              : ""
+          }`}
+        >
           <Box className="header-logo">
             <img className="home-img" src={star} alt="" />
           </Box>
