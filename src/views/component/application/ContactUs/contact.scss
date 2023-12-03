@@ -2,7 +2,7 @@
 
 .main-wrapper-contact {
   padding: 98px 156px 95px 156px;
-  @media screen and (min-width: 320px) and (max-width: 426px) {
+  @media screen and (min-width: 320px) and (max-width: 440px) {
     padding: 98px 20px 95px 20px;
   }
   .mb-35 {
@@ -26,7 +26,7 @@
     right: -100px;
     width: 100%;
     max-width: 224px;
-    @media screen and (min-width: 320px) and (max-width: 426px) {
+    @media screen and (min-width: 320px) and (max-width: 440px) {
       width: 50%;
       top: -25px;
       right: -20px;
@@ -45,7 +45,7 @@
       font-size: 19px;
       line-height: 35px;
     }
-    @media screen and (min-width: 375px) and (max-width: 426px) {
+    @media screen and (min-width: 375px) and (max-width: 440px) {
       font-size: 22px;
       line-height: 45px;
     }
@@ -55,7 +55,7 @@
     font-family: $dmSansFont;
     font-weight: 400;
     padding-bottom: 150px;
-    @media screen and (min-width: 320px) and (max-width: 426px) {
+    @media screen and (min-width: 320px) and (max-width: 440px) {
       font-size: 18px;
     }
   }
@@ -70,7 +70,7 @@
     z-index: 11;
     margin-top: -145px;
     position: relative;
-    @media screen and (min-width: 320px) and (max-width: 426px) {
+    @media screen and (min-width: 320px) and (max-width: 440px) {
       padding: 30px 28px;
     }
     .make-it-happen-title {
@@ -79,7 +79,7 @@
       font-weight: 500;
       line-height: 22.5px;
       padding-bottom: 20px;
-      @media screen and (min-width: 320px) and (max-width: 426px) {
+      @media screen and (min-width: 320px) and (max-width: 440px) {
         font-size: 20px;
       }
     }
@@ -95,7 +95,7 @@
     .make-it-happen-info {
       display: flex;
       gap: 50px;
-      @media screen and (min-width: 320px) and (max-width: 426px) {
+      @media screen and (min-width: 320px) and (max-width: 440px) {
         display: block;
       }
       .make-it-happen-details {
@@ -104,7 +104,7 @@
           font-family: $regulerFont;
           font-weight: 400;
           padding-bottom: 10px;
-          @media screen and (min-width: 320px) and (max-width: 426px) {
+          @media screen and (min-width: 320px) and (max-width: 440px) {
             font-size: 17px;
           }
         }
@@ -124,7 +124,7 @@
       }
       .make-it-subject-dicussion {
         width: 100%;
-        @media screen and (min-width: 320px) and (max-width: 426px) {
+        @media screen and (min-width: 320px) and (max-width: 440px) {
           margin-top: 20px;
         }
         .subject-discussion-text {
@@ -132,7 +132,7 @@
           font-family: $regulerFont;
           font-weight: 400;
           padding-bottom: 10px;
-          @media screen and (min-width: 320px) and (max-width: 426px) {
+          @media screen and (min-width: 320px) and (max-width: 440px) {
             font-size: 17px;
           }
         }

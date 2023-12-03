@@ -1,132 +1,5 @@
 @import "../../../assets/scss/veriables.scss";
 
-// .work-card-gallery {
-//   position: relative;
-//   width: 100%;
-//   height: 100%;
-//   padding: 40.25px 0;
-// }
-
-// .work-card-back {
-//   position: absolute;
-//   top: 0;
-//   width: 100%;
-//   left: 0;
-//   right: 0;
-//   bottom: 0;
-//   display: flex;
-//   justify-content: center;
-//   background: transparent !important;
-
-//   .work-title-sec {
-//     background-color: rgba(39, 36, 30, 1);
-//     //   padding: 30px 25px;
-//     border-radius: 0px 0px 12px 12px;
-//     border: 1px solid rgba(106, 102, 94, 1);
-//     border-top: none;
-
-//     .work-title {
-//       font-size: 26px;
-//       font-weight: 500;
-//       font-family: $dmSansFont;
-//       text-transform: uppercase;
-//       text-align: start;
-//     }
-
-//     .work-para {
-//       font-size: 18px !important;
-//       font-family: $regulerFont !important;
-//       font-weight: 400 !important;
-//       text-align: start !important;
-//     }
-//   }
-
-//   .work-title-sec {
-//     background-color: rgba(39, 36, 30, 1);
-//     //   padding: 30px 25px;
-//     border-radius: 0px 0px 12px 12px;
-//     border: 1px solid rgba(106, 102, 94, 1);
-//     border-top: none;
-
-//     .work-title {
-//       font-size: 26px;
-//       font-weight: 500;
-//       font-family: $dmSansFont;
-//       text-transform: uppercase;
-//       text-align: start;
-//     }
-
-//     .work-para {
-//       font-size: 18px;
-//       font-family: $regulerFont;
-//       font-weight: 400;
-//       text-align: start;
-//     }
-//   }
-// }
-// .work-card-back .work-card-content {
-//   border-radius: 20px !important;
-//   border: 1px solid #f2f2e0 !important;
-//   overflow: hidden;
-//   height: 100%;
-//   background: #f1dcb2 !important;
-//   @media screen and (min-width: 320px) and (max-width: 426px) and (max-width: 1024px) {
-//     width: 88% !important;
-//   }
-// }
-// .work-card-main {
-//   border-radius: 20px !important;
-//   border: 1px solid #f2f2e0 !important;
-//   opacity: 0.5;
-// }
-// .work-card-back img {
-//   height: 450px !important;
-//   @media (max-width: 768px) {
-//     height: 300px !important;
-//   }
-// }
-
-// .work-card-main img {
-//   height: 396px !important;
-//   @media (max-width: 768px) {
-//     height: 245px !important;
-//   }
-// }
-
-// .work-card-back .MuiCardContent-root p.work-title {
-//   font-size: 26px;
-//   font-weight: 500;
-//   font-family: $dmSansFont;
-//   text-transform: uppercase;
-//   text-align: start;
-//   padding-bottom: 10px;
-//   @media screen and (min-width: 320px) and (max-width: 426px) {
-//     font-size: 22px !important;
-//   }
-// }
-
-// .work-card-main .MuiCardContent-root p.work-title {
-//   font-size: 22px;
-//   text-transform: uppercase;
-//   padding-bottom: 10px;
-// }
-
-// .work-card-back .work-card-content {
-//   width: 88%;
-//   background: #27241e !important;
-// }
-// .work-card-back .MuiCardContent-root p {
-//   font-size: 18px !important;
-//   font-family: $regulerFont !important;
-//   font-weight: 400 !important;
-//   text-align: start !important;
-//   @media screen and (min-width: 320px) and (max-width: 426px) {
-//     font-size: 14px !important;
-//     overflow-y: auto;
-//     max-height: 125px;
-//   }
-// }
-
 .work-card-box {
   padding: 40.25px 0;
   display: block;
@@ -138,7 +11,7 @@
     border-radius: 12px;
     .card-detail-sec {
       padding: 0 25px 30px 25px;
-      @media screen and (min-width: 320px) and (max-width: 426px) {
+      @media screen and (min-width: 320px) and (max-width: 440px) {
         padding: 0 8px 12px 8px;
       }
       .card-title {
@@ -147,7 +20,7 @@
         font-family: $dmSansFont;
         text-transform: uppercase;
         text-align: start;
-        @media screen and (min-width: 320px) and (max-width: 426px) {
+        @media screen and (min-width: 320px) and (max-width: 440px) {
           font-size: 22px !important;
         }
       }
@@ -156,14 +29,20 @@
         font-family: $regulerFont;
         font-weight: 400;
         text-align: start;
-        @media screen and (min-width: 320px) and (max-width: 426px) {
+        @media screen and (min-width: 320px) and (max-width: 440px) {
           font-size: 12px !important;
         }
       }
     }
     .card-img {
       max-width: unset !important;
-      @media screen and (min-width: 320px) and (max-width: 426px) {
+      @media screen and (min-width: 320px) and (max-width: 1024px) {
+        width: 100% !important;
+      }
+      @media screen and (min-width: 1025px) and (max-width: 1440px) {
+        width: 95% !important;
+      }
+      @media screen and (min-width: 1441px) and (max-width: 1920px) {
         width: 100% !important;
       }
     }
@@ -174,7 +53,7 @@
   @media screen and (min-width: 320px) and (max-width: 375px) {
     height: 350px !important;
   }
-  @media screen and (min-width: 375px) and (max-width: 426px) {
+  @media screen and (min-width: 375px) and (max-width: 440px) {
     height: 300px !important;
   }
 }
@@ -182,28 +61,3 @@
 .react-3d-carousel .slider-container .slider-right div {
   display: none !important;
 }
-
-// .work-card-back .MuiCardContent-root,
-// .work-card-main .MuiCardContent-root {
-//   background-color: #27241e;
-//   color: #fff;
-// }
-// .work-card-back .MuiCardContent-root {
-//   padding: 25px;
-//   @media screen and (min-width: 320px) and (max-width: 426px) {
-//     padding: 8px;
-//   }
-// }
-// .work-card-main .MuiCardContent-root {
-//   padding: 20px;
-//   @media screen and (min-width: 320px) and (max-width: 426px) {
-//     padding: 5px;
-//   }
-// }
-
-// .work-card-main .MuiCardContent-root p {
-//   font-size: 15.84px;
-//   @media screen and (min-width: 320px) and (max-width: 426px) {
-//     font-size: 10.5px;
-//   }
-// }

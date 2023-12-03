@@ -8,7 +8,7 @@
   @media only screen and (min-width: 768px) and (max-width: 1024px) {
     padding: 115px 58px 0px 58px;
   }
-  @media screen and (min-width: 320px) and (max-width: 426px) {
+  @media screen and (min-width: 320px) and (max-width: 440px) {
     padding: 90px 30px 0px 30px;
   }
   .heading-about-text {
@@ -17,7 +17,7 @@
     color: #f0f0dc;
     word-wrap: break-word;
     font-family: $dmSansFont;
-    @media screen and (min-width: 320px) and (max-width: 426px) {
+    @media screen and (min-width: 320px) and (max-width: 440px) {
       font-size: 24px;
     }
   }
@@ -34,14 +34,14 @@
   }
   .main-who-astrik-container {
     margin: 100px 0px 100px 0px;
-    @media screen and (min-width: 320px) and (max-width: 426px) {
+    @media screen and (min-width: 320px) and (max-width: 440px) {
       margin: 50px 0px 100px 0px;
     }
     .who-astrik-container {
       align-items: center;
       display: flex;
       justify-content: center;
-      @media screen and (min-width: 320px) and (max-width: 426px) {
+      @media screen and (min-width: 320px) and (max-width: 440px) {
         height: 60px;
       }
       .who-astrik-title {
@@ -56,7 +56,7 @@
       font-weight: 400;
       font-family: $dmSansFont;
       padding-bottom: 50px;
-      @media screen and (min-width: 320px) and (max-width: 426px) {
+      @media screen and (min-width: 320px) and (max-width: 440px) {
         font-size: 22px;
       }
     }
@@ -102,7 +102,7 @@
         line-height: 26px;
         font-weight: 500;
         font-family: $regulerFont;
-        @media screen and (min-width: 320px) and (max-width: 426px) {
+        @media screen and (min-width: 320px) and (max-width: 440px) {
           font-size: 16px;
         }
       }

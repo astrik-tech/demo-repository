@@ -7,7 +7,7 @@
     padding: 130px 20px 0px 20px;
   }
 
-  @media screen and (min-width: 320px) and (max-width: 426px) {
+  @media screen and (min-width: 320px) and (max-width: 440px) {
     padding: 0px 20px 0px 20px;
   }
 }
@@ -21,7 +21,7 @@
     font-weight: 500;
     font-family: $dmSansFont;
     word-wrap: break-word;
-    @media screen and (min-width: 320px) and (max-width: 426px) {
+    @media screen and (min-width: 320px) and (max-width: 440px) {
       font-size: 18px;
     }
   }
@@ -30,7 +30,7 @@
     font-family: $montBlancFont;
     font-size: 60px;
     font-weight: 700;
-    @media screen and (min-width: 320px) and (max-width: 426px) {
+    @media screen and (min-width: 320px) and (max-width: 440px) {
       font-size: 37.5px;
     }
   }
@@ -56,7 +56,7 @@
     }
   }
   .logo-content {
-    @media screen and (min-width: 320px) and (max-width: 426px) {
+    @media screen and (min-width: 320px) and (max-width: 440px) {
       position: relative;
       top: 90px;
     }
@@ -198,11 +198,14 @@
     @media (max-width: 768px) {
       grid-template-columns: repeat(3, 1fr);
     }
-    @media (max-width: 426px) {
+    @media (max-width: 440px) {
       grid-template-columns: repeat(2, 1fr);
     }
     @media (max-width: 320px) {
       grid-template-columns: repeat(1, 1fr);
+    }
+    @media screen and (min-width: 1025px) and (max-width: 1320px) {
+      gap: 60px !important;
     }
   }
 
@@ -226,11 +229,6 @@
       background-color: rgba(0, 0, 0, 0.25);
     }
 
-    // @media (max-width: 426px) {
-    //   width: 85px;
-    //   height: 85px;
-    // }
-
     .box-para {
       font-size: 20px !important;
       @media (max-width: 768px) {
@@ -246,7 +244,7 @@
       font-family: $dmSansFont;
       margin-top: 0px;
       margin-bottom: 10px;
-      @media screen and (min-width: 320px) and (max-width: 426px) {
+      @media screen and (min-width: 320px) and (max-width: 440px) {
         font-size: 15px;
       }
     }
@@ -260,7 +258,7 @@
 .what-do-container {
   margin: 200px 71px 0px 71px;
 
-  @media screen and (min-width: 320px) and (max-width: 426px) {
+  @media screen and (min-width: 320px) and (max-width: 440px) {
     margin: 100px 17px 0px 24px;
   }
 
@@ -292,7 +290,7 @@
     margin: 200px 0px 20px 0px;
     justify-content: space-between;
 
-    @media screen and (min-width: 320px) and (max-width: 426px) {
+    @media screen and (min-width: 320px) and (max-width: 440px) {
       display: block;
       margin: 0px;
     }
@@ -372,7 +370,7 @@
     font-family: $regulerFont;
     padding: 0px 25px 0px 25px;
 
-    @media screen and (min-width: 320px) and (max-width: 426px) {
+    @media screen and (min-width: 320px) and (max-width: 440px) {
       padding: 0px 20px 0px 25px;
     }
   }
@@ -394,7 +392,7 @@
 
 .our-work-container {
   margin-top: 200px;
-  @media screen and (min-width: 320px) and (max-width: 426px) {
+  @media screen and (min-width: 320px) and (max-width: 440px) {
     margin-top: 120px;
   }
   .heading-work-text {
@@ -485,7 +483,7 @@
     background-color: #201d17;
     // max-height: 500px;
     width: 100%;
-    @media screen and (min-width: 320px) and (max-width: 426px) {
+    @media screen and (min-width: 320px) and (max-width: 440px) {
       padding: 15.5px;
       max-width: 87%;
     }
@@ -497,7 +495,7 @@
       font-weight: 500;
       text-align: center;
       padding-bottom: 35px;
-      @media screen and (min-width: 320px) and (max-width: 426px) {
+      @media screen and (min-width: 320px) and (max-width: 440px) {
         font-size: 17px;
       }
     }
@@ -508,7 +506,7 @@
       border-radius: 14px;
       padding: 25px;
       background-color: #27231d;
-      @media screen and (min-width: 320px) and (max-width: 426px) {
+      @media screen and (min-width: 320px) and (max-width: 440px) {
         width: auto;
         padding: 20px;
       }
@@ -532,7 +530,7 @@
     }
     .people-profile-name {
       margin-left: 18px;
-      @media screen and (min-width: 320px) and (max-width: 426px) {
+      @media screen and (min-width: 320px) and (max-width: 440px) {
         margin-left: 7px;
       }
       @media screen and (min-width: 768px) and (max-width: 1024px) {
@@ -543,7 +541,7 @@
         font-size: 22.5px;
         font-family: $dmSansFont;
         font-weight: 500;
-        @media screen and (min-width: 320px) and (max-width: 426px) {
+        @media screen and (min-width: 320px) and (max-width: 440px) {
           font-size: 15.5px;
         }
         @media screen and (min-width: 768px) and (max-width: 1024px) {
@@ -554,7 +552,7 @@
         font-size: 16px;
         font-family: $dmSansFont;
         font-weight: 400;
-        @media screen and (min-width: 320px) and (max-width: 426px) {
+        @media screen and (min-width: 320px) and (max-width: 440px) {
           font-size: 12px;
         }
         @media screen and (min-width: 768px) and (max-width: 1024px) {
@@ -568,7 +566,7 @@
         font-family: $regulerFont;
         font-weight: 400;
         text-decoration: underline;
-        @media screen and (min-width: 320px) and (max-width: 426px) {
+        @media screen and (min-width: 320px) and (max-width: 440px) {
           font-size: 12px;
         }
         @media screen and (min-width: 768px) and (max-width: 1024px) {
@@ -581,7 +579,7 @@
         font-size: 20px;
         font-family: $regulerFont;
         font-weight: 400;
-        @media screen and (min-width: 320px) and (max-width: 426px) {
+        @media screen and (min-width: 320px) and (max-width: 440px) {
           font-size: 15px;
         }
       }
@@ -598,7 +596,7 @@
   // background-repeat: no-repeat;
   // background-size: cover;
   // background-position: center;
-  @media (max-width: 426px) {
+  @media (max-width: 440px) {
     display: none;
   }
 }
@@ -606,7 +604,7 @@
 .responsive-logo-main-conainer {
   display: none;
 
-  @media (max-width: 426px) {
+  @media (max-width: 440px) {
     display: block;
     margin-top: -20px;
   }

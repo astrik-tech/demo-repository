@@ -20,7 +20,7 @@ const AnimationBox = styled(Box)`
     duration: theme.transitions.duration.standard,
   })};
 
-  // @media screen and (min-width: 320px) and (max-width: 426px) {
+  // @media screen and (min-width: 320px) and (max-width: 440px) {
   //   // max-height: 290px; 
   //   // max-width: 275px;   
   //   width:100%;
@@ -32,7 +32,7 @@ const AnimationBox = styled(Box)`
   //   margin-bottom : 100px;
   //   height:auto;
   // }
-  @media (max-width:426px) {
+  @media (max-width:440px) {
     max-width:100%
   }
   &:hover {

@@ -31,7 +31,7 @@ body {
   .main-header-container {
     color: #ffffff;
     position: fixed;
-    backdrop-filter: blur(12px);
+    backdrop-filter: blur(8px);
     z-index: 999;
     width: 100%;
     left: 0;
@@ -58,7 +58,7 @@ body {
 
   .responsive-header {
     padding: 0 10px;
-    @media screen and (min-width: 320px) and (max-width: 426px) {
+    @media screen and (min-width: 320px) and (max-width: 440px) {
       padding: 0px;
       display: flex;
       justify-content: space-between;
@@ -89,7 +89,7 @@ body {
     font-family: $dmSansFont;
     font-weight: 500;
     word-wrap: break-word;
-    @media screen and (min-width: 320px) and (max-width: 426px) {
+    @media screen and (min-width: 320px) and (max-width: 440px) {
       color: $color-black;
     }
   }
@@ -124,7 +124,7 @@ body {
     color: white;
     background-position: top;
     position: relative;
-    @media screen and (min-width: 320px) and (max-width: 426px) {
+    @media screen and (min-width: 320px) and (max-width: 440px) {
       background-image: url(../images/black_background.png);
     }
   }
@@ -140,7 +140,7 @@ body {
     height: 90%;
     background-repeat: repeat;
     z-index: 1;
-    @media screen and (min-width: 320px) and (max-width: 426px) {
+    @media screen and (min-width: 320px) and (max-width: 440px) {
       background-size: auto;
     }
   }
