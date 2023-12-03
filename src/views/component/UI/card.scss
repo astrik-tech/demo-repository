@@ -64,7 +64,7 @@
     }
   }
 }
-.work-card-back button {
+.work-card-back .work-card-content {
   border-radius: 20px !important;
   border: 1px solid #f2f2e0 !important;
   overflow: hidden;
@@ -111,7 +111,7 @@
   padding-bottom: 10px;
 }
 
-.work-card-back .css-1oitmrd-MuiButtonBase-root-MuiCardActionArea-root {
+.work-card-back .work-card-content {
   width: 88%;
   background: #27241e !important;
 }

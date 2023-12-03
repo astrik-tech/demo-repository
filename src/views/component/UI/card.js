@@ -38,7 +38,7 @@ const CustomCard = () => {
             </CardActionArea>
           </Card>
           <Card className="work-card-back">
-            <CardActionArea>
+            <CardActionArea className="work-card-content">
               <CardMedia
                 component="img"
                 height=""
