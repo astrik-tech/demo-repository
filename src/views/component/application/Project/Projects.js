@@ -29,7 +29,7 @@ const ProjectsPage = () => {
         </Box>
         <Box className="projects-info-container">
           <Box className="projects-detail-sec">
-            <Box>
+            <Box className="project-content-sec">
               <p className="heading-text">Instatickets</p>
               <p className="title-text">WEB APP & MOBILE APP</p>
               <p className="info-text">
@@ -58,7 +58,7 @@ const ProjectsPage = () => {
         </Box>
         <Box className="projects-info-container">
           <Box className="projects-detail-sec">
-            <Box>
+            <Box className="project-content-sec">
               <p className="heading-text">Instatickets</p>
               <p className="title-text">WEB APP & MOBILE APP</p>
               <p className="info-text">
@@ -87,7 +87,7 @@ const ProjectsPage = () => {
         </Box>
         <Box className="projects-info-container">
           <Box className="projects-detail-sec">
-            <Box>
+            <Box className="project-content-sec">
               <p className="heading-text">Instatickets</p>
               <p className="title-text">WEB APP & MOBILE APP</p>
               <p className="info-text">
@@ -116,7 +116,7 @@ const ProjectsPage = () => {
         </Box>
         <Box className="projects-info-container">
           <Box className="projects-detail-sec">
-            <Box>
+            <Box className="project-content-sec">
               <p className="heading-text">Instatickets</p>
               <p className="title-text">WEB APP & MOBILE APP</p>
               <p className="info-text">

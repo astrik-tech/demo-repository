@@ -30,7 +30,8 @@ body {
   }
   .main-header-container {
     color: #ffffff;
-    position: absolute;
+    position: fixed;
+    backdrop-filter: blur(12px);
     z-index: 999;
     width: 100%;
     left: 0;

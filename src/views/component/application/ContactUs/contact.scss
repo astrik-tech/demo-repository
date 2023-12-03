@@ -55,7 +55,7 @@
     font-family: $dmSansFont;
     font-weight: 400;
     padding-bottom: 150px;
-    @media screen and (min-width: 325px) and (max-width: 426px) {
+    @media screen and (min-width: 320px) and (max-width: 426px) {
       font-size: 18px;
     }
   }
@@ -79,7 +79,7 @@
       font-weight: 500;
       line-height: 22.5px;
       padding-bottom: 20px;
-      @media screen and (min-width: 320px) and (max-width: 376px) {
+      @media screen and (min-width: 320px) and (max-width: 426px) {
         font-size: 20px;
       }
     }
@@ -104,6 +104,9 @@
           font-family: $regulerFont;
           font-weight: 400;
           padding-bottom: 10px;
+          @media screen and (min-width: 320px) and (max-width: 426px) {
+            font-size: 17px;
+          }
         }
         .field-label-text {
           width: 100%;
@@ -129,6 +132,9 @@
           font-family: $regulerFont;
           font-weight: 400;
           padding-bottom: 10px;
+          @media screen and (min-width: 320px) and (max-width: 426px) {
+            font-size: 17px;
+          }
         }
         .field-label-text {
           width: 100%;

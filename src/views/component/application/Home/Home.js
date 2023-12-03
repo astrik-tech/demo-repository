@@ -303,6 +303,7 @@ const HomePage = () => {
               );
             })}
           </Box>
+
           <Box className="our-work-container">
             <Typography className="heading-work-text t-center">
               Our Work
@@ -310,7 +311,9 @@ const HomePage = () => {
             <p className="text-font t-center">
               A few handpicked projects for your pleasure
             </p>
-            <CustomCard />
+            <Box>
+              <CustomCard />
+            </Box>
             <Box className="lets-work-together">Let’s work Together</Box>
             <Box className="mt-200 mb-50">
               <Box className="people-think-container content-center">
