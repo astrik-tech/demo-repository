@@ -1,11 +1,17 @@
 @import "./veriables.scss";
 
+html {
+  height: 100%;
+  background-color: $color-black !important;
+}
+
 body {
   margin: 0;
   padding: 0;
   box-sizing: border-box;
   outline: none;
   color: $color-light-black !important;
+  background-color: $color-black !important;
   font-family: $regulerFont !important;
 
   .header-font {
@@ -90,7 +96,7 @@ body {
     font-weight: 500;
     word-wrap: break-word;
     @media screen and (min-width: 320px) and (max-width: 440px) {
-      color: $color-black;
+      // color: $color-black;
     }
   }
   .header-right-container {
@@ -105,12 +111,26 @@ body {
     font-family: DM Sans;
   }
 
-  //  .drawer-main-sec{
-  //   .MuiDrawer-paper{
+  // .drawer-main-sec {
+  //   .MuiDrawer-paper {
   //     background-color: #222222;
   //     color: #ffffff;
   //   }
-  //  }
+  // }
+
+  .drawer-main-sec {
+    .MuiDrawer-paper {
+      background-color: rgba(0, 0, 0, 0.8) !important;
+      color: #f0f0dc;
+      // border: 1px solid #f0f0dc;
+    }
+    .drawer-icon {
+      margin: 0px;
+      padding: 0px 10px 0px 0px;
+      min-width: 29% !important;
+      color: #f0f0dc !important;
+    }
+  }
 
   .layout-wrapper {
     background-image: url(../images/effect_background.png);
@@ -188,8 +208,10 @@ body {
 a {
   text-decoration: none;
   color: white;
-  @media screen and (min-width: 320px) and (max-width: 425px) {
+  @media screen and (min-width: 320px) and (max-width: 440px) {
     color: black;
+    display: flex;
+    align-items: center;
   }
 }
 

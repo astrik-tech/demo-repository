@@ -9,6 +9,10 @@ import ListItem from "@mui/material/ListItem";
 import ListItemText from "@mui/material/ListItemText";
 import { NavLink, useLocation, useNavigate } from "react-router-dom";
 import star from "../../assets/images/star.svg";
+import HomeIcon from "@mui/icons-material/Home";
+import ProjectIcon from "@mui/icons-material/Science";
+import InfoIcon from "@mui/icons-material/Info";
+import { ListItemIcon } from "@mui/material";
 
 const TopBar = () => {
   const location = useLocation();
@@ -115,6 +119,9 @@ const TopBar = () => {
             <List>
               <ListItem onClick={handleDrawerClose}>
                 <NavLink to={"/home"} activeClassName="active-link">
+                  <ListItemIcon>
+                    <HomeIcon className="drawer-icon" />
+                  </ListItemIcon>
                   <ListItemText
                     className={`heading-sans-text ${
                       isHomeRoute ? "active-link" : ""
@@ -125,6 +132,9 @@ const TopBar = () => {
               </ListItem>
               <ListItem onClick={handleDrawerClose}>
                 <NavLink to={"/project"} activeClassName="active-link">
+                  <ListItemIcon>
+                    <ProjectIcon className="drawer-icon" />
+                  </ListItemIcon>
                   <ListItemText
                     className={`heading-sans-text ${
                       isProjectsRoute ? "active-link" : ""
@@ -135,6 +145,9 @@ const TopBar = () => {
               </ListItem>
               <ListItem onClick={handleDrawerClose}>
                 <NavLink to={"/about"} activeClassName="active-link">
+                  <ListItemIcon>
+                    <InfoIcon className="drawer-icon" />
+                  </ListItemIcon>
                   <ListItemText
                     className={`heading-sans-text ${
                       isAboutRoute ? "active-link" : ""
