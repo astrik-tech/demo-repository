@@ -119,8 +119,8 @@ const TopBar = () => {
             <List>
               <ListItem onClick={handleDrawerClose}>
                 <NavLink to={"/home"} activeClassName="active-link">
-                  <ListItemIcon>
-                    <HomeIcon className="drawer-icon" />
+                  <ListItemIcon className="drawer-icon">
+                    <HomeIcon />
                   </ListItemIcon>
                   <ListItemText
                     className={`heading-sans-text ${
@@ -132,8 +132,8 @@ const TopBar = () => {
               </ListItem>
               <ListItem onClick={handleDrawerClose}>
                 <NavLink to={"/project"} activeClassName="active-link">
-                  <ListItemIcon>
-                    <ProjectIcon className="drawer-icon" />
+                  <ListItemIcon className="drawer-icon">
+                    <ProjectIcon />
                   </ListItemIcon>
                   <ListItemText
                     className={`heading-sans-text ${
@@ -145,8 +145,8 @@ const TopBar = () => {
               </ListItem>
               <ListItem onClick={handleDrawerClose}>
                 <NavLink to={"/about"} activeClassName="active-link">
-                  <ListItemIcon>
-                    <InfoIcon className="drawer-icon" />
+                  <ListItemIcon className="drawer-icon">
+                    <InfoIcon />
                   </ListItemIcon>
                   <ListItemText
                     className={`heading-sans-text ${

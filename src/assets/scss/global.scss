@@ -122,12 +122,16 @@ body {
     .MuiDrawer-paper {
       background-color: rgba(0, 0, 0, 0.8) !important;
       color: #f0f0dc;
+      max-width: 50%;
+      width: 100%;
+      transition: transform 0.3s ease-in-out !important;
+
       // border: 1px solid #f0f0dc;
     }
     .drawer-icon {
       margin: 0px;
       padding: 0px 10px 0px 0px;
-      min-width: 29% !important;
+      min-width: 20% !important;
       color: #f0f0dc !important;
     }
   }
