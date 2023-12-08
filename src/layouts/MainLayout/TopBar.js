@@ -10,6 +10,7 @@ import ListItemText from "@mui/material/ListItemText";
 import { NavLink, useLocation, useNavigate } from "react-router-dom";
 import star from "../../assets/images/star.svg";
 import HomeIcon from "@mui/icons-material/Home";
+import CloseIcon from "@mui/icons-material/Close";
 import ProjectIcon from "@mui/icons-material/Science";
 import InfoIcon from "@mui/icons-material/Info";
 import { ListItemIcon } from "@mui/material";
@@ -106,13 +107,19 @@ const TopBar = () => {
             <img className="home-img" src={star} alt="" />
           </Box>
           <Box className="header-logo">ASTRIK</Box>
-          <IconButton id="account-menu-list" onClick={handleDrawerOpen}>
-            <MenuIcon />
-          </IconButton>
+          {drawerOpen ? (
+            <IconButton id="account-menu-list" onClick={handleDrawerClose}>
+              <CloseIcon />
+            </IconButton>
+          ) : (
+            <IconButton id="account-menu-list" onClick={handleDrawerOpen}>
+              <MenuIcon />
+            </IconButton>
+          )}
 
           <Drawer
             className="drawer-main-sec"
-            anchor="left"
+            anchor="right"
             open={drawerOpen}
             onClose={handleDrawerClose}
           >
@@ -165,71 +172,3 @@ const TopBar = () => {
 };
 
 export default TopBar;
-
-// import React, { useState } from "react";
-// import Box from "@mui/material/Box";
-// import Hidden from "@mui/material/Hidden";
-// import IconButton from "@mui/material/IconButton";
-// import MenuIcon from "@mui/icons-material/Menu";
-// import Drawer from "@mui/material/Drawer";
-// import List from "@mui/material/List";
-// import ListItem from "@mui/material/ListItem";
-// import ListItemText from "@mui/material/ListItemText";
-// import { Link } from "react-router-dom";
-
-// const TopBar = () => {
-//   const [drawerOpen, setDrawerOpen] = useState(false);
-
-//   const handleDrawerOpen = () => {
-//     setDrawerOpen(true);
-//   };
-
-//   const handleDrawerClose = () => {
-//     setDrawerOpen(false);
-//   };
-
-//   return (
-//     <>
-//       <Hidden smDown>
-//         <Box className="main-header-container header-font">
-//           <Box>ASTRIK</Box>
-//           <Box className="header-center-container">
-//             <Link to={"/"}>
-//               <Box>HOME</Box>
-//             </Link>
-//             <Link to={"/project"}>
-//               <Box>PROJECTS</Box>
-//             </Link>
-//             <Link to={"/project"}>
-//               <Box>ABOUT US</Box>
-//             </Link>
-//           </Box>
-//           <Box className="header-right-container">Get in Touch !</Box>
-//         </Box>
-//       </Hidden>
-//       <Hidden smUp>
-//         <Box>
-//           <IconButton id="account-menu-list" onClick={handleDrawerOpen}>
-//             <MenuIcon />
-//           </IconButton>
-
-//           <Drawer anchor="left" open={drawerOpen} onClose={handleDrawerClose}>
-//             <List>
-//               <ListItem onClick={handleDrawerClose}>
-//                 <ListItemText primary="HOME" />
-//               </ListItem>
-//               <ListItem onClick={handleDrawerClose}>
-//                 <ListItemText primary="PROJECTS" />
-//               </ListItem>
-//               <ListItem onClick={handleDrawerClose}>
-//                 <ListItemText primary="ABOUT US" />
-//               </ListItem>
-//             </List>
-//           </Drawer>
-//         </Box>
-//       </Hidden>
-//     </>
-//   );
-// };
-
-// export default TopBar;

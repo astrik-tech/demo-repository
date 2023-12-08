@@ -25,8 +25,6 @@ const CustomPagination = () => {
             defaultPage={1}
             siblingCount={0}
             boundaryCount={1}
-            // variant="outlined"
-            // color="secondary"
           />
         </Stack>
       </Box>

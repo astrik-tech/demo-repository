@@ -3,8 +3,6 @@ import { Box } from "@mui/material";
 
 const AnimationBox = styled(Box)`
   ${({ theme }) => `
-  // padding:25px 0px 25px 25px;
-  // max-height:400px;
   max-width:325px;
   width:100%;
   height:100%;
@@ -20,18 +18,6 @@ const AnimationBox = styled(Box)`
     duration: theme.transitions.duration.standard,
   })};
 
-  // @media screen and (min-width: 320px) and (max-width: 440px) {
-  //   // max-height: 290px; 
-  //   // max-width: 275px;   
-  //   width:100%;
-  //   height:100%;
-  //   margin-bottom : 170px;
-  // }
-
-  // @media screen and (min-width: 768px) and (max-width: 1024px) {
-  //   margin-bottom : 100px;
-  //   height:auto;
-  // }
   @media (max-width:440px) {
     max-width:100%
   }

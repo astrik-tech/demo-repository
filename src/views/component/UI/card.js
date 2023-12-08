@@ -1,12 +1,5 @@
 import React from "react";
-import {
-  Box,
-  CardActionArea,
-  CardMedia,
-  CardContent,
-  Typography,
-  Card,
-} from "@mui/material";
+import { Box } from "@mui/material";
 import work from "../../../assets/images/work-img.png";
 import "./card.scss";
 
