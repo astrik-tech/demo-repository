@@ -9,7 +9,7 @@ const ContactUsPage = () => {
   return (
     <>
       <Box className="main-wrapper-contact">
-        <Box className="logo-main-container">
+        <Box className="logo-main-container t-pointer">
           <Box>
             <img className="contact-img" src={logo} alt="" />
           </Box>
@@ -23,9 +23,9 @@ const ContactUsPage = () => {
           </Typography>
         </Box>
         <Box className="t-right">
-          <img className="light-img" src={light} alt="" />
+          <img className="light-img t-pointer" src={light} alt="" />
         </Box>
-        <Box className="make-it-happen-container">
+        <Box className="make-it-happen-container t-pointer">
           <Typography className="make-it-happen-title">
             Let's make it happen!
           </Typography>

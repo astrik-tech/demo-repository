@@ -14,8 +14,10 @@ const AboutPage = () => {
   return (
     <>
       <Box className="main-wrapper-about">
-        <Typography className="heading-about-text">Who are we?</Typography>
-        <p className="text-font">
+        <Typography className="heading-about-text t-pointer">
+          Who are we?
+        </Typography>
+        <p className="text-font t-pointer">
           We are a dynamic and innovative company, passionate about delivering
           exceptional results for our clients. Driven by our core values of
           integrity, creativity, and excellence, we have a strong track record
@@ -26,7 +28,7 @@ const AboutPage = () => {
           exceeds expectations. That's who we are - a company that puts people
           first and delivers results that speak for themselves.
         </p>
-        <Box className="main-who-astrik-container t-center">
+        <Box className="main-who-astrik-container t-center t-pointer">
           <Box className="who-astrik-container">
             <img src={star} alt="" />
             <span>
@@ -38,10 +40,10 @@ const AboutPage = () => {
           </p>
           <img className="abouts-img" src={about} alt="" />
         </Box>
-        <Typography className="heading-about-text">
+        <Typography className="heading-about-text t-pointer">
           What makes Us Different?
         </Typography>
-        <p className="text-font">
+        <p className="text-font t-pointer">
           Our unique blend of expertise, innovation, and dedication sets us
           apart. We have a deep understanding of our industry and the needs of
           our customers, which enables us to provide customized solutions that
@@ -51,7 +53,7 @@ const AboutPage = () => {
           put, we're a game-changer in our field.
         </p>
         <Box className="abouts-diffrents-main-section">
-          <Box className="abouts-diffrents-container">
+          <Box className="abouts-diffrents-container t-pointer">
             <Box className="left-diffrents-part">
               <img className="diffrents-imgs" src={inclusive} alt="" />
             </Box>
@@ -63,7 +65,7 @@ const AboutPage = () => {
               </p>
             </Box>
           </Box>
-          <Box className="abouts-diffrents-container">
+          <Box className="abouts-diffrents-container t-pointer">
             <Box className="left-diffrents-part">
               <p className="diffrents-title t-start">Purpose-driven</p>
               <p className="diffrents-para t-start">
@@ -75,7 +77,7 @@ const AboutPage = () => {
               <img className="diffrents-imgs" src={purposeDriven} alt="" />
             </Box>
           </Box>
-          <Box className="abouts-diffrents-container">
+          <Box className="abouts-diffrents-container t-pointer">
             <Box className="left-diffrents-part">
               <img className="diffrents-imgs" src={agile} alt="" />
             </Box>
@@ -87,7 +89,7 @@ const AboutPage = () => {
               </p>
             </Box>
           </Box>
-          <Box className="abouts-diffrents-container">
+          <Box className="abouts-diffrents-container t-pointer">
             <Box className="left-diffrents-part">
               <p className="diffrents-title t-start">Customer-obsessed</p>
               <p className="diffrents-para t-start">
@@ -99,7 +101,7 @@ const AboutPage = () => {
               <img className="diffrents-imgs" src={customerObsessed} alt="" />
             </Box>
           </Box>
-          <Box className="abouts-diffrents-container">
+          <Box className="abouts-diffrents-container t-pointer">
             <Box className="left-diffrents-part">
               <img className="diffrents-imgs" src={bold} alt="" />
             </Box>

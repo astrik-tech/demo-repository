@@ -1,7 +1,7 @@
 @import "../../../../assets/scss/veriables.scss";
 
 .main-wrapper-home {
-  padding: 200px 85px 0px 85px;
+  padding: 170px 85px 0px 85px;
 
   @media (max-width: 1024px) {
     padding: 130px 20px 0px 20px;
@@ -621,7 +621,8 @@
 
   @media (max-width: 440px) {
     display: block;
-    margin-top: -20px;
+    // margin-top: -20px;
+    margin-top: 140px;
   }
   .home-img {
     animation: grow-and-shrink 2000ms;

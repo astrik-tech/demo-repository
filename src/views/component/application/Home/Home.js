@@ -1,7 +1,8 @@
 import React, { useState } from "react";
 import { Avatar, Box, Grid, Typography } from "@mui/material";
 import logo from "../../../../assets/images/logo.svg";
-import mobileLogo from "../../../../assets/images/mobile_cube_bg.png";
+// import mobileLogo from "../../../../assets/images/mobile_cube_bg.png";
+import mobileCubeLogo from "../../../../assets/images/mobile_cube_logo.png";
 import webDev from "../../../../assets/images/web_dev.png";
 import appDev from "../../../../assets/images/app_dev.png";
 import cloudServiceLogo from "../../../../assets/images/cloud_service_logo.png";
@@ -16,6 +17,7 @@ import sarahhDp from "../../../../assets/images/sarah_dp.svg";
 // import workBack from "../../../../assets/images/work-back-img.png";
 // import work from "../../../../assets/images/work-img.png";
 import AnimationBox from "../../../component/UI/animationBox";
+// import Xarrow from "react-xarrows";
 import "./home.scss";
 import Footer from "../../UI/footer";
 import CustomCard from "../../UI/card";
@@ -173,7 +175,7 @@ const HomePage = () => {
     <>
       <Box className="main-wrapper-home">
         <Box className="home-img-container">
-          <Box className="logo-content">
+          <Box className="logo-content t-pointer">
             <Typography variant="h6" className="logo-content-text">
               Welcome to
             </Typography>
@@ -182,7 +184,7 @@ const HomePage = () => {
             </Typography>
           </Box>
 
-          <Box className="logo-main-conainer">
+          <Box className="logo-main-conainer t-pointer">
             <Typography variant="h6" className="logo-content-subtext">
               We define
             </Typography>
@@ -191,8 +193,8 @@ const HomePage = () => {
               the future.
             </Typography>
           </Box>
-          <Box className="responsive-logo-main-conainer">
-            <img className="home-img" src={mobileLogo} alt="" />
+          <Box className="responsive-logo-main-conainer t-pointer">
+            <img className="home-img" src={mobileCubeLogo} alt="" />
             <Typography variant="h6" className="logo-content-subtext">
               We define the future.
             </Typography>
@@ -201,14 +203,14 @@ const HomePage = () => {
         <Box>
           <Box className="info-main-container">
             <Box className="info-container">
-              <p className="text-font-public">
+              <p className="text-font-public t-pointer">
                 We build software solutions that empower businesses to thrive.
                 Our customer-centric approach and proven technology expertise
                 help us deliver high-performance, scalable applications that
                 drive results for our clients.
               </p>
             </Box>
-            <Box className="content-center">
+            <Box className="content-center t-pointer">
               <p className="text-font-sans t-center">Got an Idea? Jump in!</p>
               <Box className="create-something">
                 Let’s Create Something Cool!
@@ -216,7 +218,7 @@ const HomePage = () => {
             </Box>
           </Box>
         </Box>
-        <Box className="our-process-container">
+        <Box className="our-process-container t-pointer">
           <Typography className="heading-our-text t-center">
             Our Process
           </Typography>
@@ -241,7 +243,7 @@ const HomePage = () => {
             })}
           </Box>
         </Box>
-        <Box className="what-do-container">
+        <Box className="what-do-container t-pointer">
           <Box className="what-do-title-container">
             <Typography className="what-do-text">What do we do?</Typography>
             <Typography className="learn-text">
@@ -304,7 +306,7 @@ const HomePage = () => {
             })}
           </Box>
 
-          <Box className="our-work-container">
+          <Box className="our-work-container t-pointer">
             <Typography className="heading-work-text t-center">
               Our Work
             </Typography>

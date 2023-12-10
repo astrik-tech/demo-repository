@@ -13,7 +13,7 @@ const ProjectsPage = () => {
   return (
     <>
       <Box className="main-wrapper-projects">
-        <Box className="all-projects-container">
+        <Box className="all-projects-container t-pointer">
           <Typography className="heading-projects-text">
             All Projects
           </Typography>
@@ -29,7 +29,7 @@ const ProjectsPage = () => {
         </Box>
         <Box className="projects-info-container">
           <Box className="projects-detail-sec">
-            <Box className="project-content-sec">
+            <Box className="project-content-sec t-pointer">
               <p className="heading-text">Instatickets</p>
               <p className="title-text">WEB APP & MOBILE APP</p>
               <p className="info-text">
@@ -43,7 +43,7 @@ const ProjectsPage = () => {
                 View complete Presentation
                 <span>
                   <img
-                    className="projects-img"
+                    className="projects-img t-pointer"
                     style={{ marginLeft: "12.09px" }}
                     src={Vector}
                     alt=""
@@ -52,13 +52,13 @@ const ProjectsPage = () => {
               </p>
             </Box>
             <Box>
-              <img className="projects-img" src={Project1} alt="" />
+              <img className="projects-img t-pointer" src={Project1} alt="" />
             </Box>
           </Box>
         </Box>
         <Box className="projects-info-container">
           <Box className="projects-detail-sec">
-            <Box className="project-content-sec">
+            <Box className="project-content-sec t-pointer">
               <p className="heading-text">Instatickets</p>
               <p className="title-text">WEB APP & MOBILE APP</p>
               <p className="info-text">
@@ -72,7 +72,7 @@ const ProjectsPage = () => {
                 View complete Presentation
                 <span>
                   <img
-                    className="projects-img"
+                    className="projects-img t-pointer"
                     style={{ marginLeft: "12.09px" }}
                     src={Vector}
                     alt=""
@@ -81,13 +81,13 @@ const ProjectsPage = () => {
               </p>
             </Box>
             <Box>
-              <img className="projects-img" src={Project2} alt="" />
+              <img className="projects-img t-pointer" src={Project2} alt="" />
             </Box>
           </Box>
         </Box>
         <Box className="projects-info-container">
           <Box className="projects-detail-sec">
-            <Box className="project-content-sec">
+            <Box className="project-content-sec t-pointer">
               <p className="heading-text">Instatickets</p>
               <p className="title-text">WEB APP & MOBILE APP</p>
               <p className="info-text">
@@ -101,7 +101,7 @@ const ProjectsPage = () => {
                 View complete Presentation
                 <span>
                   <img
-                    className="projects-img"
+                    className="projects-img t-pointer"
                     style={{ marginLeft: "12.09px" }}
                     src={Vector}
                     alt=""
@@ -110,13 +110,13 @@ const ProjectsPage = () => {
               </p>
             </Box>
             <Box>
-              <img className="projects-img" src={Project3} alt="" />
+              <img className="projects-img t-pointer" src={Project3} alt="" />
             </Box>
           </Box>
         </Box>
         <Box className="projects-info-container">
           <Box className="projects-detail-sec">
-            <Box className="project-content-sec">
+            <Box className="project-content-sec t-pointer">
               <p className="heading-text">Instatickets</p>
               <p className="title-text">WEB APP & MOBILE APP</p>
               <p className="info-text">
@@ -130,7 +130,7 @@ const ProjectsPage = () => {
                 View complete Presentation
                 <span>
                   <img
-                    className="projects-img"
+                    className="projects-img t-pointer"
                     style={{ marginLeft: "12.09px" }}
                     src={Vector}
                     alt=""
@@ -139,13 +139,13 @@ const ProjectsPage = () => {
               </p>
             </Box>
             <Box>
-              <img className="projects-img" src={Project4} alt="" />
+              <img className="projects-img t-pointer" src={Project4} alt="" />
             </Box>
           </Box>
         </Box>
         <CustomPagination />
         <Box className="lets-work-together-box">
-          <Box className="lets-work-togethe">Lets Work Together!</Box>
+          <Box className="lets-work-togethe t-pointer">Lets Work Together!</Box>
         </Box>
       </Box>
       <Footer />

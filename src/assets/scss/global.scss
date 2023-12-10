@@ -34,6 +34,9 @@ body {
   .content-center {
     margin: 0 auto;
   }
+  .t-pointer {
+    cursor: pointer;
+  }
   .main-header-container {
     color: #ffffff;
     position: fixed;
@@ -42,7 +45,8 @@ body {
     width: 100%;
     left: 0;
     top: 0;
-    border-bottom: 1px solid rgba(106, 102, 94, 1);
+    // border-bottom: 1px solid rgba(106, 102, 94, 1);
+    border-bottom: 1px solid #34312a;
     .main-header-row {
       display: flex;
       justify-content: space-between;
@@ -118,20 +122,25 @@ body {
   //   }
   // }
 
+  .drawer-open {
+    filter: blur(8px) !important;
+  }
   .drawer-main-sec {
     .MuiDrawer-paper {
-      background-color: rgba(0, 0, 0, 0.9) !important;
+      // background-color: rgba(0, 0, 0, 0.9) !important;
+      background-color: #201e17 !important;
       color: #f0f0dc;
-      max-width: 50%;
+      max-width: 70%;
       width: 100%;
       transition: transform 0.3s ease-in-out !important;
-
+      backdrop-filter: blur(8px);
+      border-radius: 20px 0px 0px 20px;
       // border: 1px solid #f0f0dc;
     }
     .drawer-icon {
       margin: 0px;
       padding: 0px 10px 0px 0px;
-      min-width: 20% !important;
+      // min-width: 20% !important;
       color: #f0f0dc !important;
     }
   }
@@ -149,7 +158,9 @@ body {
     background-position: top;
     position: relative;
     @media screen and (min-width: 320px) and (max-width: 440px) {
-      background-image: url(../images/black_background.png);
+      // background-image: url(../images/black_background.png);
+      background-image: url(../images/mobile_effect.svg);
+      background-size: contain;
     }
   }
 
@@ -221,4 +232,7 @@ a {
 
 .active-link {
   color: #31742d !important;
+}
+.active-bg-color {
+  background-color: rgb(36, 57, 31) !important;
 }

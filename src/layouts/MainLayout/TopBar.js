@@ -103,7 +103,7 @@ const TopBar = () => {
               : ""
           }`}
         >
-          <Box className="header-logo">
+          <Box className={`header-logo ${drawerOpen ? "drawer-open" : ""}`}>
             <img className="home-img" src={star} alt="" />
           </Box>
           <Box className="header-logo">ASTRIK</Box>
@@ -125,6 +125,17 @@ const TopBar = () => {
           >
             <List>
               <ListItem onClick={handleDrawerClose}>
+                <ListItemIcon className="drawer-icon">
+                  <img className="drawer-icon" src={star} alt="" />
+                </ListItemIcon>
+                <ListItemText primary="ASTRIK" />
+              </ListItem>
+              <ListItem
+                onClick={handleDrawerClose}
+                className={`heading-sans-text ${
+                  isHomeRoute ? "active-bg-color" : ""
+                }`}
+              >
                 <NavLink to={"/home"} activeClassName="active-link">
                   <ListItemIcon className="drawer-icon">
                     <HomeIcon />
@@ -137,7 +148,12 @@ const TopBar = () => {
                   />
                 </NavLink>
               </ListItem>
-              <ListItem onClick={handleDrawerClose}>
+              <ListItem
+                onClick={handleDrawerClose}
+                className={`heading-sans-text ${
+                  isProjectsRoute ? "active-bg-color" : ""
+                }`}
+              >
                 <NavLink to={"/project"} activeClassName="active-link">
                   <ListItemIcon className="drawer-icon">
                     <ProjectIcon />
@@ -150,7 +166,12 @@ const TopBar = () => {
                   />
                 </NavLink>
               </ListItem>
-              <ListItem onClick={handleDrawerClose}>
+              <ListItem
+                onClick={handleDrawerClose}
+                className={`heading-sans-text ${
+                  isAboutRoute ? "active-bg-color" : ""
+                }`}
+              >
                 <NavLink to={"/about"} activeClassName="active-link">
                   <ListItemIcon className="drawer-icon">
                     <InfoIcon />
