@@ -132,7 +132,7 @@ body {
       color: #f0f0dc;
       max-width: 70%;
       width: 100%;
-      transition: transform 0.3s ease-in-out !important;
+      transition: transform 0.9s ease-in-out !important;
       backdrop-filter: blur(8px);
       border-radius: 20px 0px 0px 20px;
       // border: 1px solid #f0f0dc;
@@ -211,6 +211,9 @@ body {
   .contact-layout-wrapper {
     background-image: url(../images/Contact_Dot_Background.png);
     padding-top: 98px;
+    @media screen and (min-width: 320px) and (max-width: 440px) {
+      background-size: cover;
+    }
   }
 
   // .main-wrapper {

@@ -7,7 +7,7 @@ import Drawer from "@mui/material/Drawer";
 import List from "@mui/material/List";
 import ListItem from "@mui/material/ListItem";
 import ListItemText from "@mui/material/ListItemText";
-import { NavLink, useLocation, useNavigate } from "react-router-dom";
+import { NavLink, useLocation } from "react-router-dom";
 import star from "../../assets/images/star.svg";
 import HomeIcon from "@mui/icons-material/Home";
 import CloseIcon from "@mui/icons-material/Close";
@@ -17,7 +17,7 @@ import { ListItemIcon } from "@mui/material";
 
 const TopBar = () => {
   const location = useLocation();
-  const navigate = useNavigate();
+  // const navigate = useNavigate();
 
   const isHomeRoute =
     location.pathname === "" ||
@@ -84,7 +84,9 @@ const TopBar = () => {
             </Box>
             <Box
               className="header-right-container"
-              onClick={() => navigate("/contact")}
+              onClick={() => {
+                window.location.href = "/contact";
+              }}
             >
               Get in Touch !
             </Box>
