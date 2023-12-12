@@ -1,18 +1,32 @@
+import React, { useEffect, useRef } from "react";
 import { Box, Divider, Typography } from "@mui/material";
 import Project1 from "../../../../assets/images/project1.png";
 import Project2 from "../../../../assets/images/project2.png";
 import Project3 from "../../../../assets/images/project3.png";
 import Project4 from "../../../../assets/images/project4.png";
 import Vector from "../../../../assets/images/Vector.png";
-import React from "react";
 import "./projects.scss";
 import Footer from "../../UI/footer";
 import CustomPagination from "../../UI/pagination";
 
 const ProjectsPage = () => {
+  const mainWrapperRef = useRef();
+
+  useEffect(() => {
+    // Scroll to the top of the main wrapper when the component mounts
+    mainWrapperRef.current.scrollIntoView({
+      behavior: "smooth",
+    });
+
+    // Optionally, you can add a cleanup function to handle scrolling when the component unmounts
+    return () => {
+      // Add cleanup logic if needed
+    };
+  }, []);
+
   return (
     <>
-      <Box className="main-wrapper-projects">
+      <Box className="main-wrapper-projects" ref={mainWrapperRef}>
         <Box className="all-projects-container t-pointer">
           <Typography className="heading-projects-text">
             All Projects

@@ -188,7 +188,9 @@ const HomePage = () => {
             <Typography variant="h6" className="logo-content-subtext">
               We define
             </Typography>
-            <img className="home-img" src={logo} alt="" />
+            <div className="radiant-container">
+              <img className="home-img" src={logo} alt="" />
+            </div>
             <Typography variant="h6" className="logo-content-subtext">
               the future.
             </Typography>

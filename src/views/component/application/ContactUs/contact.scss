@@ -54,7 +54,7 @@
     font-size: 24px;
     font-family: $dmSansFont;
     font-weight: 400;
-    padding-bottom: 150px;
+    // padding-bottom: 150px;
     @media screen and (min-width: 320px) and (max-width: 440px) {
       font-size: 18px;
     }
@@ -95,7 +95,7 @@
     .make-it-happen-info {
       display: flex;
       gap: 50px;
-      @media screen and (min-width: 320px) and (max-width: 440px) {
+      @media screen and (min-width: 320px) and (max-width: 768px) {
         display: block;
       }
       .make-it-happen-details {
@@ -104,27 +104,45 @@
           font-family: $regulerFont;
           font-weight: 400;
           padding-bottom: 10px;
-          @media screen and (min-width: 320px) and (max-width: 440px) {
+          @media screen and (min-width: 320px) and (max-width: 768px) {
             font-size: 17px;
           }
         }
         .field-label-text {
           width: 100%;
+          min-width: 375px;
+          @media screen and (min-width: 320px) and (max-width: 1024px) {
+            min-width: auto !important;
+          }
+          .MuiInputBase-colorPrimary {
+            border: none !important;
+            outline: none !important;
+          }
           .MuiInputBase-root {
             border-radius: 12px;
             // background-color: rgba(32, 29, 23, 1);
-            background-color: #f0f0dc;
+            background-color: #201d17;
+            border: none !important;
+            outline: none !important;
+
+            &:focus {
+              outline: none;
+            }
+            .MuiOutlinedInput-notchedOutline {
+              border: none;
+            }
           }
-          .MuiInputLabel-root {
+          .MuiInputBase-input {
             font-size: 18px;
             font-family: $regulerFont;
             font-weight: 300;
+            color: #6a665e;
           }
         }
       }
       .make-it-subject-dicussion {
         width: 100%;
-        @media screen and (min-width: 320px) and (max-width: 440px) {
+        @media screen and (min-width: 320px) and (max-width: 768px) {
           margin-top: 20px;
         }
         .subject-discussion-text {
@@ -138,14 +156,21 @@
         }
         .field-label-text {
           width: 100%;
+          textarea {
+            color: #6a665e;
+          }
           .MuiInputBase-root {
             border-radius: 12px;
             background-color: rgba(32, 29, 23, 1);
+            .MuiOutlinedInput-notchedOutline {
+              border: none;
+            }
           }
           .MuiInputLabel-root {
             font-size: 18px;
             font-family: $regulerFont;
             font-weight: 300;
+            color: #6a665e;
           }
         }
       }

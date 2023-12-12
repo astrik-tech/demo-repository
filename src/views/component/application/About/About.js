@@ -1,3 +1,4 @@
+import React, { useEffect, useRef } from "react";
 import { Box, Typography } from "@mui/material";
 import star from "../../../../assets/images/star_astrik.png";
 import about from "../../../../assets/images/about_img.webp";
@@ -6,14 +7,24 @@ import bold from "../../../../assets/images/bold.png";
 import agile from "../../../../assets/images/agile.png";
 import purposeDriven from "../../../../assets/images/purpose_driven.png";
 import customerObsessed from "../../../../assets/images/customer_obsessed.png";
-import React from "react";
 import "./about.scss";
 import Footer from "../../UI/footer";
 
 const AboutPage = () => {
+  const mainWrapperRef = useRef();
+
+  useEffect(() => {
+    // Scroll to the top of the main wrapper when the component mounts
+    mainWrapperRef.current.scrollIntoView({ behavior: "smooth" });
+
+    // Optionally, you can add a cleanup function to handle scrolling when the component unmounts
+    return () => {
+      // Add cleanup logic if needed
+    };
+  }, []);
   return (
     <>
-      <Box className="main-wrapper-about">
+      <Box className="main-wrapper-about" ref={mainWrapperRef}>
         <Typography className="heading-about-text t-pointer">
           Who are we?
         </Typography>

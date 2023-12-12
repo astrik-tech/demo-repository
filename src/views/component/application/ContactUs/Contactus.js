@@ -40,7 +40,7 @@ const ContactUsPage = () => {
               <Typography className="field-title-text">Name</Typography>
               <TextField
                 className="field-label-text mb-35"
-                placeholder="Enter your Email ID"
+                placeholder="Enter your Name"
               />
               <Typography className="field-title-text">Email ID</Typography>
               <TextField
@@ -50,7 +50,7 @@ const ContactUsPage = () => {
               <Typography className="field-title-text">Phone Number</Typography>
               <TextField
                 className="field-label-text"
-                placeholder="Enter your Email ID"
+                placeholder="Enter your Phone Number"
               />
             </Box>
             <Box className="make-it-subject-dicussion">
@@ -58,13 +58,16 @@ const ContactUsPage = () => {
                 Subject of Discussion
               </Typography>
               <TextField
+                multiline
                 className="field-label-text"
-                inputProps={{
-                  style: {
-                    height: "314px",
-                  },
-                }}
-                label="Tell us about your idea in a nutshell - just a few sentences to get us excited! What are you hoping to achieve, and how can we help make it happen?"
+                // inputProps={{
+                //   style: {
+                //     height: "314px",
+                //   },
+                // }}
+                // maxRows={5}
+                rows={13}
+                placeholder="Tell us about your idea in a nutshell - just a few sentences to get us excited! What are you hoping to achieve, and how can we help make it happen?"
               />
             </Box>
           </Box>
