@@ -657,7 +657,7 @@
   .home-img {
     animation: grow-and-shrink 2000ms;
     animation-timing-function: ease-in-out;
-    animation-iteration-count: calc(2);
+    animation-iteration-count: calc(6);
     animation-direction: alternate;
     @keyframes grow-and-shrink {
       0% {
