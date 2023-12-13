@@ -1,4 +1,4 @@
-import React from "react";
+import React, { useState } from "react";
 import { Box, Divider, TextField } from "@mui/material";
 import twitter from "../../../assets/images/uil_twitter.svg";
 import linkdin from "../../../assets/images/uil_linkedin.svg";
@@ -8,6 +8,19 @@ import star from "../../../assets/images/star.svg";
 import "./footer.scss";
 
 const Footer = () => {
+  const [email, setEmail] = useState("");
+
+  const handlePressEnter = () => {
+    // Perform any action you want on pressing enter
+    // For example, you can clear the TextField
+    setEmail("");
+  };
+
+  const handleChange = (event) => {
+    // Update the email state as the user types
+    setEmail(event.target.value);
+  };
+
   return (
     <>
       <Box className="footer-main-container">
@@ -40,8 +53,10 @@ const Footer = () => {
             <TextField
               className="field-label-text mb-35"
               placeholder="Enter your Email ID"
+              value={email}
+              onChange={handleChange}
             />
-            <p className="press-enter-text">
+            <p className="press-enter-text" onClick={handlePressEnter}>
               Press <span className="enter-underline-text">ENTER</span>
             </p>
           </Box>

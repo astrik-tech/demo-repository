@@ -318,7 +318,14 @@ const HomePage = () => {
             <Box>
               <CustomCard />
             </Box>
-            <Box className="lets-work-together">Let’s work Together</Box>
+            <Box
+              className="lets-work-together"
+              onClick={() => {
+                window.location.href = "/contact";
+              }}
+            >
+              Let’s work Together
+            </Box>
             <Box className="mt-200 mb-50">
               <Box className="people-think-container content-center">
                 <Typography className="people-think-title">

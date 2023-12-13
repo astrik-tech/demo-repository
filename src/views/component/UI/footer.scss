@@ -86,13 +86,18 @@
       .MuiInputBase-root {
         border-radius: 12px;
         // background-color: rgba(32, 29, 23, 1);
-        background-color: #fff;
+        background-color: #201d17;
+        color: #f0f0f0;
         max-height: 43px;
+        .MuiOutlinedInput-notchedOutline {
+          border: 1px solid #f0f0f0;
+        }
       }
       .MuiInputLabel-root {
         font-size: 18px;
         font-family: $regulerFont;
         font-weight: 300;
+        color: #f0f0f0 !important;
         top: -3px;
       }
       .MuiOutlinedInput-notchedOutline {
