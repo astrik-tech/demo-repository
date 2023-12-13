@@ -1,16 +1,29 @@
 import { Box, Divider, TextField, Typography } from "@mui/material";
-import React from "react";
+import React, { useState } from "react";
 import Footer from "../../UI/footer";
 import logo from "../../../../assets/images/contact_logo.png";
 import light from "../../../../assets/images/light-img.png";
 import "./contact.scss";
 
 const ContactUsPage = () => {
+  const [name, setName] = useState("");
+  const [email, setEmail] = useState("");
+  const [phoneNumber, setPhoneNumber] = useState("");
+  const [discussionSubject, setDiscussionSubject] = useState("");
+
+  const handleEnterPress = () => {
+    // Perform any action you want on pressing enter
+    // For example, you can clear the TextField
+    setName("");
+    setEmail("");
+    setPhoneNumber("");
+    setDiscussionSubject("");
+  };
   return (
     <>
       <Box className="main-wrapper-contact">
         <Box className="logo-main-container t-pointer">
-          <Box>
+          <Box className="ellipse-shadow-contact-container">
             <img className="contact-img" src={logo} alt="" />
           </Box>
           <Typography variant="h6" className="logo-content-title">
@@ -41,16 +54,31 @@ const ContactUsPage = () => {
               <TextField
                 className="field-label-text mb-35"
                 placeholder="Enter your Name"
+                value={name}
+                onChange={(e) => setName(e.target.value)}
+                onKeyDown={(e) => {
+                  if (e.key === "Enter") handleEnterPress();
+                }}
               />
               <Typography className="field-title-text">Email ID</Typography>
               <TextField
                 className="field-label-text mb-35"
                 placeholder="Enter your Email ID"
+                value={email}
+                onChange={(e) => setEmail(e.target.value)}
+                onKeyDown={(e) => {
+                  if (e.key === "Enter") handleEnterPress();
+                }}
               />
               <Typography className="field-title-text">Phone Number</Typography>
               <TextField
                 className="field-label-text"
                 placeholder="Enter your Phone Number"
+                value={phoneNumber}
+                onChange={(e) => setPhoneNumber(e.target.value)}
+                onKeyDown={(e) => {
+                  if (e.key === "Enter") handleEnterPress();
+                }}
               />
             </Box>
             <Box className="make-it-subject-dicussion">
@@ -68,10 +96,15 @@ const ContactUsPage = () => {
                 // maxRows={5}
                 rows={13}
                 placeholder="Tell us about your idea in a nutshell - just a few sentences to get us excited! What are you hoping to achieve, and how can we help make it happen?"
+                value={discussionSubject}
+                onChange={(e) => setDiscussionSubject(e.target.value)}
+                // onKeyDown={(e) => {
+                //   if (e.key === "Enter") handleEnterPress();
+                // }}
               />
             </Box>
           </Box>
-          <Box className="make-it-happen-box">
+          <Box className="make-it-happen-box" onClick={handleEnterPress}>
             <Box className="make-it-happen">Make it Happen!</Box>
           </Box>
         </Box>

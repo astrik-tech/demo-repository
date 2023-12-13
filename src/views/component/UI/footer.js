@@ -9,6 +9,12 @@ import "./footer.scss";
 
 const Footer = () => {
   const [email, setEmail] = useState("");
+  const [showEmailContent, setShowEmailContent] = useState(false);
+  const [showContactContent, setShowContactContent] = useState(false);
+  const defaultEmailText = "Email";
+  const dynamicEmailText = "Astrik@123gmail.com";
+  const defaultContactText = "Contact";
+  const dynamicContactText = "8787878787";
 
   const handlePressEnter = () => {
     // Perform any action you want on pressing enter
@@ -19,6 +25,23 @@ const Footer = () => {
   const handleChange = (event) => {
     // Update the email state as the user types
     setEmail(event.target.value);
+  };
+
+  const handleKeyDown = (event) => {
+    // Check if the Enter key is pressed (key code 13)
+    if (event.key === "Enter") {
+      handlePressEnter();
+    }
+  };
+
+  const handleEmailClick = () => {
+    setShowContactContent(false); // Hide contact information
+    setShowEmailContent(!showEmailContent);
+  };
+
+  const handleContactClick = () => {
+    setShowEmailContent(false); // Hide email information
+    setShowContactContent(!showContactContent);
   };
 
   return (
@@ -38,23 +61,57 @@ const Footer = () => {
           <Box className="footer-first-sub-sec">
             <Box>
               <p className="footer-head-text">Main</p>
-              <p className="footer-para-text">Home</p>
-              <p className="footer-para-text">About Us</p>
-              <p className="footer-para-text">Support</p>
+              <p
+                className="footer-para-text t-pointer"
+                onClick={() => {
+                  window.location.href = "/home";
+                }}
+              >
+                Home
+              </p>
+              <p
+                className="footer-para-text t-pointer"
+                onClick={() => {
+                  window.location.href = "/about";
+                }}
+              >
+                About Us
+              </p>
+              <p
+                className="footer-para-text t-pointer"
+                onClick={() => {
+                  window.location.href = "/contact";
+                }}
+              >
+                Support
+              </p>
             </Box>
             <Box>
               <p className="footer-head-text">Contact Us</p>
-              <p className="footer-para-text">Email</p>
-              <p className="footer-para-text">Contact</p>
+              <p
+                className="footer-para-text t-pointer"
+                onClick={handleEmailClick}
+              >
+                {showEmailContent ? dynamicEmailText : defaultEmailText}
+              </p>
+              <p
+                className="footer-para-text t-pointer"
+                onClick={handleContactClick}
+              >
+                {showContactContent ? dynamicContactText : defaultContactText}
+              </p>
             </Box>
           </Box>
           <Box>
-            <p className="footer-para-text">Subscribe to our newsletter!</p>
+            <p className="footer-para-text" onClick={handleContactClick}>
+              Subscribe to our newsletter!
+            </p>
             <TextField
               className="field-label-text mb-35"
               placeholder="Enter your Email ID"
               value={email}
               onChange={handleChange}
+              onKeyDown={handleKeyDown}
             />
             <p className="press-enter-text" onClick={handlePressEnter}>
               Press <span className="enter-underline-text">ENTER</span>

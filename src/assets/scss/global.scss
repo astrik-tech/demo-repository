@@ -161,8 +161,8 @@ body {
     position: relative;
     @media screen and (min-width: 320px) and (max-width: 440px) {
       // background-image: url(../images/black_background.png);
-      background-image: url(../images/mobile_effect.svg);
-      background-size: contain;
+      // background-image: url(../images/mobile_effect.svg);
+      // background-size: contain;
     }
   }
 
@@ -172,9 +172,9 @@ body {
     top: 0;
     left: 0;
     width: 100%;
-    height: 11%;
+    height: 100%;
     margin: 0 auto;
-    background: linear-gradient(to right, transparent, #25331d, #4d4841);
+    // background: linear-gradient(to right, transparent, #25331d, #4d4841);
     pointer-events: none;
     @media screen and (min-width: 320px) and (max-width: 440px) {
       background-size: auto;
@@ -216,7 +216,7 @@ body {
   }
   .about-layout-wrapper::before {
     content: "";
-    background-image: url(../images/about_circle.png);
+    // background-image: url(../images/about_circle.png);
     position: absolute;
     background-size: auto;
     background-position: center;
@@ -228,7 +228,7 @@ body {
     z-index: 1;
   }
   .contact-layout-wrapper {
-    background-image: url(../images/Contact_Effect.png);
+    // background-image: url(../images/Contact_Effect.png);
     padding-top: 98px;
     background-size: auto !important;
     @media screen and (min-width: 320px) and (max-width: 440px) {

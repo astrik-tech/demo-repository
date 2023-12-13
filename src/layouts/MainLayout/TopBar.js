@@ -52,7 +52,14 @@ const TopBar = () => {
           }`}
         >
           <Box className="main-header-row">
-            <Box className="header-logo heading-public-text">ASTRIK</Box>
+            <Box
+              className="header-logo heading-public-text t-pointer"
+              onClick={() => {
+                window.location.href = "/home";
+              }}
+            >
+              ASTRIK
+            </Box>
             <Box className="header-center-container">
               <NavLink to={"/home"} activeClassName="active-link">
                 <Box
@@ -108,7 +115,14 @@ const TopBar = () => {
           <Box className={`header-logo ${drawerOpen ? "drawer-open" : ""}`}>
             <img className="home-img" src={star} alt="" />
           </Box>
-          <Box className="header-logo">ASTRIK</Box>
+          <Box
+            className="header-logo t-pointer"
+            onClick={() => {
+              window.location.href = "/home";
+            }}
+          >
+            ASTRIK
+          </Box>
           {drawerOpen ? (
             <IconButton id="account-menu-list" onClick={handleDrawerClose}>
               <CloseIcon />

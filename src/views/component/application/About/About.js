@@ -49,7 +49,9 @@ const AboutPage = () => {
           <p className="who-astrik-para t-center">
             "Driven by Passion, Delivering Excellence"
           </p>
-          <img className="abouts-img" src={about} alt="" />
+          <Box className="ellipse-shadow-about-container">
+            <img className="abouts-img" src={about} alt="" />
+          </Box>
         </Box>
         <Typography className="heading-about-text t-pointer">
           What makes Us Different?

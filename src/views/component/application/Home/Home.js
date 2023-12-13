@@ -188,9 +188,9 @@ const HomePage = () => {
             <Typography variant="h6" className="logo-content-subtext">
               We define
             </Typography>
-            <div className="radiant-container">
+            <Box className="Ellipse-shadow-container">
               <img className="home-img" src={logo} alt="" />
-            </div>
+            </Box>
             <Typography variant="h6" className="logo-content-subtext">
               the future.
             </Typography>
@@ -214,7 +214,12 @@ const HomePage = () => {
             </Box>
             <Box className="content-center t-pointer">
               <p className="text-font-sans t-center">Got an Idea? Jump in!</p>
-              <Box className="create-something">
+              <Box
+                className="create-something"
+                onClick={() => {
+                  window.location.href = "/contact";
+                }}
+              >
                 Let’s Create Something Cool!
               </Box>
             </Box>
