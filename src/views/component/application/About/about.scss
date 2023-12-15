@@ -81,7 +81,10 @@
       @media screen and (min-width: 320px) and (max-width: 814px) {
         width: 100%;
         height: 100%;
-        left: 0px;
+        left: 0;
+        max-width: 80px;
+        right: 0;
+        box-shadow: 20px 20px 20px;
       }
     }
     .ellipse-shadow-about-container::after {
@@ -98,7 +101,10 @@
       @media screen and (min-width: 320px) and (max-width: 814px) {
         width: 100%;
         height: 100%;
-        left: 0px;
+        max-width: 80px;
+        left: 210px;
+        right: -822%;
+        box-shadow: 20px 20px 20px;
       }
     }
   }

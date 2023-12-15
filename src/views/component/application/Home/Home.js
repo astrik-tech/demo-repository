@@ -196,7 +196,10 @@ const HomePage = () => {
             </Typography>
           </Box>
           <Box className="responsive-logo-main-conainer t-pointer">
-            <img className="home-img" src={mobileCubeLogo} alt="" />
+            <Box className="responsive-ellipse-shadow-container">
+              <img className="home-img" src={mobileCubeLogo} alt="" />
+            </Box>
+
             <Typography variant="h6" className="logo-content-subtext">
               We define the future.
             </Typography>
