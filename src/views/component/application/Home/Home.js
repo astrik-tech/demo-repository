@@ -217,18 +217,31 @@ const HomePage = () => {
             </Box>
             <Box className="content-center t-pointer">
               <p className="text-font-sans t-center">Got an Idea? Jump in!</p>
-              <Box
-                className="create-something"
-                onClick={() => {
-                  window.location.href = "/contact";
+              <div
+                style={{
+                  position: "relative",
+                  display: "flex",
+                  alignItems: "center",
                 }}
               >
-                Let’s Create Something Cool!
-              </Box>
+                <Box
+                  className="create-something"
+                  onClick={() => {
+                    window.location.href = "/contact";
+                  }}
+                >
+                  Let’s Create Something Cool!
+                </Box>
+                <div className="test-border"></div>
+              </div>
             </Box>
           </Box>
         </Box>
-        <Box className="our-process-container t-pointer">
+        <Box
+          className="our-process-container t-pointer"
+          style={{ position: "relative" }}
+        >
+          <div className="test-1-border"></div>
           <Typography className="heading-our-text t-center">
             Our Process
           </Typography>
@@ -242,13 +255,17 @@ const HomePage = () => {
               solutions that exceed expectations.
             </p>
           </Box>
+
           <Box className="our-process-box-container">
+            <div className="test-2-border"></div>
             {ourProcess?.map((item) => {
               return (
-                <Box className="process-box">
-                  <p className="box-text">{item?.id}</p>
-                  <p className="box-para box-text">{item?.title}</p>
-                </Box>
+                <>
+                  <Box className="process-box">
+                    <p className="box-text">{item?.id}</p>
+                    <p className="box-para box-text">{item?.title}</p>
+                  </Box>
+                </>
               );
             })}
           </Box>
