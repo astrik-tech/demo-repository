@@ -746,18 +746,47 @@
     z-index: -1;
   }
 
+  // .home-img {
+  //   animation: grow-and-shrink 2000ms;
+  //   animation-timing-function: ease-in-out;
+  //   animation-iteration-count: calc(6);
+  //   animation-direction: alternate;
+  //   @keyframes grow-and-shrink {
+  //     0% {
+  //       transform: scale(0.7);
+  //     }
+  //     100% {
+  //       transform: scale(1);
+  //     }
+  //   }
+  // }
+
   .home-img {
-    animation: grow-and-shrink 2000ms;
+    animation: zoom-in-out 6000ms;
     animation-timing-function: ease-in-out;
-    animation-iteration-count: calc(6);
-    animation-direction: alternate;
-    @keyframes grow-and-shrink {
-      0% {
-        transform: scale(0.7);
-      }
-      100% {
-        transform: scale(1);
-      }
+    animation-iteration-count: 1;
+  }
+
+  @keyframes zoom-in-out {
+    0% {
+      transform: scale(0.3);
+      opacity: 1;
+    }
+    25% {
+      transform: scale(1);
+      opacity: 1;
+    }
+    50% {
+      transform: scale(0.7);
+      opacity: 1;
+    }
+    75% {
+      transform: scale(1.1);
+      opacity: 1;
+    }
+    100% {
+      transform: scale(0.9);
+      opacity: 0.9;
     }
   }
 }
