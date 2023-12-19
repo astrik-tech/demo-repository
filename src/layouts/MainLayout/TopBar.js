@@ -13,6 +13,7 @@ import HomeIcon from "@mui/icons-material/Home";
 import CloseIcon from "@mui/icons-material/Close";
 import ProjectIcon from "@mui/icons-material/Science";
 import InfoIcon from "@mui/icons-material/Info";
+import ContactMailIcon from "@mui/icons-material/ContactMail";
 import { ListItemIcon } from "@mui/material";
 
 const TopBar = () => {
@@ -145,6 +146,9 @@ const TopBar = () => {
                   <img className="drawer-icon" src={star} alt="" />
                 </ListItemIcon>
                 <ListItemText primary="ASTRIK" />
+                <IconButton className="close-icon" onClick={handleDrawerClose}>
+                  <CloseIcon />
+                </IconButton>
               </ListItem>
               <ListItem
                 onClick={handleDrawerClose}
@@ -197,6 +201,24 @@ const TopBar = () => {
                       isAboutRoute ? "active-link" : ""
                     }`}
                     primary="ABOUT US"
+                  />
+                </NavLink>
+              </ListItem>
+              <ListItem
+                onClick={handleDrawerClose}
+                className={`heading-sans-text ${
+                  isContactRoute ? "active-bg-color" : ""
+                }`}
+              >
+                <NavLink to={"/contact"} activeClassName="active-link">
+                  <ListItemIcon className="drawer-icon">
+                    <ContactMailIcon />
+                  </ListItemIcon>
+                  <ListItemText
+                    className={`heading-sans-text ${
+                      isContactRoute ? "active-link" : ""
+                    }`}
+                    primary="CONTACT US"
                   />
                 </NavLink>
               </ListItem>

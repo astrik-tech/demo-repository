@@ -59,7 +59,7 @@
   .logo-content {
     @media screen and (min-width: 320px) and (max-width: 440px) {
       position: relative;
-      top: 90px;
+      top: 153px;
     }
   }
 }
@@ -152,7 +152,7 @@
   }
 
   .heading-our-text {
-    margin: 200px 0px 170px 0px;
+    margin: 200px 0px 30px 0px;
     font-size: 38px;
     font-weight: 500;
     color: #f0f0dc;
@@ -170,7 +170,7 @@
 
   .text-font {
     font-size: 21px;
-    font-weight: 400;
+    font-weight: 600;
     line-height: 26px;
     color: #f0f0dc;
     font-family: $regulerFont;
@@ -260,7 +260,7 @@
   margin: 200px 71px 0px 71px;
 
   @media screen and (min-width: 320px) and (max-width: 440px) {
-    margin: 100px 17px 0px 24px;
+    margin: 85px 17px 0px 24px;
   }
 
   .what-do-text {
@@ -274,8 +274,9 @@
       margin: 100px 0px 20px 0px;
     }
 
-    @media screen and (min-width: 320px) and (max-width: 425px) {
-      font-size: 27px;
+    @media screen and (min-width: 320px) and (max-width: 440px) {
+      font-size: 28px;
+      margin: 0px;
     }
   }
 
@@ -290,14 +291,16 @@
     display: flex;
     margin: 200px 0px 20px 0px;
     justify-content: space-between;
+    align-items: baseline;
 
-    @media screen and (min-width: 320px) and (max-width: 440px) {
-      display: block;
-      margin: 0px;
-    }
+    // @media screen and (min-width: 320px) and (max-width: 440px) {
+    //   display: block;
+    //   margin: 0px;
+    // }
     @media (max-width: 768px) {
-      display: block;
+      display: flex;
       margin: 0px;
+      align-items: baseline;
     }
     @media screen and (min-width: 769px) and (max-width: 916px) {
       display: block;
@@ -386,7 +389,7 @@
     .box-title {
       font-size: 22px;
       font-weight: 500;
-      font-family: $regulerFont;
+      font-family: $dmSansFont;
     }
   }
 }
@@ -473,115 +476,133 @@
     font-family: $dmSansFont;
     background-color: rgba(49, 116, 45, 0.25);
     border: 1px solid #31742d;
+    @media screen and (min-width: 320px) and (max-width: 440px) {
+      margin-top: 25px;
+    }
   }
 
-  .people-think-container {
-    border: 1px solid #6a665e;
-    border-radius: 24px;
-    padding: 47.5px;
-    margin: 0 auto;
-    max-width: 67%;
-    background-color: #201d17;
-    // max-height: 500px;
-    width: 100%;
+  .people-think-main-container {
+    margin: 200px 0px 0px 0px;
     @media screen and (min-width: 320px) and (max-width: 440px) {
-      padding: 15.5px;
-      max-width: 87%;
+      margin: 89px 0px 0px 0px;
     }
-
-    .people-think-title {
-      color: #f0f0dc;
-      font-size: 30px;
-      font-family: $interFont;
-      font-weight: 500;
-      text-align: center;
-      padding-bottom: 35px;
-      @media screen and (min-width: 320px) and (max-width: 440px) {
-        font-size: 17px;
-      }
-    }
-    .people-think-main-sec {
-      max-width: 385.5px;
+    .people-think-container {
+      border: 1px solid #6a665e;
+      border-radius: 24px;
+      padding: 47.5px;
+      margin: 0 auto;
+      max-width: 67%;
+      background-color: #201d17;
       width: 100%;
-      border: 1px solid;
-      border-radius: 14px;
-      padding: 25px;
-      background-color: #27231d;
-      @media screen and (min-width: 320px) and (max-width: 440px) {
-        width: auto;
-        padding: 20px;
-      }
-      @media screen and (min-width: 768px) and (max-width: 1024px) {
-        width: auto;
-        max-width: none;
-        padding: 20px;
-      }
-      @media screen and (max-width: 1440px) {
-        width: auto;
-      }
-    }
-    .people-user-profile-sec {
-      display: flex;
-      justify-content: space-between;
-      align-items: flex-end;
-      margin-bottom: 31px;
-    }
-    .people-profile-img-sec {
-      display: flex;
-    }
-    .people-profile-name {
-      margin-left: 18px;
-      @media screen and (min-width: 320px) and (max-width: 440px) {
-        margin-left: 7px;
-      }
-      @media screen and (min-width: 768px) and (max-width: 1024px) {
-        margin-left: 12px;
+      height: 760px;
+      // max-height: 500px;
+      overflow: scroll;
+
+      &::-webkit-scrollbar {
+        display: none !important;
+        -ms-overflow-style: none !important; /* IE and Edge */
+        scrollbar-width: none !important ; /* Firefox */
       }
 
-      .profile-name-text {
-        font-size: 22.5px;
-        font-family: $dmSansFont;
+      @media screen and (min-width: 320px) and (max-width: 440px) {
+        padding: 15.5px;
+        max-width: 87%;
+      }
+
+      .people-think-title {
+        color: #f0f0dc;
+        font-size: 30px;
+        font-family: $interFont;
         font-weight: 500;
+        text-align: center;
+        padding-bottom: 35px;
         @media screen and (min-width: 320px) and (max-width: 440px) {
-          font-size: 15.5px;
-        }
-        @media screen and (min-width: 768px) and (max-width: 1024px) {
-          font-size: 17.5px;
+          font-size: 17px;
         }
       }
-      .profile-role-text {
-        font-size: 16px;
-        font-family: $dmSansFont;
-        font-weight: 400;
+      .people-think-main-sec {
+        max-width: 385.5px;
+        width: 100%;
+        border: 1px solid #6a665e;
+        border-radius: 14px;
+        padding: 25px;
+        background-color: #27231d;
         @media screen and (min-width: 320px) and (max-width: 440px) {
-          font-size: 12px;
+          width: auto;
+          padding: 20px;
         }
         @media screen and (min-width: 768px) and (max-width: 1024px) {
-          font-size: 12px;
+          width: auto;
+          max-width: none;
+          padding: 20px;
+        }
+        @media screen and (max-width: 1440px) {
+          width: auto;
         }
       }
-    }
-    .people-profile-info {
-      .profile-mail-text {
-        font-size: 16px;
-        font-family: $regulerFont;
-        font-weight: 400;
-        text-decoration: underline;
+      .people-user-profile-sec {
+        display: flex;
+        justify-content: space-between;
+        align-items: flex-end;
+        margin-bottom: 31px;
+      }
+      .people-profile-img-sec {
+        display: flex;
+      }
+      .people-profile-name {
+        margin-left: 18px;
         @media screen and (min-width: 320px) and (max-width: 440px) {
-          font-size: 12px;
+          margin-left: 7px;
         }
         @media screen and (min-width: 768px) and (max-width: 1024px) {
-          font-size: 13px;
+          margin-left: 12px;
+        }
+
+        .profile-name-text {
+          font-size: 22.5px;
+          font-family: $dmSansFont;
+          font-weight: 500;
+          @media screen and (min-width: 320px) and (max-width: 440px) {
+            font-size: 15.5px;
+          }
+          @media screen and (min-width: 768px) and (max-width: 1024px) {
+            font-size: 17.5px;
+          }
+        }
+        .profile-role-text {
+          font-size: 16px;
+          font-family: $dmSansFont;
+          font-weight: 400;
+          @media screen and (min-width: 320px) and (max-width: 440px) {
+            font-size: 12px;
+          }
+          @media screen and (min-width: 768px) and (max-width: 1024px) {
+            font-size: 12px;
+          }
         }
       }
-    }
-    .people-profile-dec {
-      .profile-dec-text {
-        font-size: 20px;
-        font-family: $regulerFont;
-        font-weight: 400;
-        @media screen and (min-width: 320px) and (max-width: 440px) {
-          font-size: 15px;
+      .people-profile-info {
+        .profile-mail-text {
+          font-size: 16px;
+          font-family: $regulerFont;
+          font-weight: 400;
+          text-decoration: underline;
+          @media screen and (min-width: 320px) and (max-width: 440px) {
+            font-size: 12px;
+          }
+          @media screen and (min-width: 768px) and (max-width: 1024px) {
+            font-size: 13px;
+          }
+        }
+      }
+      .people-profile-dec {
+        .profile-dec-text {
+          font-size: 20px;
+          font-family: $regulerFont;
+          font-weight: 400;
+          @media screen and (min-width: 320px) and (max-width: 440px) {
+            font-size: 15px;
+          }
         }
       }
     }
@@ -800,8 +821,17 @@
   top: 40%;
   border-top: 1px solid;
   border-right: 1px solid;
-  @media screen and (min-width: 320px) and (max-width: 1439px) {
+  @media screen and (min-width: 441px) and (max-width: 1439px) {
     display: none;
+  }
+  @media screen and (min-width: 320px) and (max-width: 440px) {
+    width: 130px;
+    height: 97px;
+    position: absolute;
+    right: 125px;
+    top: 112%;
+    border-top: none;
+    border-right: 0.5px #fffee0 solid;
   }
 }
 
@@ -823,7 +853,78 @@
   position: absolute;
   border-top: 1px solid;
   z-index: -1;
-  @media screen and (min-width: 320px) and (max-width: 1439px) {
+  @media screen and (min-width: 441px) and (max-width: 1439px) {
     display: none;
+  }
+  @media screen and (min-width: 320px) and (max-width: 440px) {
+    width: auto;
+    height: 83px;
+    position: absolute;
+    border-left: 0.5px #fffee0 solid;
+    border-top: none;
+    top: 101%;
+    left: 139px;
+  }
+}
+
+.test-3-border {
+  // width: 820px;
+  // position: absolute;
+  // border-top: 1px solid;
+  // z-index: -1;
+  @media screen and (min-width: 441px) and (max-width: 1439px) {
+    display: none;
+  }
+  @media screen and (min-width: 320px) and (max-width: 375px) {
+    left: 135px !important;
+  }
+  @media screen and (min-width: 320px) and (max-width: 440px) {
+    width: auto;
+    height: 95px;
+    position: absolute;
+    border-left: 0.5px #fffee0 solid;
+    // border-top: none;
+    top: -100px;
+    left: 185px;
+    z-index: -1;
+  }
+}
+
+.test-4-border {
+  @media screen and (min-width: 441px) and (max-width: 1439px) {
+    display: none;
+  }
+  @media screen and (min-width: 320px) and (max-width: 440px) {
+    width: auto;
+    height: 35px;
+    position: absolute;
+    border-left: 0.5px #fffee0 solid;
+    // border-top: none;
+    top: -42px;
+    left: 130px;
+    z-index: -1;
+  }
+}
+.test-5-border {
+  @media screen and (min-width: 441px) and (max-width: 1439px) {
+    display: none;
+  }
+  @media screen and (min-width: 320px) and (max-width: 375px) {
+    width: auto;
+    height: 84px;
+    position: absolute;
+    border-left: 0.5px #fffee0 solid;
+    top: -88px;
+    left: 142px !important;
+    z-index: -1;
+  }
+  @media screen and (min-width: 375px) and (max-width: 440px) {
+    width: auto;
+    height: 82px;
+    position: absolute;
+    border-left: 0.5px #fffee0 solid;
+    top: -86px;
+    left: 191px;
+    z-index: -1;
   }
 }

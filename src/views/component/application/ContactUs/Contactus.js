@@ -47,7 +47,7 @@ const ContactUsPage = () => {
             out this form, and we'll be in touch soon to explore how we can
             bring your idea to life!"
           </Typography>
-          <Divider className="mb-35" style={{ backgroundColor: "white" }} />
+          <Divider className="mb-35" style={{ backgroundColor: "#F0F0DC" }} />
           <Box className="make-it-happen-info">
             <Box className="make-it-happen-details">
               <Typography className="field-title-text">Name</Typography>

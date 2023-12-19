@@ -333,7 +333,11 @@ const HomePage = () => {
             })}
           </Box>
 
-          <Box className="our-work-container t-pointer">
+          <Box
+            className="our-work-container t-pointer"
+            style={{ position: "relative" }}
+          >
+            <div className="test-3-border"></div>
             <Typography className="heading-work-text t-center">
               Our Work
             </Typography>
@@ -345,13 +349,20 @@ const HomePage = () => {
             </Box>
             <Box
               className="lets-work-together"
+              style={{ position: "relative" }}
               onClick={() => {
                 window.location.href = "/contact";
               }}
             >
+              <div className="test-4-border"></div>
               Let’s work Together
             </Box>
-            <Box className="mt-200 mb-50">
+
+            <Box
+              className="people-think-main-container"
+              style={{ position: "relative" }}
+            >
+              <div className="test-5-border"></div>
               <Box className="people-think-container content-center">
                 <Typography className="people-think-title">
                   What people think about us?

@@ -49,7 +49,9 @@ body {
     left: 0;
     top: 0;
     // border-bottom: 1px solid rgba(106, 102, 94, 1);
-    border-bottom: 1px solid #34312a;
+    // border-bottom: 1px solid #34312a;
+    border-bottom: 1px solid #33302b;
+    // border-bottom: .25px solid #6A665E ;
     .main-header-row {
       display: flex;
       justify-content: space-between;
@@ -146,6 +148,9 @@ body {
       padding: 0px 10px 0px 0px;
       // min-width: 20% !important;
       color: #f0f0dc !important;
+    }
+    .close-icon {
+      color: #31742d;
     }
   }
 
