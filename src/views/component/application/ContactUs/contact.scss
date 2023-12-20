@@ -30,7 +30,8 @@
     @media screen and (min-width: 320px) and (max-width: 440px) {
       width: 100%;
       height: 100%;
-      top: 40px;
+      top: -62px;
+      box-shadow: none;
     }
     @media screen and (min-width: 440px) and (max-width: 814px) {
       width: 100%;
@@ -60,8 +61,10 @@
       right: 112px;
       width: 100%;
       height: 100%;
-      top: 158px;
+      top: 88px;
       left: 0px;
+      border-radius: none;
+      box-shadow: 15px 0px 0px;
     }
     @media screen and (min-width: 440px) and (max-width: 814px) {
       width: 100%;
@@ -137,14 +140,30 @@
     position: relative;
 
     &:before {
+      // content: "";
+      // width: 75px;
+      // height: 136px;
+      // background-color: #f0f0f0;
+      // filter: blur(38px);
+      // right: 0;
+      // top: 0;
+      // position: absolute;
       content: "";
       width: 75px;
       height: 136px;
-      background-color: #f0f0f0;
-      filter: blur(38px);
-      right: 0;
+      background-color: #6b6862;
+      filter: blur(8px);
+      right: -4px;
       top: 0;
       position: absolute;
+      transform: rotate(4deg);
+      transform-origin: 0 0;
+      @media screen and (min-width: 375px) and (max-width: 440px) {
+        filter: blur(10px);
+        right: 55px;
+        transform: rotate(14deg);
+        transform-origin: 0;
+      }
     }
     @media screen and (min-width: 320px) and (max-width: 440px) {
       padding: 30px 28px;

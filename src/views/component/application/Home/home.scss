@@ -207,7 +207,7 @@
     @media (max-width: 440px) {
       grid-template-columns: repeat(2, 1fr);
     }
-    @media screen and (min-width: 375px) and (max-width: 440px) {
+    @media screen and (min-width: 375px) and (max-width: 460px) {
       :last-of-type {
         grid-column: span 2; /* Make the last box span 2 columns */
       }
@@ -487,7 +487,7 @@
     background-color: rgba(49, 116, 45, 0.25);
     border: 1px solid #31742d;
     @media screen and (min-width: 320px) and (max-width: 440px) {
-      margin-top: 25px;
+      // margin-top: 25px;
     }
   }
 
@@ -548,6 +548,11 @@
         }
         @media screen and (max-width: 1440px) {
           width: auto;
+        }
+      }
+      @media screen and (min-width: 320px) and (max-width: 440px) {
+        :nth-child(n + 5) {
+          display: none;
         }
       }
       .people-user-profile-sec {
@@ -633,47 +638,28 @@
     display: none;
   }
   .home-img {
-    animation: zoom-in-out 6000ms;
+    animation: zoom-animation 6000ms;
     animation-timing-function: ease-in-out;
-    animation-iteration-count: 1;
+    animation-direction: alternate;
   }
 
-  @keyframes zoom-in-out {
+  @keyframes zoom-animation {
     0% {
-      transform: scale(1);
-      opacity: 1;
+      transform: scale(1); /* Actual size */
     }
-    10% {
-      transform: scale(0.3);
-      opacity: 1;
+    25% {
+      transform: scale(0.3); /* Zoom in to 30% of actual size */
     }
-    30% {
-      transform: scale(1);
-      opacity: 1;
-    }
-    40% {
-      transform: scale(0.7);
-      opacity: 1;
-    }
-    60% {
-      transform: scale(1);
-      opacity: 1;
-    }
-    70% {
-      transform: scale(1.1);
-      opacity: 1;
-    }
-    90% {
-      transform: scale(0.9);
-      opacity: 1;
+    75% {
+      transform: scale(1); /* Zoom out to 30% of actual size */
     }
     95% {
-      transform: scale(1.2);
-      opacity: 1;
+      transform: scale(
+        1.2
+      ); /* Sudden tweak - slightly larger than actual size */
     }
     100% {
-      transform: scale(1);
-      opacity: 1;
+      transform: scale(1); /* Back to actual size */
     }
   }
 
@@ -837,47 +823,28 @@
   //   }
   // }
   .home-img {
-    animation: zoom-in-out 6000ms;
+    animation: zoom-animation 6000ms;
     animation-timing-function: ease-in-out;
-    animation-iteration-count: 1;
+    animation-direction: alternate;
   }
 
-  @keyframes zoom-in-out {
+  @keyframes zoom-animation {
     0% {
-      transform: scale(1);
-      opacity: 1;
+      transform: scale(1); /* Actual size */
     }
-    10% {
-      transform: scale(0.3);
-      opacity: 1;
+    25% {
+      transform: scale(0.3); /* Zoom in to 30% of actual size */
     }
-    30% {
-      transform: scale(1);
-      opacity: 1;
-    }
-    40% {
-      transform: scale(0.7);
-      opacity: 1;
-    }
-    60% {
-      transform: scale(1);
-      opacity: 1;
-    }
-    70% {
-      transform: scale(1.1);
-      opacity: 1;
-    }
-    90% {
-      transform: scale(0.9);
-      opacity: 1;
+    75% {
+      transform: scale(1); /* Zoom out to 30% of actual size */
     }
     95% {
-      transform: scale(1.2);
-      opacity: 1;
+      transform: scale(
+        1.2
+      ); /* Sudden tweak - slightly larger than actual size */
     }
     100% {
-      transform: scale(1);
-      opacity: 1;
+      transform: scale(1); /* Back to actual size */
     }
   }
 }
