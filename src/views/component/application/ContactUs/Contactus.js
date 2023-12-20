@@ -1,7 +1,7 @@
 import { Box, Divider, TextField, Typography } from "@mui/material";
 import React, { useState } from "react";
 import Footer from "../../UI/footer";
-import logo from "../../../../assets/images/contact_logo.png";
+import logo from "../../../../assets/images/contact_logo.svg";
 import light from "../../../../assets/images/light-img.png";
 import "./contact.scss";
 

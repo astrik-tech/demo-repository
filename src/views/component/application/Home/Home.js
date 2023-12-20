@@ -2,7 +2,7 @@ import React, { useState } from "react";
 import { Avatar, Box, Grid, Typography } from "@mui/material";
 import logo from "../../../../assets/images/logo.svg";
 // import mobileLogo from "../../../../assets/images/mobile_cube_bg.png";
-import mobileCubeLogo from "../../../../assets/images/mobile_cube_logo.png";
+import mobileCubeLogo from "../../../../assets/images/mobile_cube_logo.svg";
 import webDev from "../../../../assets/images/web_dev.png";
 import appDev from "../../../../assets/images/app_dev.png";
 import cloudServiceLogo from "../../../../assets/images/cloud_service_logo.png";
@@ -247,12 +247,13 @@ const HomePage = () => {
           </Typography>
           <Box className="process-container">
             <p className="text-font">
-              At ASTRIK, we have fine-tuned our approach to deliver exceptional
-              results for our clients. Our methodology centers around a deep
-              understanding of our clients' needs, paired with a continuous
-              drive to innovate. From the initial consultation to deployment, we
-              prioritize collaboration, agility, and quality to deliver tailored
-              solutions that exceed expectations.
+              At <span className="text-font-astrik">ASTRIK</span>, we have
+              fine-tuned our approach to deliver exceptional results for our
+              clients. Our methodology centers around a deep understanding of
+              our clients' needs, paired with a continuous drive to innovate.
+              From the initial consultation to deployment, we prioritize
+              collaboration, agility, and quality to deliver tailored solutions
+              that exceed expectations.
             </p>
           </Box>
 

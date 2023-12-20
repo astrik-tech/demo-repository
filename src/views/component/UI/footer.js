@@ -6,8 +6,19 @@ import dot from "../../../assets/images/dot.svg";
 import github from "../../../assets/images/uil_github.svg";
 import star from "../../../assets/images/star.svg";
 import "./footer.scss";
+import { useLocation } from "react-router-dom";
 
 const Footer = () => {
+  const location = useLocation();
+
+  const isHomeRoute =
+    location.pathname === "" ||
+    location.pathname === "/" ||
+    location.pathname === "/home";
+  const isAboutRoute = location.pathname === "/about";
+  const isProjectsRoute = location.pathname === "/project";
+  const isContactRoute = location.pathname === "/contact";
+
   const [email, setEmail] = useState("");
   const [showEmailContent, setShowEmailContent] = useState(false);
   const [showContactContent, setShowContactContent] = useState(false);
@@ -46,7 +57,17 @@ const Footer = () => {
 
   return (
     <>
-      <Box className="footer-main-container">
+      <Box
+        className={` ${
+          isContactRoute
+            ? "footer-main-container"
+            : isAboutRoute
+            ? "footer-main-container"
+            : isProjectsRoute
+            ? "footer-main-container"
+            : "footer-main-container-blur"
+        }`}
+      >
         <Box className="footer-first-sec">
           <Box className="footer-first-sub-part">
             <Box>
