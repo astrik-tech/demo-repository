@@ -141,7 +141,7 @@ const TopBar = () => {
             onClose={handleDrawerClose}
           >
             <List>
-              <ListItem onClick={handleDrawerClose}>
+              <ListItem>
                 <ListItemIcon className="drawer-icon">
                   <img className="drawer-icon" src={star} alt="" />
                 </ListItemIcon>
@@ -150,13 +150,14 @@ const TopBar = () => {
                   <CloseIcon />
                 </IconButton>
               </ListItem>
-              <ListItem
-                onClick={handleDrawerClose}
-                className={`heading-sans-text ${
-                  isHomeRoute ? "active-bg-color" : ""
-                }`}
-              >
-                <NavLink to={"/home"} activeClassName="active-link">
+
+              <NavLink to={"/home"} activeClassName="active-link">
+                <ListItem
+                  onClick={handleDrawerClose}
+                  className={`heading-sans-text ${
+                    isHomeRoute ? "active-bg-color" : ""
+                  }`}
+                >
                   <ListItemIcon className="drawer-icon">
                     <HomeIcon />
                   </ListItemIcon>
@@ -166,15 +167,15 @@ const TopBar = () => {
                     }`}
                     primary="HOME"
                   />
-                </NavLink>
-              </ListItem>
-              <ListItem
-                onClick={handleDrawerClose}
-                className={`heading-sans-text ${
-                  isProjectsRoute ? "active-bg-color" : ""
-                }`}
-              >
-                <NavLink to={"/project"} activeClassName="active-link">
+                </ListItem>
+              </NavLink>
+              <NavLink to={"/project"} activeClassName="active-link">
+                <ListItem
+                  onClick={handleDrawerClose}
+                  className={`heading-sans-text ${
+                    isProjectsRoute ? "active-bg-color" : ""
+                  }`}
+                >
                   <ListItemIcon className="drawer-icon">
                     <ProjectIcon />
                   </ListItemIcon>
@@ -184,15 +185,15 @@ const TopBar = () => {
                     }`}
                     primary="PROJECTS"
                   />
-                </NavLink>
-              </ListItem>
-              <ListItem
-                onClick={handleDrawerClose}
-                className={`heading-sans-text ${
-                  isAboutRoute ? "active-bg-color" : ""
-                }`}
-              >
-                <NavLink to={"/about"} activeClassName="active-link">
+                </ListItem>
+              </NavLink>
+              <NavLink to={"/about"} activeClassName="active-link">
+                <ListItem
+                  onClick={handleDrawerClose}
+                  className={`heading-sans-text ${
+                    isAboutRoute ? "active-bg-color" : ""
+                  }`}
+                >
                   <ListItemIcon className="drawer-icon">
                     <InfoIcon />
                   </ListItemIcon>
@@ -202,15 +203,15 @@ const TopBar = () => {
                     }`}
                     primary="ABOUT US"
                   />
-                </NavLink>
-              </ListItem>
-              <ListItem
-                onClick={handleDrawerClose}
-                className={`heading-sans-text ${
-                  isContactRoute ? "active-bg-color" : ""
-                }`}
-              >
-                <NavLink to={"/contact"} activeClassName="active-link">
+                </ListItem>
+              </NavLink>
+              <NavLink to={"/contact"} activeClassName="active-link">
+                <ListItem
+                  onClick={handleDrawerClose}
+                  className={`heading-sans-text ${
+                    isContactRoute ? "active-bg-color" : ""
+                  }`}
+                >
                   <ListItemIcon className="drawer-icon">
                     <ContactMailIcon />
                   </ListItemIcon>
@@ -220,8 +221,8 @@ const TopBar = () => {
                     }`}
                     primary="CONTACT US"
                   />
-                </NavLink>
-              </ListItem>
+                </ListItem>
+              </NavLink>
             </List>
           </Drawer>
         </Box>
