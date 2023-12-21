@@ -92,9 +92,14 @@
     right: -100px;
     width: 100%;
     max-width: 224px;
-    @media screen and (min-width: 320px) and (max-width: 440px) {
-      width: 50%;
-      top: -25px;
+    @media screen and (min-width: 320px) and (max-width: 345px) {
+      top: -69px;
+      width: 36%;
+      right: -20px;
+    }
+    @media screen and (min-width: 345px) and (max-width: 440px) {
+      width: 36%;
+      top: -57px;
       right: -20px;
     }
   }
@@ -158,11 +163,20 @@
       position: absolute;
       transform: rotate(4deg);
       transform-origin: 0 0;
-      @media screen and (min-width: 375px) and (max-width: 440px) {
-        filter: blur(10px);
-        right: 55px;
+      @media screen and (min-width: 320px) and (max-width: 345px) {
+        right: 0px;
         transform: rotate(14deg);
         transform-origin: 0;
+        width: 55px;
+        height: 75px;
+      }
+      @media screen and (min-width: 345px) and (max-width: 440px) {
+        filter: blur(10px);
+        right: 30px;
+        transform: rotate(14deg);
+        transform-origin: 0;
+        width: 55px;
+        height: 75px;
       }
     }
     @media screen and (min-width: 320px) and (max-width: 440px) {

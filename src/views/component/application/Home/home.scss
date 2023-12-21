@@ -964,7 +964,16 @@
     left: 142px !important;
     z-index: -1;
   }
-  @media screen and (min-width: 375px) and (max-width: 440px) {
+  @media screen and (min-width: 375px) and (max-width: 407px) {
+    width: auto;
+    height: 82px;
+    position: absolute;
+    border-left: 0.5px #fffee0 solid;
+    top: -86px;
+    left: 168px;
+    z-index: -1;
+  }
+  @media screen and (min-width: 407px) and (max-width: 440px) {
     width: auto;
     height: 82px;
     position: absolute;
