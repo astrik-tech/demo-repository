@@ -1,8 +1,8 @@
 import React, { useState } from "react";
 import { Avatar, Box, Grid, Typography } from "@mui/material";
 import logo from "../../../../assets/images/logo.svg";
-// import mobileLogo from "../../../../assets/images/mobile_cube_bg.png";
-import mobileCubeLogo from "../../../../assets/images/mobile_cube_logo.svg";
+// import mobileCubeLogo from "../../../../assets/images/mobile_cube_logo.svg";
+import mobileCubeLogo from "../../../../assets/images/logo.png";
 import webDev from "../../../../assets/images/web_dev.png";
 import appDev from "../../../../assets/images/app_dev.png";
 import cloudServiceLogo from "../../../../assets/images/cloud_service_logo.png";
