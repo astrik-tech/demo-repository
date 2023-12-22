@@ -7,6 +7,15 @@
   }
   .mb-35 {
     margin-bottom: 35px;
+    @media screen and (min-width: 320px) and (max-width: 440px) {
+      margin-bottom: 14px;
+    }
+  }
+  .mt-35 {
+    margin-top: 35px;
+    @media screen and (min-width: 320px) and (max-width: 440px) {
+      margin-top: 14px !important;
+    }
   }
   .logo-main-container {
     text-align: center;
@@ -227,9 +236,14 @@
             border-radius: 12px;
             // background-color: rgba(32, 29, 23, 1);
             background-color: #201d17 !important;
+
             .MuiOutlinedInput-notchedOutline {
               border: 0.5px solid #6a665e !important;
             }
+          }
+          .MuiInputBase-root input:-webkit-autofill {
+            background-color: #201d17 !important;
+            color: #f0f0f0 !important;
           }
           .MuiInputBase-input {
             font-size: 18px;
@@ -238,6 +252,10 @@
             // color: #6a665e;
             color: #f0f0f0 !important;
           }
+        }
+        & input:-webkit-autofill {
+          background-color: #201d17 !important;
+          color: #f0f0f0 !important;
         }
       }
       .make-it-subject-dicussion {

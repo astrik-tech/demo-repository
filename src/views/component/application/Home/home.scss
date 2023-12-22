@@ -647,30 +647,40 @@
     display: none;
   }
   .home-img {
-    animation: zoom-animation 6000ms;
-    animation-timing-function: ease-in-out;
-    animation-direction: alternate;
+    animation-name: scale;
+    animation-duration: 4s;
+    animation-fill-mode: forwards;
   }
 
-  @keyframes zoom-animation {
+  @keyframes scale {
     0% {
-      transform: scale(0.3); /* Start zoomed out */
+      transform: scale(0.3, 0.3);
     }
-    25% {
-      transform: scale(1); /* Zoom in to actual size */
-    }
-    75% {
-      transform: scale(0.3); /* Zoom out to 30% of actual size */
-    }
-    95% {
-      transform: scale(
-        1.2
-      ); /* Sudden tweak - slightly larger than actual size */
+    90% {
+      transform: scale(1.2, 1.2);
     }
     100% {
-      transform: scale(1); /* Back to actual size */
+      transform: scale(1,  1);
     }
   }
+
+  // @keyframes zoom-animation {
+  //   0% {
+  //     transform: scale(0.3); /* Start zoomed out */
+  //   }
+  //   25% {
+  //     transform: scale(1); /* Zoom in to actual size */
+  //   }
+  //   75% {
+  //     transform: scale(1); /* Zoom out to 30% of actual size */
+  //   }
+  //   95% {
+  //     transform: scale(2); /* Sudden tweak - slightly larger than actual size */
+  //   }
+  //   100% {
+  //     transform: scale(1); /* Back to actual size */
+  //   }
+  // }
 
   .Ellipse-shadow-container {
     position: relative;
@@ -833,29 +843,20 @@
   //   }
   // }
   .home-img {
-    width: 309.5px;
-    animation: zoom-animation 6000ms;
-    animation-timing-function: ease-in-out;
-    animation-direction: alternate;
+    animation-name: scale;
+    animation-duration: 4s;
+    animation-fill-mode: forwards;
   }
 
-  @keyframes zoom-animation {
+  @keyframes scale {
     0% {
-      transform: scale(0.3); /* Start zoomed out */
+      transform: scale(0.3, 0.3);
     }
-    25% {
-      transform: scale(1); /* Zoom in to actual size */
-    }
-    75% {
-      transform: scale(0.3); /* Zoom out to 30% of actual size */
-    }
-    95% {
-      transform: scale(
-        1.2
-      ); /* Sudden tweak - slightly larger than actual size */
+    90% {
+      transform: scale(1.2, 1.2);
     }
     100% {
-      transform: scale(1); /* Back to actual size */
+      transform: scale(1,  1);
     }
   }
 }

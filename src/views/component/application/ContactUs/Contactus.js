@@ -30,8 +30,8 @@ const ContactUsPage = () => {
       errors.phoneNumber = "Phone Number is required!";
     } else if (!/^\d+$/.test(phoneNumber)) {
       errors.phoneNumber = "Phone Number must contain only digits!";
-    } else if (phoneNumber.length !== 9) {
-      errors.phoneNumber = "Phone Number must be 9 digits long!";
+    } else if (phoneNumber.length !== 10) {
+      errors.phoneNumber = "Phone Number must be 10 digits long!";
     }
     if (!discussionSubject) {
       errors.discussionSubject = "Subject of Discussion is required!";
