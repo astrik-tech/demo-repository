@@ -10,8 +10,42 @@ const ContactUsPage = () => {
   const [email, setEmail] = useState("");
   const [phoneNumber, setPhoneNumber] = useState("");
   const [discussionSubject, setDiscussionSubject] = useState("");
+  const [fieldErrors, setFieldErrors] = useState({
+    name: "",
+    email: "",
+    phoneNumber: "",
+    discussionSubject: "",
+  });
 
   const handleEnterPress = () => {
+    // Perform validation
+    const errors = {};
+    if (!name) {
+      errors.name = "Name is required!";
+    }
+    if (!email) {
+      errors.email = "Email is required!";
+    }
+    if (!phoneNumber) {
+      errors.phoneNumber = "Phone Number is required!";
+    } else if (!/^\d+$/.test(phoneNumber)) {
+      errors.phoneNumber = "Phone Number must contain only digits!";
+    } else if (phoneNumber.length !== 9) {
+      errors.phoneNumber = "Phone Number must be 9 digits long!";
+    }
+    if (!discussionSubject) {
+      errors.discussionSubject = "Subject of Discussion is required!";
+    }
+
+    // If there are errors, set the state and return
+    if (Object.keys(errors).length > 0) {
+      setFieldErrors(errors);
+      return;
+    }
+
+    // If validation passes, clear the errors and perform other actions
+    setFieldErrors({});
+
     // Perform any action you want on pressing enter
     // For example, you can clear the TextField
     setName("");
@@ -19,6 +53,7 @@ const ContactUsPage = () => {
     setPhoneNumber("");
     setDiscussionSubject("");
   };
+
   return (
     <>
       <Box className="main-wrapper-contact">
@@ -55,31 +90,72 @@ const ContactUsPage = () => {
                 className="field-label-text mb-35"
                 placeholder="Enter your Name"
                 value={name}
-                onChange={(e) => setName(e.target.value)}
+                // onChange={(e) => setName(e.target.value)}
                 onKeyDown={(e) => {
                   if (e.key === "Enter") handleEnterPress();
                 }}
+                onChange={(e) => {
+                  setName(e.target.value);
+                  setFieldErrors((prevErrors) => ({
+                    ...prevErrors,
+                    name: "", // Clear error when user starts typing
+                  }));
+                }}
               />
+              {fieldErrors.name && (
+                <Typography className="error-message mb-35">
+                  {fieldErrors.name}
+                </Typography>
+              )}
+
               <Typography className="field-title-text">Email ID</Typography>
               <TextField
                 className="field-label-text mb-35"
                 placeholder="Enter your Email ID"
                 value={email}
-                onChange={(e) => setEmail(e.target.value)}
+                // onChange={(e) => setEmail(e.target.value)}
+                onChange={(e) => {
+                  setEmail(e.target.value);
+                  setFieldErrors((prevErrors) => ({
+                    ...prevErrors,
+                    email: "", // Clear error when user starts typing
+                  }));
+                }}
                 onKeyDown={(e) => {
                   if (e.key === "Enter") handleEnterPress();
                 }}
               />
+              {fieldErrors.email && (
+                <Typography className="error-message mb-35">
+                  {fieldErrors.email}
+                </Typography>
+              )}
               <Typography className="field-title-text">Phone Number</Typography>
               <TextField
                 className="field-label-text"
                 placeholder="Enter your Phone Number"
                 value={phoneNumber}
-                onChange={(e) => setPhoneNumber(e.target.value)}
+                // onChange={(e) => setPhoneNumber(e.target.value)}
+                onChange={(e) => {
+                  const inputValue = e.target.value;
+                  // Validate and update phone number
+                  if (/^\d+$/.test(inputValue) || inputValue === "") {
+                    setPhoneNumber(inputValue);
+                    setFieldErrors((prevErrors) => ({
+                      ...prevErrors,
+                      phoneNumber: "", // Clear error when valid input
+                    }));
+                  }
+                }}
                 onKeyDown={(e) => {
                   if (e.key === "Enter") handleEnterPress();
                 }}
               />
+              {fieldErrors.phoneNumber && (
+                <Typography className="error-message mt-35">
+                  {fieldErrors.phoneNumber}
+                </Typography>
+              )}
             </Box>
             <Box className="make-it-subject-dicussion">
               <Typography className="subject-discussion-text">
@@ -97,11 +173,23 @@ const ContactUsPage = () => {
                 rows={13}
                 placeholder="Tell us about your idea in a nutshell - just a few sentences to get us excited! What are you hoping to achieve, and how can we help make it happen?"
                 value={discussionSubject}
-                onChange={(e) => setDiscussionSubject(e.target.value)}
+                // onChange={(e) => setDiscussionSubject(e.target.value)}
+                onChange={(e) => {
+                  setDiscussionSubject(e.target.value);
+                  setFieldErrors((prevErrors) => ({
+                    ...prevErrors,
+                    discussionSubject: "", // Clear error when user starts typing
+                  }));
+                }}
                 // onKeyDown={(e) => {
                 //   if (e.key === "Enter") handleEnterPress();
                 // }}
               />
+              {fieldErrors.discussionSubject && (
+                <Typography className="error-message mt-35">
+                  {fieldErrors.discussionSubject}
+                </Typography>
+              )}
             </Box>
           </Box>
           <Box className="make-it-happen-box" onClick={handleEnterPress}>

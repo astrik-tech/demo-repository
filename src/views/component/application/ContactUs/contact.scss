@@ -226,9 +226,9 @@
           .MuiInputBase-root {
             border-radius: 12px;
             // background-color: rgba(32, 29, 23, 1);
-            background-color: #201d17;
+            background-color: #201d17 !important;
             .MuiOutlinedInput-notchedOutline {
-              border: 0.5px solid #6a665e;
+              border: 0.5px solid #6a665e !important;
             }
           }
           .MuiInputBase-input {
@@ -236,7 +236,7 @@
             font-family: $regulerFont;
             font-weight: 300;
             // color: #6a665e;
-            color: #f0f0f0;
+            color: #f0f0f0 !important;
           }
         }
       }
@@ -254,7 +254,8 @@
             font-size: 17px;
           }
         }
-        .field-label-text {
+        .field-label-text,
+        .field-label-text:-webkit-autofill {
           width: 100%;
           textarea {
             // color: #6a665e;
@@ -272,6 +273,26 @@
             font-family: $regulerFont;
             font-weight: 300;
             color: #6a665e;
+          }
+        }
+        .field-label-text:-webkit-autofill {
+          width: 100%;
+          textarea {
+            // color: #6a665e;
+            color: #f0f0f0;
+          }
+          .MuiInputBase-root {
+            border-radius: 12px;
+            background-color: rgba(32, 29, 23, 1) !important;
+            .MuiOutlinedInput-notchedOutline {
+              border: 0.5px solid #6a665e;
+            }
+          }
+          .MuiInputLabel-root {
+            font-size: 18px;
+            font-family: $regulerFont;
+            font-weight: 300;
+            color: #6a665e !important;
           }
         }
       }
