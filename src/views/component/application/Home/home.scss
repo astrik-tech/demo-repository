@@ -846,6 +846,7 @@
     animation-name: scale;
     animation-duration: 4s;
     animation-fill-mode: forwards;
+    max-width: 250px;
   }
 
   @keyframes scale {
