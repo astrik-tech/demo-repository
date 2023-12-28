@@ -184,23 +184,26 @@ const HomePage = () => {
             </Typography>
           </Box>
 
-          <Box className="logo-main-conainer t-pointer">
-            <Typography variant="h6" className="logo-content-subtext">
+          <Box className="logo-main-conainer">
+            <Typography variant="h6" className="logo-content-subtext t-pointer">
               We define
             </Typography>
-            <Box className="Ellipse-shadow-container">
+            <Box className="Ellipse-shadow-container t-pointer">
               <img className="home-img" src={logo} alt="" />
             </Box>
-            <Typography variant="h6" className="logo-content-subtext">
+            <Typography variant="h6" className="logo-content-subtext t-pointer">
               the future.
             </Typography>
           </Box>
-          <Box className="responsive-logo-main-conainer t-pointer">
-            <Box className="responsive-ellipse-shadow-container">
+          <Box className="responsive-logo-main-conainer">
+            <Box className="responsive-ellipse-shadow-container  t-pointer">
               <img className="home-img" src={mobileCubeLogo} alt="" />
             </Box>
 
-            <Typography variant="h6" className="logo-content-subtext">
+            <Typography
+              variant="h6"
+              className="logo-content-subtext  t-pointer"
+            >
               We define the future.
             </Typography>
           </Box>
@@ -238,15 +241,15 @@ const HomePage = () => {
           </Box>
         </Box>
         <Box
-          className="our-process-container t-pointer"
+          className="our-process-container "
           style={{ position: "relative" }}
         >
           <div className="test-1-border"></div>
-          <Typography className="heading-our-text t-center">
+          <Typography className="heading-our-text t-center t-pointer">
             Our Process
           </Typography>
           <Box className="process-container">
-            <p className="text-font">
+            <p className="text-font t-pointer">
               At <span className="text-font-astrik">ASTRIK</span>, we have
               fine-tuned our approach to deliver exceptional results for our
               clients. Our methodology centers around a deep understanding of
@@ -262,7 +265,7 @@ const HomePage = () => {
             {ourProcess?.map((item) => {
               return (
                 <>
-                  <Box className="process-box">
+                  <Box className="process-box t-pointer">
                     <p className="box-text">{item?.id}</p>
                     <p className="box-para box-text">{item?.title}</p>
                   </Box>
@@ -273,19 +276,21 @@ const HomePage = () => {
         </Box>
         <Box className="what-do-container t-pointer">
           <Box className="what-do-title-container">
-            <Typography className="what-do-text">What do we do?</Typography>
-            <Typography className="learn-text">
-              Learn <span className="more-text">more.</span>
+            <Typography className="what-do-text t-pointer">
+              What do we do?
+            </Typography>
+            <Typography className="learn-text t-pointer">
+              Learn <span className="more-text t-pointer">more.</span>
             </Typography>
           </Box>
-          <p className="text-font" style={{ paddingBottom: "60px" }}>
+          <p className="text-font t-pointer" style={{ paddingBottom: "60px" }}>
             "We deliver innovative, impactful solutions for your business needs,
             from tech to design to consulting. Let's collaborate and create
             something incredible together!"
           </p>
         </Box>
         <Box className="what-do-boxs">
-          <Box className="faq-grid">
+          <Box className="faq-grid t-pointer">
             {whatToDoList?.map((item) => {
               return (
                 <Box gridColumn={item?.gridColumn}>
@@ -334,19 +339,16 @@ const HomePage = () => {
             })}
           </Box>
 
-          <Box
-            className="our-work-container t-pointer"
-            style={{ position: "relative" }}
-          >
+          <Box className="our-work-container " style={{ position: "relative" }}>
             <div className="test-3-border"></div>
-            <Typography className="heading-work-text t-center">
+            <Typography className="heading-work-text t-center t-pointer">
               Our Work
             </Typography>
-            <p className="text-font t-center">
+            <p className="text-font t-center t-pointer">
               A few handpicked projects for your pleasure
             </p>
             <Box>
-              <CustomCard />
+              <CustomCard className="t-pointer" />
             </Box>
             <Box
               className="lets-work-together"
@@ -364,7 +366,7 @@ const HomePage = () => {
               style={{ position: "relative" }}
             >
               <div className="test-5-border"></div>
-              <Box className="people-think-container content-center">
+              <Box className="people-think-container content-center t-pointer">
                 <Typography className="people-think-title">
                   What people think about us?
                 </Typography>

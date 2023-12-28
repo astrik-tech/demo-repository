@@ -16,7 +16,7 @@ const CustomPagination = () => {
   const classes = useStyles();
   return (
     <>
-      <Box className="pagination-main-container">
+      <Box className="pagination-main-container t-pointer">
         <Stack spacing={2}>
           <Pagination
             classes={{ ul: classes.ul }}

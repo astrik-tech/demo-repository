@@ -37,10 +37,12 @@
     z-index: -1;
     top: 70px;
     @media screen and (min-width: 320px) and (max-width: 440px) {
-      width: 100%;
+      width: 60%;
       height: 100%;
-      top: -62px;
+      top: -3px;
+      left: 77px;
       box-shadow: none;
+      filter: blur(47px);
     }
     @media screen and (min-width: 440px) and (max-width: 814px) {
       width: 100%;
@@ -68,10 +70,10 @@
     z-index: -1;
     @media screen and (min-width: 320px) and (max-width: 440px) {
       right: 112px;
-      width: 100%;
+      width: 60%;
       height: 100%;
       top: 88px;
-      left: 0px;
+      left: -20px;
       border-radius: none;
       box-shadow: 15px 0px 0px;
     }
@@ -93,23 +95,39 @@
     // right: -1%;
     // top: 0%;
     // z-index: 1;
+
+    //last changes :
+    // position: relative;
+    // left: auto;
+    // top: 15px;
+    // z-index: 1;
+    // margin-left: auto;
+    // right: -100px;
+    // width: 100%;
+    // max-width: 224px;
     position: relative;
-    left: auto;
-    top: 15px;
+    left: 66px;
+    top: -41px;
     z-index: 1;
     margin-left: auto;
     right: -100px;
     width: 100%;
-    max-width: 224px;
+    max-width: 160px;
     @media screen and (min-width: 320px) and (max-width: 345px) {
       top: -69px;
       width: 36%;
       right: -20px;
+
+      //add last changes :
+      left: 27px;
     }
     @media screen and (min-width: 345px) and (max-width: 440px) {
       width: 36%;
       top: -57px;
       right: -20px;
+
+      //add last changes :
+      left: 13px;
     }
   }
   .contact-img {
@@ -162,30 +180,55 @@
       // right: 0;
       // top: 0;
       // position: absolute;
+
+      // last changes :
+      // content: "";
+      // width: 75px;
+      // height: 136px;
+      // background-color: #6b6862;
+      // filter: blur(8px);
+      // right: -4px;
+      // top: 0;
+      // position: absolute;
+      // transform: rotate(4deg);
+      // transform-origin: 0 0;
       content: "";
-      width: 75px;
-      height: 136px;
+      width: 80px;
+      height: 111px;
       background-color: #6b6862;
-      filter: blur(8px);
-      right: -4px;
-      top: 0;
+      filter: blur(13px);
+      right: -82px;
+      top: 112px;
       position: absolute;
-      transform: rotate(4deg);
+      transform: rotate(-180deg);
       transform-origin: 0 0;
+
       @media screen and (min-width: 320px) and (max-width: 345px) {
         right: 0px;
         transform: rotate(14deg);
         transform-origin: 0;
         width: 55px;
         height: 75px;
+
+        //add last changes :
+        top: -16px;
       }
       @media screen and (min-width: 345px) and (max-width: 440px) {
+        // last changes :
+        // filter: blur(10px);
+        // right: 30px;
+        // transform: rotate(14deg);
+        // transform-origin: 0;
+        // width: 55px;
+        // height: 75px;
+
         filter: blur(10px);
-        right: 30px;
+        right: 37px;
         transform: rotate(14deg);
         transform-origin: 0;
         width: 55px;
         height: 75px;
+        top: -4px;
       }
     }
     @media screen and (min-width: 320px) and (max-width: 440px) {
