@@ -1,5 +1,6 @@
 import React, { useState } from "react";
 import { Avatar, Box, Grid, Typography } from "@mui/material";
+import { useSpring, animated } from "react-spring";
 import logo from "../../../../assets/images/logo.svg";
 // import mobileCubeLogo from "../../../../assets/images/mobile_cube_logo.svg";
 import mobileCubeLogo from "../../../../assets/images/logo.png";
@@ -17,14 +18,15 @@ import sarahhDp from "../../../../assets/images/sarah_dp.svg";
 // import workBack from "../../../../assets/images/work-back-img.png";
 // import work from "../../../../assets/images/work-img.png";
 import AnimationBox from "../../../component/UI/animationBox";
-// import Xarrow from "react-xarrows";
-import "./home.scss";
 import Footer from "../../UI/footer";
 import CustomCard from "../../UI/card";
+import "./home.scss";
 
 const HomePage = () => {
   const [isHovered, setIsHovered] = useState(true);
   const [hoveredId, setHoveredId] = useState(1);
+  const [isOurProcessHovered, setIsOurProcessHovered] = useState(false);
+  const [isWhatDoHovered, setIsWhatDoHovered] = useState(false);
   const whatToDoList = [
     {
       id: 1,
@@ -166,6 +168,33 @@ const HomePage = () => {
     },
   ];
 
+  const AnimatedOurProcessBox = ({ children, index }) => {
+    const maxIndex = ourProcess.length - 1;
+    const reversedIndex = maxIndex - index;
+    const props = useSpring({
+      opacity: 1,
+      transform: "translateX(0)",
+      from: { opacity: 0, transform: "translateX(-50px)" },
+      config: { duration: 1500 },
+      delay: isOurProcessHovered
+        ? reversedIndex * 300 + (index === 0 ? 0 : 300)
+        : 0,
+    });
+
+    return <animated.div style={props}>{children}</animated.div>;
+  };
+  const AnimatedWhatToDoBox = ({ children, index }) => {
+    const props = useSpring({
+      opacity: 1,
+      transform: "translateX(0)",
+      from: { opacity: 0, transform: "translateX(-50px)" },
+      config: { duration: 1500 },
+      delay: isWhatDoHovered ? index * 300 : 0,
+    });
+
+    return <animated.div style={props}>{children}</animated.div>;
+  };
+
   const handleToggleView = (id) => {
     setHoveredId(id);
     setIsHovered(true);
@@ -245,7 +274,11 @@ const HomePage = () => {
           style={{ position: "relative" }}
         >
           <div className="test-1-border"></div>
-          <Typography className="heading-our-text t-center t-pointer">
+          <Typography
+            className="heading-our-text t-center t-pointer"
+            onMouseEnter={() => setIsOurProcessHovered(true)}
+            onMouseLeave={() => setIsOurProcessHovered(false)}
+          >
             Our Process
           </Typography>
           <Box className="process-container">
@@ -259,22 +292,22 @@ const HomePage = () => {
               that exceed expectations.
             </p>
           </Box>
-
           <Box className="our-process-box-container">
-            <div className="test-2-border"></div>
-            {ourProcess?.map((item) => {
-              return (
-                <>
-                  <Box className="process-box t-pointer">
-                    <p className="box-text">{item?.id}</p>
-                    <p className="box-para box-text">{item?.title}</p>
-                  </Box>
-                </>
-              );
-            })}
+            {ourProcess.map((item, index) => (
+              <AnimatedOurProcessBox index={index} key={item.id}>
+                <Box className="process-box t-pointer">
+                  <p className="box-text">{item?.id}</p>
+                  <p className="box-para box-text">{item?.title}</p>
+                </Box>
+              </AnimatedOurProcessBox>
+            ))}
           </Box>
         </Box>
-        <Box className="what-do-container t-pointer">
+        <Box
+          className="what-do-container t-pointer"
+          onMouseEnter={() => setIsWhatDoHovered(true)}
+          onMouseLeave={() => setIsWhatDoHovered(false)}
+        >
           <Box className="what-do-title-container">
             <Typography className="what-do-text t-pointer">
               What do we do?
@@ -291,20 +324,20 @@ const HomePage = () => {
         </Box>
         <Box className="what-do-boxs">
           <Box className="faq-grid t-pointer">
-            {whatToDoList?.map((item) => {
-              return (
-                <Box gridColumn={item?.gridColumn}>
-                  {item?.title && (
+            {whatToDoList?.map((item, index) => (
+              <Box gridColumn={item?.gridColumn} key={item.id}>
+                {item?.title && (
+                  <AnimatedWhatToDoBox index={index}>
                     <AnimationBox>
                       <Box
-                        className={`faq-content-box`}
+                        className={`faq-content-box t-pointer`}
                         style={{
                           height:
                             isHovered && item?.id === hoveredId ? "auto" : "",
                         }}
                         onClick={() => handleToggleView(item?.id)}
                       >
-                        <Box className="box-logo-container">
+                        <Box className="box-logo-container t-pointer">
                           <img
                             className={`box-logo`}
                             style={{
@@ -317,13 +350,13 @@ const HomePage = () => {
                             alt=""
                           />
                         </Box>
-                        <p className="box-text">{item?.subText}</p>
+                        <p className="box-text t-pointer">{item?.subText}</p>
                       </Box>
                       <Box
-                        className="web-title-box"
+                        className="web-title-box t-pointer"
                         onClick={() => handleToggleView(item?.id)}
                       >
-                        <p className="box-title">{item?.title}</p>
+                        <p className="box-title ">{item?.title}</p>
                         <span>
                           <img
                             className="service-logo"
@@ -333,10 +366,10 @@ const HomePage = () => {
                         </span>
                       </Box>
                     </AnimationBox>
-                  )}
-                </Box>
-              );
-            })}
+                  </AnimatedWhatToDoBox>
+                )}
+              </Box>
+            ))}
           </Box>
 
           <Box className="our-work-container " style={{ position: "relative" }}>
@@ -351,7 +384,7 @@ const HomePage = () => {
               <CustomCard className="t-pointer" />
             </Box>
             <Box
-              className="lets-work-together"
+              className="lets-work-together t-pointer"
               style={{ position: "relative" }}
               onClick={() => {
                 window.location.href = "/contact";

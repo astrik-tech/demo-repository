@@ -14,6 +14,7 @@ const CustomCursor = () => {
         );
       }
     });
+    console.log("showCursor", showCursor);
   }, [showCursor]);
 
   useEffect(() => {

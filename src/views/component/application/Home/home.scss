@@ -690,10 +690,11 @@
     position: absolute;
     content: "";
     width: 100%;
+    max-width: 357px;
     height: 100%;
     background: #265e22;
-    box-shadow: 50px 50px 50px;
-    border-radius: 9px;
+    // box-shadow: 50px 50px 50px;
+    border-radius: 9999px;
     filter: blur(120px);
     top: -70px;
     left: -140px;
@@ -711,16 +712,18 @@
   .Ellipse-shadow-container::after {
     position: absolute;
     content: "";
+    max-width: 361px;
     width: 100%;
     height: 100%;
     background: #c5a6ab;
-    box-shadow: -37px 0px -1px 0px;
+    // box-shadow: -37px 0px -1px 0px;
     border-radius: 9999px;
-    filter: blur(60px);
-    top: -70px;
-    left: 126px;
+    filter: blur(90px);
+    top: 33px;
+    // left: 126px;
     z-index: -1;
-    opacity: 0.7;
+    opacity: 0.8;
+    right: -100px;
 
     // @media screen and (min-width: 320px) and (max-width: 440px) {
     //   width: 100%;

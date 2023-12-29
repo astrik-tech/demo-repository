@@ -6,9 +6,9 @@ import "./card.scss";
 import { Carousel } from "3d-react-carousal";
 
 let slides = [
-  <div className="card-content">
-    <img className="card-img" src={work} alt="1" />
-    <div className="card-detail-sec">
+  <div className="card-content ">
+    <img className="card-img " src={work} alt="1" />
+    <div className="card-detail-sec ">
       <p className="card-title">InstaTickets</p>
       <p className="card-para">
         Say goodbye to long queues and hello to hassle-free ticket booking for
@@ -20,9 +20,9 @@ let slides = [
       </p>
     </div>
   </div>,
-  <div className="card-content">
-    <img className="card-img" src={work} alt="2" />
-    <div className="card-detail-sec">
+  <div className="card-content ">
+    <img className="card-img " src={work} alt="2" />
+    <div className="card-detail-sec ">
       <p className="card-title">InstaTickets</p>
       <p className="card-para">
         Say goodbye to long queues and hello to hassle-free ticket booking for
@@ -34,9 +34,9 @@ let slides = [
       </p>
     </div>
   </div>,
-  <div className="card-content">
-    <img className="card-img" src={work} alt="3" />
-    <div className="card-detail-sec">
+  <div className="card-content ">
+    <img className="card-img " src={work} alt="3" />
+    <div className="card-detail-sec ">
       <p className="card-title">InstaTickets</p>
       <p className="card-para">
         Say goodbye to long queues and hello to hassle-free ticket booking for
@@ -53,7 +53,7 @@ let slides = [
 const CustomCard = () => {
   return (
     <>
-      <Box className="work-card-box">
+      <Box className="work-card-box t-pointer">
         <Carousel slides={slides} autoplay={false} interval={2000} />
       </Box>
     </>
