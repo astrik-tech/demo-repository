@@ -25,10 +25,10 @@ const AboutPage = () => {
   return (
     <>
       <Box className="main-wrapper-about" ref={mainWrapperRef}>
-        <Typography className="heading-about-text t-pointer">
+        <Typography className="heading-about-text text-pointer">
           Who are we?
         </Typography>
-        <p className="text-font t-pointer">
+        <p className="text-font text-pointer">
           We are a dynamic and innovative company, passionate about delivering
           exceptional results for our clients. Driven by our core values of
           integrity, creativity, and excellence, we have a strong track record
@@ -39,9 +39,9 @@ const AboutPage = () => {
           exceeds expectations. That's who we are - a company that puts people
           first and delivers results that speak for themselves.
         </p>
-        <Box className="main-who-astrik-container t-center t-pointer">
+        <Box className="main-who-astrik-container t-center ">
           <Box className="who-astrik-container">
-            <img src={star} alt="" />
+            <img src={star} className="t-pointer" alt="" />
             <span>
               <p className="who-astrik-title">ASTRIK</p>
             </span>
@@ -50,13 +50,13 @@ const AboutPage = () => {
             "Driven by Passion, Delivering Excellence"
           </p>
           <Box className="ellipse-shadow-about-container">
-            <img className="abouts-img" src={about} alt="" />
+            <img className="abouts-img t-pointer" src={about} alt="" />
           </Box>
         </Box>
-        <Typography className="heading-about-text t-pointer">
+        <Typography className="heading-about-text text-pointer">
           What makes Us Different?
         </Typography>
-        <p className="text-font t-pointer">
+        <p className="text-font">
           Our unique blend of expertise, innovation, and dedication sets us
           apart. We have a deep understanding of our industry and the needs of
           our customers, which enables us to provide customized solutions that

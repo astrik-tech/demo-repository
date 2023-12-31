@@ -11,7 +11,7 @@ const App = () => {
   return (
     <Fragment>
       {routing}
-      <CustomCursor />
+      {/* <CustomCursor /> */}
     </Fragment>
   );
 };

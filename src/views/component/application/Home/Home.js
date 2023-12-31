@@ -1,6 +1,8 @@
-import React, { useState } from "react";
+import React, { useEffect, useState } from "react";
 import { Avatar, Box, Grid, Typography } from "@mui/material";
 import { useSpring, animated } from "react-spring";
+import { useInView } from "react-intersection-observer";
+import { useMedia } from "react-use";
 import logo from "../../../../assets/images/logo.svg";
 // import mobileCubeLogo from "../../../../assets/images/mobile_cube_logo.svg";
 import mobileCubeLogo from "../../../../assets/images/logo.png";
@@ -25,8 +27,9 @@ import "./home.scss";
 const HomePage = () => {
   const [isHovered, setIsHovered] = useState(true);
   const [hoveredId, setHoveredId] = useState(1);
-  const [isOurProcessHovered, setIsOurProcessHovered] = useState(false);
-  const [isWhatDoHovered, setIsWhatDoHovered] = useState(false);
+
+  // const [isOurProcessHovered, setIsOurProcessHovered] = useState(false);
+  // const [isWhatDoHovered, setIsWhatDoHovered] = useState(false);
   const whatToDoList = [
     {
       id: 1,
@@ -168,31 +171,83 @@ const HomePage = () => {
     },
   ];
 
+  // const AnimatedOurProcessBox = ({ children, index }) => {
+  //   const maxIndex = ourProcess.length - 1;
+  //   const reversedIndex = maxIndex - index;
+  //   const props = useSpring({
+  //     opacity: 1,
+  //     transform: "translateX(0)",
+  //     from: { opacity: 0, transform: "translateX(-50px)" },
+  //     config: { duration: 1500 },
+  //     delay: isOurProcessHovered
+  //       ? reversedIndex * 300 + (index === 0 ? 0 : 300)
+  //       : 0,
+  //   });
+
+  //   return <animated.div style={props}>{children}</animated.div>;
+  // };
+  // const AnimatedWhatToDoBox = ({ children, index }) => {
+  //   const props = useSpring({
+  //     opacity: 1,
+  //     transform: "translateX(0)",
+  //     from: { opacity: 0, transform: "translateX(-50px)" },
+  //     config: { duration: 1500 },
+  //     delay: isWhatDoHovered ? index * 300 : 0,
+  //   });
+
+  //   return <animated.div style={props}>{children}</animated.div>;
+  // };
+
   const AnimatedOurProcessBox = ({ children, index }) => {
     const maxIndex = ourProcess.length - 1;
     const reversedIndex = maxIndex - index;
+    const [ref, inView] = useInView({
+      triggerOnce: true,
+      rootMargin: "-50px 0px",
+    });
+
+    const isAnimationEnabled = useMedia("(min-width: 441px)");
+
     const props = useSpring({
-      opacity: 1,
-      transform: "translateX(0)",
+      opacity: isAnimationEnabled && inView ? 1 : 0,
+      transform:
+        isAnimationEnabled && inView ? "translateX(0)" : "translateX(-50px)",
       from: { opacity: 0, transform: "translateX(-50px)" },
-      config: { duration: 1500 },
-      delay: isOurProcessHovered
+      config: { duration: 1000 },
+      delay: isAnimationEnabled
         ? reversedIndex * 300 + (index === 0 ? 0 : 300)
         : 0,
     });
 
-    return <animated.div style={props}>{children}</animated.div>;
+    return (
+      <animated.div ref={ref} style={isAnimationEnabled ? props : {}}>
+        {children}
+      </animated.div>
+    );
   };
+
   const AnimatedWhatToDoBox = ({ children, index }) => {
-    const props = useSpring({
-      opacity: 1,
-      transform: "translateX(0)",
-      from: { opacity: 0, transform: "translateX(-50px)" },
-      config: { duration: 1500 },
-      delay: isWhatDoHovered ? index * 300 : 0,
+    const [ref, inView] = useInView({
+      triggerOnce: true,
+      rootMargin: "-50px 0px",
     });
 
-    return <animated.div style={props}>{children}</animated.div>;
+    const isAnimationEnabled = useMedia("(min-width: 441px)");
+
+    const props = useSpring({
+      opacity: isAnimationEnabled && inView ? 1 : 0,
+      transform:
+        isAnimationEnabled && inView ? "translateX(0)" : "translateX(-50px)",
+      from: { opacity: 0, transform: "translateX(-50px)" },
+      config: { duration: 1000 },
+      delay: isAnimationEnabled ? index * 200 : 0,
+    });
+
+    return (
+      <animated.div ref={ref} style={isAnimationEnabled ? props : {}}>
+        {children}
+      </animated.div>
+    );
   };
 
   const handleToggleView = (id) => {
@@ -204,34 +259,46 @@ const HomePage = () => {
     <>
       <Box className="main-wrapper-home">
         <Box className="home-img-container">
-          <Box className="logo-content t-pointer">
-            <Typography variant="h6" className="logo-content-text">
+          <Box className="logo-content">
+            <Typography
+              variant="h6"
+              className="logo-content-text text-pointer "
+            >
               Welcome to
             </Typography>
-            <Typography variant="h2" className="logo-content-text-astrik">
+            <Typography
+              variant="h2"
+              className="logo-content-text-astrik text-pointer "
+            >
               ASTRIK
             </Typography>
           </Box>
 
           <Box className="logo-main-conainer">
-            <Typography variant="h6" className="logo-content-subtext t-pointer">
+            <Typography
+              variant="h6"
+              className="logo-content-subtext text-pointer "
+            >
               We define
             </Typography>
-            <Box className="Ellipse-shadow-container t-pointer">
+            <Box className="Ellipse-shadow-container t-pointer ">
               <img className="home-img" src={logo} alt="" />
             </Box>
-            <Typography variant="h6" className="logo-content-subtext t-pointer">
+            <Typography
+              variant="h6"
+              className="logo-content-subtext text-pointer "
+            >
               the future.
             </Typography>
           </Box>
           <Box className="responsive-logo-main-conainer">
-            <Box className="responsive-ellipse-shadow-container  t-pointer">
+            <Box className="responsive-ellipse-shadow-container t-pointer">
               <img className="home-img" src={mobileCubeLogo} alt="" />
             </Box>
 
             <Typography
               variant="h6"
-              className="logo-content-subtext  t-pointer"
+              className="logo-content-subtext text-pointer "
             >
               We define the future.
             </Typography>
@@ -240,14 +307,14 @@ const HomePage = () => {
         <Box>
           <Box className="info-main-container">
             <Box className="info-container">
-              <p className="text-font-public t-pointer">
+              <p className="text-font-public ">
                 We build software solutions that empower businesses to thrive.
                 Our customer-centric approach and proven technology expertise
                 help us deliver high-performance, scalable applications that
                 drive results for our clients.
               </p>
             </Box>
-            <Box className="content-center t-pointer">
+            <Box className="content-center ">
               <p className="text-font-sans t-center">Got an Idea? Jump in!</p>
               <div
                 style={{
@@ -257,7 +324,7 @@ const HomePage = () => {
                 }}
               >
                 <Box
-                  className="create-something"
+                  className="create-something t-pointer"
                   onClick={() => {
                     window.location.href = "/contact";
                   }}
@@ -275,14 +342,14 @@ const HomePage = () => {
         >
           <div className="test-1-border"></div>
           <Typography
-            className="heading-our-text t-center t-pointer"
-            onMouseEnter={() => setIsOurProcessHovered(true)}
-            onMouseLeave={() => setIsOurProcessHovered(false)}
+            className="heading-our-text t-center"
+            // onMouseEnter={() => setIsOurProcessHovered(true)}
+            // onMouseLeave={() => setIsOurProcessHovered(false)}
           >
             Our Process
           </Typography>
           <Box className="process-container">
-            <p className="text-font t-pointer">
+            <p className="text-font">
               At <span className="text-font-astrik">ASTRIK</span>, we have
               fine-tuned our approach to deliver exceptional results for our
               clients. Our methodology centers around a deep understanding of
@@ -304,19 +371,19 @@ const HomePage = () => {
           </Box>
         </Box>
         <Box
-          className="what-do-container t-pointer"
-          onMouseEnter={() => setIsWhatDoHovered(true)}
-          onMouseLeave={() => setIsWhatDoHovered(false)}
+          className="what-do-container"
+          // onMouseEnter={() => setIsWhatDoHovered(true)}
+          // onMouseLeave={() => setIsWhatDoHovered(false)}
         >
           <Box className="what-do-title-container">
-            <Typography className="what-do-text t-pointer">
+            <Typography className="what-do-text text-pointer">
               What do we do?
             </Typography>
-            <Typography className="learn-text t-pointer">
+            <Typography className="learn-text ">
               Learn <span className="more-text t-pointer">more.</span>
             </Typography>
           </Box>
-          <p className="text-font t-pointer" style={{ paddingBottom: "60px" }}>
+          <p className="text-font " style={{ paddingBottom: "60px" }}>
             "We deliver innovative, impactful solutions for your business needs,
             from tech to design to consulting. Let's collaborate and create
             something incredible together!"
@@ -330,14 +397,14 @@ const HomePage = () => {
                   <AnimatedWhatToDoBox index={index}>
                     <AnimationBox>
                       <Box
-                        className={`faq-content-box t-pointer`}
+                        className={`faq-content-box`}
                         style={{
                           height:
                             isHovered && item?.id === hoveredId ? "auto" : "",
                         }}
                         onClick={() => handleToggleView(item?.id)}
                       >
-                        <Box className="box-logo-container t-pointer">
+                        <Box className="box-logo-container">
                           <img
                             className={`box-logo`}
                             style={{
@@ -350,7 +417,7 @@ const HomePage = () => {
                             alt=""
                           />
                         </Box>
-                        <p className="box-text t-pointer">{item?.subText}</p>
+                        <p className="box-text ">{item?.subText}</p>
                       </Box>
                       <Box
                         className="web-title-box t-pointer"
@@ -374,10 +441,10 @@ const HomePage = () => {
 
           <Box className="our-work-container " style={{ position: "relative" }}>
             <div className="test-3-border"></div>
-            <Typography className="heading-work-text t-center t-pointer">
+            <Typography className="heading-work-text text-pointer t-center">
               Our Work
             </Typography>
-            <p className="text-font t-center t-pointer">
+            <p className="text-font t-center">
               A few handpicked projects for your pleasure
             </p>
             <Box>
@@ -400,7 +467,7 @@ const HomePage = () => {
             >
               <div className="test-5-border"></div>
               <Box className="people-think-container content-center t-pointer">
-                <Typography className="people-think-title">
+                <Typography className="people-think-title text-pointer">
                   What people think about us?
                 </Typography>
                 <Grid container spacing={2}>
@@ -413,22 +480,22 @@ const HomePage = () => {
                               <Avatar src={item?.dp} alt="" />
                             </Box>
                             <Box className="people-profile-name">
-                              <Typography className="profile-name-text">
+                              <Typography className="profile-name-text text-pointer">
                                 {item?.name}
                               </Typography>
-                              <Typography className="profile-role-text">
+                              <Typography className="profile-role-text text-pointer">
                                 {item?.role}
                               </Typography>
                             </Box>
                           </Box>
                           <Box className="people-profile-info">
-                            <Typography className="profile-mail-text">
+                            <Typography className="profile-mail-text text-pointer">
                               {item?.username}
                             </Typography>
                           </Box>
                         </Box>
                         <Box className="people-profile-dec">
-                          <Typography className="profile-dec-text">
+                          <Typography className="profile-dec-text text-pointer">
                             {item?.dec}
                           </Typography>
                         </Box>

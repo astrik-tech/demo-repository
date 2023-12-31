@@ -61,11 +61,11 @@ const ContactUsPage = () => {
           <Box className="ellipse-shadow-contact-container">
             <img className="contact-img" src={logo} alt="" />
           </Box>
-          <Typography variant="h6" className="logo-content-title">
+          <Typography variant="h6" className="logo-content-title text-pointer">
             Got an Idea?
             <br /> <span>Let's Make it Happen!</span>
           </Typography>
-          <Typography className="logo-content-para">
+          <Typography className="logo-content-para text-pointer">
             Our team of experts is here to turn your vision into reality. Let's
             work together to bring your idea to life.
           </Typography>
@@ -74,10 +74,10 @@ const ContactUsPage = () => {
           <img className="light-img t-pointer" src={light} alt="" />
         </Box>
         <Box className="make-it-happen-container t-pointer">
-          <Typography className="make-it-happen-title">
+          <Typography className="make-it-happen-title text-pointer">
             Let's make it happen!
           </Typography>
-          <Typography className="make-it-happen-para">
+          <Typography className="make-it-happen-para text-pointer">
             "Connect with our team to discuss your project or idea. Simply fill
             out this form, and we'll be in touch soon to explore how we can
             bring your idea to life!"
@@ -85,7 +85,9 @@ const ContactUsPage = () => {
           <Divider className="mb-35" style={{ backgroundColor: "#F0F0DC" }} />
           <Box className="make-it-happen-info">
             <Box className="make-it-happen-details">
-              <Typography className="field-title-text">Name</Typography>
+              <Typography className="field-title-text text-pointer">
+                Name
+              </Typography>
               <TextField
                 className="field-label-text mb-35"
                 placeholder="Enter your Name"
@@ -108,7 +110,9 @@ const ContactUsPage = () => {
                 </Typography>
               )}
 
-              <Typography className="field-title-text">Email ID</Typography>
+              <Typography className="field-title-text text-pointer">
+                Email ID
+              </Typography>
               <TextField
                 className="field-label-text mb-35"
                 placeholder="Enter your Email ID"
@@ -130,7 +134,9 @@ const ContactUsPage = () => {
                   {fieldErrors.email}
                 </Typography>
               )}
-              <Typography className="field-title-text">Phone Number</Typography>
+              <Typography className="field-title-text text-pointer">
+                Phone Number
+              </Typography>
               <TextField
                 className="field-label-text"
                 placeholder="Enter your Phone Number"
@@ -158,7 +164,7 @@ const ContactUsPage = () => {
               )}
             </Box>
             <Box className="make-it-subject-dicussion">
-              <Typography className="subject-discussion-text">
+              <Typography className="subject-discussion-text text-pointer">
                 Subject of Discussion
               </Typography>
               <TextField

@@ -6,7 +6,11 @@ html {
 }
 
 body {
-  cursor: none;
+  cursor: auto !important;
+  p,
+  span {
+    cursor: text !important;
+  }
   margin: 0;
   padding: 0;
   box-sizing: border-box;
@@ -51,7 +55,10 @@ body {
     margin: 0 auto;
   }
   .t-pointer {
-    cursor: pointer;
+    cursor: pointer !important;
+  }
+  .text-pointer {
+    cursor: text;
   }
   .main-header-container {
     color: #ffffff;

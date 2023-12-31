@@ -28,10 +28,10 @@ const ProjectsPage = () => {
     <>
       <Box className="main-wrapper-projects" ref={mainWrapperRef}>
         <Box className="all-projects-container t-pointer">
-          <Typography className="heading-projects-text">
+          <Typography className="heading-projects-text text-pointer">
             All Projects
           </Typography>
-          <p className="text-font">
+          <p className="text-font text-pointer">
             Our portfolio showcases a range of stunning, innovative projects
             that exemplify our creativity, expertise, and attention to detail.
             Each project is a unique blend of thoughtful design, cutting-edge
