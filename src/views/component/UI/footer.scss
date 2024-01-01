@@ -199,6 +199,9 @@
     background: linear-gradient(0deg, #27241e 0%, rgba(39, 36, 30, 0) 100%);
     backdrop-filter: blur(5px);
     transform: scaleY(1.5);
+    @media screen and (min-width: 320px) and (max-width: 440px) {
+      transform: scaleY(1.1);
+    }
   }
 
   .divider {
