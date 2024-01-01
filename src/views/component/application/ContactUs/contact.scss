@@ -32,7 +32,7 @@
     max-width: 235px;
     height: 105%;
     background: #fdb193;
-    box-shadow: 50px 50px 50px;
+    // box-shadow: 50px 50px 50px;
     border-radius: 9999px;
     filter: blur(80px);
     z-index: -1;
@@ -198,7 +198,7 @@
       width: 80px;
       height: 111px;
       background-color: #6b6862;
-      filter: blur(13px);
+      filter: blur(30px);
       right: -82px;
       top: 112px;
       position: absolute;
@@ -211,7 +211,7 @@
         transform-origin: 0;
         width: 55px;
         height: 75px;
-
+        filter: blur(14px);
         //add last changes :
         top: -16px;
       }
@@ -224,7 +224,7 @@
         // width: 55px;
         // height: 75px;
 
-        filter: blur(10px);
+        filter: blur(16px);
         right: 37px;
         transform: rotate(14deg);
         transform-origin: 0;
