@@ -5,6 +5,12 @@ html {
   background-color: $color-black !important;
 }
 
+@media screen and (min-width: 320px) and (max-width: 440px) {
+  body {
+    -webkit-tap-highlight-color: #33302b; /* Set to your desired color for IOS DEVICE */
+  }
+}
+
 body {
   cursor: auto !important;
   p,
@@ -18,12 +24,27 @@ body {
   color: $color-light-black !important;
   background-color: $color-black !important;
   font-family: $regulerFont !important;
-  -webkit-user-select: none; /* Safari */
-  -ms-user-select: none; /* IE 10 and IE 11 */
-  user-select: none; /* Standard syntax */
-  -webkit-tap-highlight-color: transparent; /* WebKit */
-  -moz-tap-highlight-color: transparent; /* Firefox */
-  -ms-tap-highlight-color: transparent; /* Internet Explorer/Edge */
+
+  -webkit-user-select: text; /* Safari */
+  -moz-user-select: text; /* Firefox */
+  -ms-user-select: text; /* IE 10 and IE 11 */
+  user-select: text; /* Standard syntax */
+
+  /* Set the highlight color to red on text selection */
+  ::selection {
+    background-color: #33302b !important;
+  }
+
+  ::-moz-selection {
+    background-color: #33302b !important;
+  }
+
+  // -webkit-user-select: none; /* Safari */
+  // -ms-user-select: none; /* IE 10 and IE 11 */
+  // user-select: none; /* Standard syntax */
+  // -webkit-tap-highlight-color: transparent; /* WebKit */
+  // -moz-tap-highlight-color: transparent; /* Firefox */
+  // -ms-tap-highlight-color: transparent; /* Internet Explorer/Edge */
 
   .header-font {
     font-size: 16px !important;
@@ -140,13 +161,6 @@ body {
     width: auto;
     font-family: DM Sans;
   }
-
-  // .drawer-main-sec {
-  //   .MuiDrawer-paper {
-  //     background-color: #222222;
-  //     color: #ffffff;
-  //   }
-  // }
 
   .drawer-open {
     filter: blur(8px) !important;
