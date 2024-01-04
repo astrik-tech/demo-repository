@@ -2,13 +2,19 @@
 
 html {
   height: 100%;
-  background-color: $color-black !important;
+  background-color: #201d17 !important;
 }
 
 @media screen and (min-width: 320px) and (max-width: 440px) {
   body {
-    -webkit-tap-highlight-color: #33302b; /* Set to your desired color for IOS DEVICE */
+    /* Set to your desired color for IOS DEVICE */
+    // -webkit-tap-highlight-color: #33302b;
+    // -webkit-tap-highlight-color: transparent;
   }
+}
+
+select {
+  // background: transparent;
 }
 
 body {
@@ -32,11 +38,13 @@ body {
 
   /* Set the highlight color to red on text selection */
   ::selection {
-    background-color: #33302b !important;
+    // background-color: #33302b !important;
+    // background-color: transparent !important;
   }
 
   ::-moz-selection {
-    background-color: #33302b !important;
+    // background-color: #33302b !important;
+    // background-color: transparent !important;
   }
 
   // -webkit-user-select: none; /* Safari */

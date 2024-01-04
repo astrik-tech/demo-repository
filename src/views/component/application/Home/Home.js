@@ -211,12 +211,11 @@ const HomePage = () => {
     const props = useSpring({
       opacity: isAnimationEnabled && inView ? 1 : 0,
       transform:
-        isAnimationEnabled && inView ? "translateX(0)" : "translateX(-50px)",
-      from: { opacity: 0, transform: "translateX(-50px)" },
-      config: { duration: 1000 },
-      delay: isAnimationEnabled
-        ? reversedIndex * 300 + (index === 0 ? 0 : 300)
-        : 0,
+        isAnimationEnabled && inView
+          ? "translateY(0) scale(1)"
+          : "translateY(0) scale(0.8)",
+      config: { duration: 700 },
+      delay: isAnimationEnabled ? reversedIndex * 100 : 0,
     });
 
     return (
@@ -225,7 +224,6 @@ const HomePage = () => {
       </animated.div>
     );
   };
-
   const AnimatedWhatToDoBox = ({ children, index }) => {
     const [ref, inView] = useInView({
       triggerOnce: true,
@@ -239,8 +237,8 @@ const HomePage = () => {
       transform:
         isAnimationEnabled && inView ? "translateX(0)" : "translateX(-50px)",
       from: { opacity: 0, transform: "translateX(-50px)" },
-      config: { duration: 1000 },
-      delay: isAnimationEnabled ? index * 200 : 0,
+      config: { duration: 700 },
+      delay: isAnimationEnabled ? index * 100 : 0,
     });
 
     return (
