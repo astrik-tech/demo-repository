@@ -5,18 +5,6 @@ html {
   background-color: #201d17 !important;
 }
 
-@media screen and (min-width: 320px) and (max-width: 440px) {
-  body {
-    /* Set to your desired color for IOS DEVICE */
-    // -webkit-tap-highlight-color: #33302b;
-    // -webkit-tap-highlight-color: transparent;
-  }
-}
-
-select {
-  // background: transparent;
-}
-
 body {
   cursor: auto !important;
   p,
@@ -30,7 +18,6 @@ body {
   color: $color-light-black !important;
   background-color: $color-black !important;
   font-family: $regulerFont !important;
-
   -webkit-user-select: text; /* Safari */
   -moz-user-select: text; /* Firefox */
   -ms-user-select: text; /* IE 10 and IE 11 */
@@ -38,21 +25,24 @@ body {
 
   /* Set the highlight color to red on text selection */
   ::selection {
-    // background-color: #33302b !important;
-    // background-color: transparent !important;
+    background-color: #33302b !important;
   }
 
   ::-moz-selection {
-    // background-color: #33302b !important;
-    // background-color: transparent !important;
+    background-color: #33302b !important;
   }
 
-  // -webkit-user-select: none; /* Safari */
-  // -ms-user-select: none; /* IE 10 and IE 11 */
-  // user-select: none; /* Standard syntax */
-  // -webkit-tap-highlight-color: transparent; /* WebKit */
-  // -moz-tap-highlight-color: transparent; /* Firefox */
-  // -ms-tap-highlight-color: transparent; /* Internet Explorer/Edge */
+  @media screen and (min-width: 320px) and (max-width: 440px) {
+    -webkit-user-select: none; /* Safari */
+    -moz-user-select: none; /* Firefox */
+    -ms-user-select: none; /* IE 10 and IE 11 */
+    user-select: none; /* Standard syntax */
+
+    /* Optionally, you can include the following lines to make tap highlight transparent */
+    -webkit-tap-highlight-color: transparent; /* WebKit */
+    -moz-tap-highlight-color: transparent; /* Firefox */
+    -ms-tap-highlight-color: transparent; /* Internet Explorer/Edge */
+  }
 
   .header-font {
     font-size: 16px !important;

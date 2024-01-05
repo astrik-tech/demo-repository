@@ -70,20 +70,6 @@ const ContactUsPage = () => {
             work together to bring your idea to life.
           </Typography>
         </Box>
-        {/* <div className="section-block">
-          <div className="container">
-            <div className="content-wreppar">
-              <img src={light} alt="" className="img-block" />
-              <div className="content-block">
-                <h1>hello</h1>
-              </div>
-            </div>
-               
-          </div>
-        </div> */}
-        {/* <Box className="t-right">
-          <img className="light-img t-pointer" src={light} alt="" />
-        </Box> */}
         <Box className="make-it-happen-section-block t-pointer">
           <Box className="make-it-happen-container">
             <Box className="make-it-happen-content-wreppar">
