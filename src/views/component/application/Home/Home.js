@@ -357,40 +357,50 @@ const HomePage = () => {
               that exceed expectations.
             </p>
           </Box>
+
           <Box className="our-process-box-container">
-            {ourProcess.map((item, index) => (
-              <AnimatedOurProcessBox index={index} key={item.id}>
-                <Box className="process-box t-pointer">
-                  <p className="box-text">{item?.id}</p>
-                  <p className="box-para box-text">{item?.title}</p>
-                </Box>
-              </AnimatedOurProcessBox>
-            ))}
+            <div className="test-2-border"></div>
+            {ourProcess?.map((item) => {
+              return (
+                <>
+                  <AnimatedOurProcessBox index={index} key={item.id}>
+                    <Box className="process-box t-pointer">
+                      <p className="box-text">{item?.id}</p>
+                      <p className="box-para box-text">{item?.title}</p>
+                    </Box>
+                  </AnimatedOurProcessBox>
+                </>
+              );
+            })}
           </Box>
+          <div className="test-border111"></div>
         </Box>
-        <Box
-          className="what-do-container"
-          // onMouseEnter={() => setIsWhatDoHovered(true)}
-          // onMouseLeave={() => setIsWhatDoHovered(false)}
-        >
+        <Box className="what-do-container t-pointer">
+          <div className="line"></div>
+          <div className="line-sub1"></div>
+          <div className="line-sub2"></div>
+          <div className="line3"></div>
           <Box className="what-do-title-container">
-            <Typography className="what-do-text text-pointer">
+            <Typography className="what-do-text t-pointer">
               What do we do?
             </Typography>
-            <Typography className="learn-text ">
+            <Typography className="learn-text t-pointer">
               Learn <span className="more-text t-pointer">more.</span>
             </Typography>
           </Box>
-          <p className="text-font " style={{ paddingBottom: "60px" }}>
+          <p className="text-font t-pointer" style={{ paddingBottom: "60px" }}>
             "We deliver innovative, impactful solutions for your business needs,
             from tech to design to consulting. Let's collaborate and create
             something incredible together!"
           </p>
         </Box>
         <Box className="what-do-boxs">
+          <div className="line2"></div>
+          <div className="line6"></div>
+          <div className="line7"></div>
           <Box className="faq-grid t-pointer">
             {whatToDoList?.map((item, index) => (
-              <Box gridColumn={item?.gridColumn} key={item.id}>
+              <Box gridColumn={item?.gridColumn} key={item?.id}>
                 {item?.title && (
                   <AnimatedWhatToDoBox index={index}>
                     <AnimationBox>
@@ -415,13 +425,13 @@ const HomePage = () => {
                             alt=""
                           />
                         </Box>
-                        <p className="box-text ">{item?.subText}</p>
+                        <p className="box-text">{item?.subText}</p>
                       </Box>
                       <Box
-                        className="web-title-box t-pointer"
+                        className="web-title-box"
                         onClick={() => handleToggleView(item?.id)}
                       >
-                        <p className="box-title ">{item?.title}</p>
+                        <p className="box-title">{item?.title}</p>
                         <span>
                           <img
                             className="service-logo"
@@ -436,7 +446,7 @@ const HomePage = () => {
               </Box>
             ))}
           </Box>
-
+          ;
           <Box className="our-work-container " style={{ position: "relative" }}>
             <div className="test-3-border"></div>
             <Typography className="heading-work-text text-pointer t-center">
@@ -458,7 +468,8 @@ const HomePage = () => {
               <div className="test-4-border"></div>
               Let’s work Together
             </Box>
-
+            <div className="line4"></div>
+            <div className="line5"></div>
             <Box
               className="people-think-main-container"
               style={{ position: "relative" }}
