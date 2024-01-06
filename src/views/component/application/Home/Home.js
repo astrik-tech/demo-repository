@@ -360,7 +360,7 @@ const HomePage = () => {
 
           <Box className="our-process-box-container">
             <div className="test-2-border"></div>
-            {ourProcess?.map((item) => {
+            {ourProcess?.map((item, index) => {
               return (
                 <>
                   <AnimatedOurProcessBox index={index} key={item.id}>
@@ -446,7 +446,7 @@ const HomePage = () => {
               </Box>
             ))}
           </Box>
-          ;
+
           <Box className="our-work-container " style={{ position: "relative" }}>
             <div className="test-3-border"></div>
             <Typography className="heading-work-text text-pointer t-center">

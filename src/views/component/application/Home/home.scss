@@ -412,9 +412,11 @@
 
 .our-work-container {
   margin-top: 200px;
+
   @media screen and (min-width: 320px) and (max-width: 440px) {
     margin-top: 120px;
   }
+
   .heading-work-text {
     margin: 0px 0px 15px 0px;
     font-size: 40px;
@@ -492,6 +494,7 @@
     font-family: $dmSansFont;
     background-color: rgba(49, 116, 45, 0.25);
     border: 1px solid #31742d;
+
     @media screen and (min-width: 320px) and (max-width: 440px) {
       // margin-top: 25px;
     }
@@ -499,9 +502,11 @@
 
   .people-think-main-container {
     margin: 200px 0px 0px 0px;
+
     @media screen and (min-width: 320px) and (max-width: 440px) {
       margin: 89px 0px 0px 0px;
     }
+
     .people-think-container {
       border: 1px solid #6a665e;
       border-radius: 24px;
@@ -511,14 +516,6 @@
       background-color: #201d17;
       width: 100%;
       height: 868px;
-      // max-height: 500px;
-      // overflow: scroll;
-
-      &::-webkit-scrollbar {
-        display: none !important;
-        -ms-overflow-style: none !important; /* IE and Edge */
-        scrollbar-width: none !important ; /* Firefox */
-      }
 
       @media screen and (min-width: 320px) and (max-width: 440px) {
         padding: 15.5px;
@@ -532,10 +529,12 @@
         font-weight: 500;
         text-align: center;
         padding-bottom: 35px;
+
         @media screen and (min-width: 320px) and (max-width: 440px) {
           font-size: 17px;
         }
       }
+
       .people-think-main-sec {
         max-width: 385.5px;
         min-height: 210px;
@@ -544,44 +543,54 @@
         border-radius: 14px;
         padding: 25px;
         background-color: #27231d;
+
         @media screen and (min-width: 320px) and (max-width: 440px) {
           width: auto;
           padding: 20px;
         }
+
         @media screen and (min-width: 768px) and (max-width: 1024px) {
           width: auto;
           max-width: none;
           padding: 20px;
         }
+
         @media screen and (max-width: 1440px) {
           width: auto;
         }
       }
+
       @media screen and (min-width: 320px) and (max-width: 440px) {
         :nth-child(n + 5) {
           display: none;
         }
       }
+
       @media screen and (min-width: 440px) and (max-width: 1920px) {
         :nth-child(n + 7) {
           display: none;
           overflow: hidden;
         }
       }
+
       .people-user-profile-sec {
         display: flex;
         justify-content: space-between;
         align-items: flex-end;
         margin-bottom: 31px;
       }
+
       .people-profile-img-sec {
         display: flex;
       }
+
       .people-profile-name {
         margin-left: 18px;
+
         @media screen and (min-width: 320px) and (max-width: 440px) {
           margin-left: 7px;
         }
+
         @media screen and (min-width: 768px) and (max-width: 1024px) {
           margin-left: 12px;
         }
@@ -590,46 +599,56 @@
           font-size: 22.5px;
           font-family: $dmSansFont;
           font-weight: 500;
+
           @media screen and (min-width: 320px) and (max-width: 440px) {
             font-size: 15.5px;
           }
+
           @media screen and (min-width: 768px) and (max-width: 1024px) {
             font-size: 17.5px;
           }
         }
+
         .profile-role-text {
           font-size: 16px;
           font-family: $dmSansFont;
           font-weight: 400;
+
           @media screen and (min-width: 320px) and (max-width: 440px) {
             font-size: 12px;
           }
+
           @media screen and (min-width: 768px) and (max-width: 1024px) {
             font-size: 12px;
           }
         }
       }
+
       .people-profile-info {
         .profile-mail-text {
           font-size: 16px;
           font-family: $regulerFont;
           font-weight: 400;
           text-decoration: underline;
+
           @media screen and (min-width: 320px) and (max-width: 440px) {
             font-size: 12px;
           }
 
           @media screen and (min-width: 320px) and (max-width: 440px) {
             font-size: 12px;
-      }
+          }
+        }
 
-      .people-profile-dec {
-        .profile-dec-text {
-          font-size: 20px;
-          font-family: $regulerFont;
-          font-weight: 400;
-          @media screen and (min-width: 320px) and (max-width: 440px) {
-            font-size: 15px;
+        .people-profile-dec {
+          .profile-dec-text {
+            font-size: 20px;
+            font-family: $regulerFont;
+            font-weight: 400;
+
+            @media screen and (min-width: 320px) and (max-width: 440px) {
+              font-size: 15px;
+            }
           }
         }
       }
@@ -946,8 +965,6 @@
   //   border-top: 3px solid;
   //   border-right: 3px solid;
   // }
-
-
 }
 
 .test-border111 {
@@ -1100,7 +1117,6 @@
   //   border-top: 3px solid;
   //   border-left: 3px solid;
   // }
-
 }
 
 .line {
@@ -1129,7 +1145,6 @@
   @media screen and (min-width: 800px) and (max-width: 1000px) {
     display: none;
   }
-
 }
 
 .line-sub1 {
@@ -1204,7 +1219,6 @@
   //   z-index: -1;
   //   left: 28%;
   // }
-
 }
 
 .line-sub2 {
@@ -1243,7 +1257,6 @@
     z-index: -1;
     right: 4.6%;
   }
-
 }
 
 .line2 {
@@ -1274,7 +1287,6 @@
     z-index: -1;
     margin-top: 224px;
   }
-
 }
 
 .line3 {
@@ -1315,7 +1327,6 @@
     margin-left: -47px;
     margin-top: 91px;
   }
-
 }
 
 .line4 {
@@ -1475,7 +1486,6 @@
   //   margin-top: 104px;
   //   margin-left: 110px;
   // }
-
 }
 
 .line6 {
@@ -1551,7 +1561,6 @@
   // margin-left: 4px;
   // }
 }
-
 
 .line7 {
   height: 100px;
@@ -1634,9 +1643,7 @@
   //   width: 50px; /* Adjust the width as needed */
   //   box-sizing: border-box;
   // }
-
 }
-
 
 .test-2-border {
   width: 820px;
@@ -1688,11 +1695,9 @@
     border-top: 3px solid;
     z-index: -1;
   }
-
 }
 
 .test-3-border {
-
   // width: 820px;
   // position: absolute;
   // border-top: 3px solid;
