@@ -379,28 +379,31 @@ const HomePage = () => {
           <div className="line-sub2"></div>
           <div className="line3"></div>
           <Box className="what-do-title-container">
-            <Typography className="what-do-text t-pointer">
+            <Typography className="what-do-text text-pointer">
               What do we do?
             </Typography>
-            <Typography className="learn-text t-pointer">
-              Learn <span className="more-text t-pointer">more.</span>
+            <Typography className="learn-text text-pointer">
+              Learn <span className="more-text text-pointer">more.</span>
             </Typography>
           </Box>
-          <p className="text-font t-pointer" style={{ paddingBottom: "60px" }}>
+          <p
+            className="text-font text-pointer"
+            style={{ paddingBottom: "60px" }}
+          >
             "We deliver innovative, impactful solutions for your business needs,
             from tech to design to consulting. Let's collaborate and create
             something incredible together!"
           </p>
         </Box>
 
-        <Box
-          className="what-do-boxs"
-          style={{ pointerEvents: isMediumViewport ? "none" : "auto" }}
-        >
+        <Box className="what-do-boxs">
           <div className="line2"></div>
           <div className="line6"></div>
           <div className="line7"></div>
-          <Box className="faq-grid t-pointer">
+          <Box
+            className="faq-grid t-pointer"
+            style={{ pointerEvents: isMediumViewport ? "none" : "auto" }}
+          >
             {whatToDoList?.map((item, index) => (
               <Box gridColumn={item?.gridColumn} key={item?.id}>
                 {item?.title && (
