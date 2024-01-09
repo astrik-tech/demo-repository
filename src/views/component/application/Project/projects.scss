@@ -82,12 +82,18 @@
         font-weight: 500;
         font-family: $regulerFont;
         margin: 0px;
+        @media screen and (min-width: 1600px) and (max-width: 2560px) {
+          font-size: 30px;
+        }
       }
       .title-text {
         font-size: 15px;
         font-weight: 400;
         font-family: $regulerFont;
         text-decoration: underline;
+        @media screen and (min-width: 1600px) and (max-width: 2560px) {
+          font-size: 22px;
+        }
       }
       .info-text {
         font-size: 14px;
@@ -95,6 +101,9 @@
         font-family: $regulerFont;
         max-width: 250px;
         max-height: 144px;
+        @media screen and (min-width: 1600px) and (max-width: 2560px) {
+          font-size: 17px;
+        }
       }
     }
   }
