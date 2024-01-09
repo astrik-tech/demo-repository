@@ -404,52 +404,61 @@ const HomePage = () => {
             className="faq-grid t-pointer"
             style={{ pointerEvents: isMediumViewport ? "none" : "auto" }}
           >
-            {whatToDoList?.map((item, index) => (
-              <Box gridColumn={item?.gridColumn} key={item?.id}>
-                {item?.title && (
-                  <AnimatedWhatToDoBox index={index}>
-                    <AnimationBox>
-                      <Box
-                        className={`faq-content-box`}
-                        style={{
-                          height:
-                            isHovered && item?.id === hoveredId ? "auto" : "",
-                        }}
-                        onClick={() => handleToggleView(item?.id)}
-                      >
-                        <Box className="box-logo-container">
-                          <img
-                            className={`box-logo`}
-                            style={{
-                              display:
-                                isHovered && item?.id === hoveredId
-                                  ? "block"
-                                  : "",
-                            }}
-                            src={item?.image}
-                            alt=""
-                          />
+            {whatToDoList
+              ?.filter(
+                (item) =>
+                  !(
+                    (item.id === 6 || item.id === 7) &&
+                    window.innerWidth >= 1800 &&
+                    window.innerWidth <= 2560
+                  )
+              )
+              ?.map((item, index) => (
+                <Box gridColumn={item?.gridColumn} key={item?.id}>
+                  {item?.title && (
+                    <AnimatedWhatToDoBox index={index}>
+                      <AnimationBox>
+                        <Box
+                          className={`faq-content-box`}
+                          style={{
+                            height:
+                              isHovered && item?.id === hoveredId ? "auto" : "",
+                          }}
+                          onClick={() => handleToggleView(item?.id)}
+                        >
+                          <Box className="box-logo-container">
+                            <img
+                              className={`box-logo`}
+                              style={{
+                                display:
+                                  isHovered && item?.id === hoveredId
+                                    ? "block"
+                                    : "",
+                              }}
+                              src={item?.image}
+                              alt=""
+                            />
+                          </Box>
+                          <p className="box-text">{item?.subText}</p>
                         </Box>
-                        <p className="box-text">{item?.subText}</p>
-                      </Box>
-                      <Box
-                        className="web-title-box"
-                        onClick={() => handleToggleView(item?.id)}
-                      >
-                        <p className="box-title">{item?.title}</p>
-                        <span>
-                          <img
-                            className="service-logo"
-                            src={item?.icon}
-                            alt=""
-                          />
-                        </span>
-                      </Box>
-                    </AnimationBox>
-                  </AnimatedWhatToDoBox>
-                )}
-              </Box>
-            ))}
+                        <Box
+                          className="web-title-box"
+                          onClick={() => handleToggleView(item?.id)}
+                        >
+                          <p className="box-title">{item?.title}</p>
+                          <span>
+                            <img
+                              className="service-logo"
+                              src={item?.icon}
+                              alt=""
+                            />
+                          </span>
+                        </Box>
+                      </AnimationBox>
+                    </AnimatedWhatToDoBox>
+                  )}
+                </Box>
+              ))}
           </Box>
 
           <Box className="our-work-container " style={{ position: "relative" }}>

@@ -88,6 +88,9 @@
         right: 0;
         box-shadow: 20px 20px 20px;
       }
+      @media screen and (min-width: 1500px) and (max-width: 2560px) {
+        left: 387px;
+      }
     }
     .ellipse-shadow-about-container::after {
       position: absolute;
@@ -107,6 +110,9 @@
         left: 210px;
         right: -822%;
         box-shadow: 20px 20px 20px;
+      }
+      @media screen and (min-width: 1500px) and (max-width: 2560px) {
+        left: 749px;
       }
     }
   }
