@@ -28,8 +28,10 @@ const HomePage = () => {
   const [isHovered, setIsHovered] = useState(true);
   const [hoveredId, setHoveredId] = useState(1);
 
-  // const [isOurProcessHovered, setIsOurProcessHovered] = useState(false);
-  // const [isWhatDoHovered, setIsWhatDoHovered] = useState(false);
+  const isMediumViewport = useMedia(
+    "(min-width: 490px) and (max-width: 1920px)"
+  );
+
   const whatToDoList = [
     {
       id: 1,
@@ -339,11 +341,7 @@ const HomePage = () => {
           style={{ position: "relative" }}
         >
           <div className="test-1-border"></div>
-          <Typography
-            className="heading-our-text t-center"
-            // onMouseEnter={() => setIsOurProcessHovered(true)}
-            // onMouseLeave={() => setIsOurProcessHovered(false)}
-          >
+          <Typography className="heading-our-text t-center">
             Our Process
           </Typography>
           <Box className="process-container">
@@ -359,7 +357,7 @@ const HomePage = () => {
           </Box>
 
           <Box className="our-process-box-container">
-            <div className="test-2-border"></div>
+            {/* <div className="test-2-border"></div> */}
             {ourProcess?.map((item, index) => {
               return (
                 <>
@@ -394,7 +392,11 @@ const HomePage = () => {
             something incredible together!"
           </p>
         </Box>
-        <Box className="what-do-boxs">
+
+        <Box
+          className="what-do-boxs"
+          style={{ pointerEvents: isMediumViewport ? "none" : "auto" }}
+        >
           <div className="line2"></div>
           <div className="line6"></div>
           <div className="line7"></div>

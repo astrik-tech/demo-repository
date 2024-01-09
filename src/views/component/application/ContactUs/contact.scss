@@ -205,10 +205,6 @@
                   border: 0.5px solid #6a665e !important;
                 }
               }
-              .MuiInputBase-root input:-webkit-autofill {
-                background-color: #201d17 !important;
-                color: #f0f0f0 !important;
-              }
               .MuiInputBase-input {
                 font-size: 18px;
                 font-family: $regulerFont;
@@ -217,9 +213,12 @@
                 color: #f0f0f0 !important;
               }
             }
-            & input:-webkit-autofill {
-              background-color: #201d17 !important;
-              color: #f0f0f0 !important;
+            input,
+            select {
+              color: #fff !important;
+              -webkit-text-fill-color: #fff !important;
+              -webkit-background-clip: text !important;
+              background-clip: text !important;
             }
           }
           .make-it-subject-dicussion {
