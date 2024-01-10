@@ -123,6 +123,68 @@ const AboutPage = () => {
             </Box>
           </Box>
         </Box>
+        <Box className="abouts-diffrents-main-section-responsive">
+          <Box className="abouts-diffrents-container t-pointer">
+            <Box className="left-diffrents-part">
+              <img className="diffrents-imgs" src={inclusive} alt="" />
+            </Box>
+            <Box className="right-diffrents-part">
+              <p className="diffrents-title t-end">Inclusive</p>
+              <p className="diffrents-para t-end">
+                "We embrace diversity and welcome all with open arms, creating a
+                culture of belonging."
+              </p>
+            </Box>
+          </Box>
+          <Box className="abouts-diffrents-container t-pointer">
+            <Box className="left-diffrents-part">
+              <img className="diffrents-imgs" src={purposeDriven} alt="" />
+            </Box>
+            <Box className="right-diffrents-part">
+              <p className="diffrents-title t-end">Purpose-driven</p>
+              <p className="diffrents-para t-end">
+                "We're driven by a clear sense of purpose and a desire to make a
+                positive difference in the world."
+              </p>
+            </Box>
+          </Box>
+          <Box className="abouts-diffrents-container t-pointer">
+            <Box className="left-diffrents-part">
+              <img className="diffrents-imgs" src={agile} alt="" />
+            </Box>
+            <Box className="right-diffrents-part">
+              <p className="diffrents-title t-end">Agile</p>
+              <p className="diffrents-para t-end">
+                "We're flexible and adaptable, able to pivot quickly and stay
+                ahead of the curve."
+              </p>
+            </Box>
+          </Box>
+          <Box className="abouts-diffrents-container t-pointer">
+            <Box className="left-diffrents-part">
+              <img className="diffrents-imgs" src={customerObsessed} alt="" />
+            </Box>
+            <Box className="right-diffrents-part">
+              <p className="diffrents-title t-end">Customer-obsessed</p>
+              <p className="diffrents-para t-end">
+                "Our customers are our obsession, and we're dedicated to
+                exceeding their expectations."
+              </p>
+            </Box>
+          </Box>
+          <Box className="abouts-diffrents-container t-pointer">
+            <Box className="left-diffrents-part">
+              <img className="diffrents-imgs" src={bold} alt="" />
+            </Box>
+            <Box className="right-diffrents-part">
+              <p className="diffrents-title t-end">Bold</p>
+              <p className="diffrents-para t-end">
+                "We're fearless and unafraid to take risks, constantly pushing
+                the boundaries of what's possible."
+              </p>
+            </Box>
+          </Box>
+        </Box>
       </Box>
       <Footer />
     </>

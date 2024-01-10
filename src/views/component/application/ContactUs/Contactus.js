@@ -29,9 +29,10 @@ const ContactUsPage = () => {
       errors.phoneNumber = "Phone Number is required!";
     } else if (!/^\d+$/.test(phoneNumber)) {
       errors.phoneNumber = "Phone Number must contain only digits!";
-    } else if (phoneNumber.length !== 10) {
-      errors.phoneNumber = "Phone Number must be 10 digits long!";
     }
+    // else if (phoneNumber.length !== 10) {
+    //   errors.phoneNumber = "Phone Number must be 10 digits long!";
+    // }
     if (!discussionSubject) {
       errors.discussionSubject = "Subject of Discussion is required!";
     }
@@ -197,8 +198,10 @@ const ContactUsPage = () => {
                     )}
                   </Box>
                 </Box>
-                <Box className="make-it-happen-box" onClick={handleEnterPress}>
-                  <Box className="make-it-happen">Make it Happen!</Box>
+                <Box className="make-it-happen-box">
+                  <Box className="make-it-happen" onClick={handleEnterPress}>
+                    Make it Happen!
+                  </Box>
                 </Box>
               </Box>
             </Box>
