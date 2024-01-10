@@ -1,6 +1,6 @@
 import React from "react";
 import { Box } from "@mui/material";
-import work from "../../../assets/images/work-img.png";
+import work from "../../../assets/images/work-img.svg";
 import "./card.scss";
 
 import { Carousel } from "3d-react-carousal";

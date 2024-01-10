@@ -28,30 +28,26 @@ const Footer = () => {
   const dynamicContactText = "8787878787";
 
   const handlePressEnter = () => {
-    // Perform any action you want on pressing enter
-    // For example, you can clear the TextField
     setEmail("");
   };
 
   const handleChange = (event) => {
-    // Update the email state as the user types
     setEmail(event.target.value);
   };
 
   const handleKeyDown = (event) => {
-    // Check if the Enter key is pressed (key code 13)
     if (event.key === "Enter") {
       handlePressEnter();
     }
   };
 
   const handleEmailClick = () => {
-    setShowContactContent(false); // Hide contact information
+    setShowContactContent(false);
     setShowEmailContent(!showEmailContent);
   };
 
   const handleContactClick = () => {
-    setShowEmailContent(false); // Hide email information
+    setShowEmailContent(false);
     setShowContactContent(!showContactContent);
   };
 
@@ -59,14 +55,12 @@ const Footer = () => {
     <>
       <Box className="t-pointer">
         <Box
-          className={` ${
-            isContactRoute
+          className={`${
+            isContactRoute || isAboutRoute || isProjectsRoute
               ? "footer-main-container"
-              : isAboutRoute
-              ? "footer-main-container"
-              : isProjectsRoute
-              ? "footer-main-container"
-              : "footer-main-container-blur"
+              : isHomeRoute
+              ? "footer-main-container-blur"
+              : ""
           }`}
         >
           <Box className="footer-first-sec">

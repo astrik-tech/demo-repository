@@ -2,7 +2,7 @@ import { Box, Divider, TextField, Typography } from "@mui/material";
 import React, { useState } from "react";
 import Footer from "../../UI/footer";
 import logo from "../../../../assets/images/contact_logo.svg";
-import light from "../../../../assets/images/light-img.png";
+import light from "../../../../assets/images/light-img.svg";
 import "./contact.scss";
 
 const ContactUsPage = () => {
@@ -18,7 +18,6 @@ const ContactUsPage = () => {
   });
 
   const handleEnterPress = () => {
-    // Perform validation
     const errors = {};
     if (!name) {
       errors.name = "Name is required!";
@@ -37,17 +36,13 @@ const ContactUsPage = () => {
       errors.discussionSubject = "Subject of Discussion is required!";
     }
 
-    // If there are errors, set the state and return
     if (Object.keys(errors).length > 0) {
       setFieldErrors(errors);
       return;
     }
 
-    // If validation passes, clear the errors and perform other actions
     setFieldErrors({});
 
-    // Perform any action you want on pressing enter
-    // For example, you can clear the TextField
     setName("");
     setEmail("");
     setPhoneNumber("");
@@ -104,7 +99,7 @@ const ContactUsPage = () => {
                         setName(e.target.value);
                         setFieldErrors((prevErrors) => ({
                           ...prevErrors,
-                          name: "", // Clear error when user starts typing
+                          name: "",
                         }));
                       }}
                     />
@@ -126,7 +121,7 @@ const ContactUsPage = () => {
                         setEmail(e.target.value);
                         setFieldErrors((prevErrors) => ({
                           ...prevErrors,
-                          email: "", // Clear error when user starts typing
+                          email: "",
                         }));
                       }}
                       onKeyDown={(e) => {
@@ -148,12 +143,12 @@ const ContactUsPage = () => {
                       // onChange={(e) => setPhoneNumber(e.target.value)}
                       onChange={(e) => {
                         const inputValue = e.target.value;
-                        // Validate and update phone number
+
                         if (/^\d+$/.test(inputValue) || inputValue === "") {
                           setPhoneNumber(inputValue);
                           setFieldErrors((prevErrors) => ({
                             ...prevErrors,
-                            phoneNumber: "", // Clear error when valid input
+                            phoneNumber: "",
                           }));
                         }
                       }}
@@ -188,7 +183,7 @@ const ContactUsPage = () => {
                         setDiscussionSubject(e.target.value);
                         setFieldErrors((prevErrors) => ({
                           ...prevErrors,
-                          discussionSubject: "", // Clear error when user starts typing
+                          discussionSubject: "",
                         }));
                       }}
                       // onKeyDown={(e) => {

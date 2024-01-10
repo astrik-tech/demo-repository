@@ -250,11 +250,12 @@ body {
     padding-top: 71px;
   }
 
-  .about-layout-wrapper {
-    // background-image: none;
-    // background-image: url(../images/black_background.png);
-    // background-image: url(../images/About_Dot_Background.png);
-  }
+  // .about-layout-wrapper {
+  //   // background-image: none;
+  //   // background-image: url(../images/black_background.png);
+  //   // background-image: url(../images/About_Dot_Background.png);
+  // }
+
   .about-layout-wrapper::before {
     content: "";
     // background-image: url(../images/about_circle.png);

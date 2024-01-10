@@ -1,12 +1,12 @@
 import React, { useEffect, useRef } from "react";
 import { Box, Typography } from "@mui/material";
-import star from "../../../../assets/images/star_astrik.png";
-import about from "../../../../assets/images/about_img.webp";
-import inclusive from "../../../../assets/images/inclusive.png";
-import bold from "../../../../assets/images/bold.png";
-import agile from "../../../../assets/images/agile.png";
-import purposeDriven from "../../../../assets/images/purpose_driven.png";
-import customerObsessed from "../../../../assets/images/customer_obsessed.png";
+import star from "../../../../assets/images/star_astrik.svg";
+import about from "../../../../assets/images/about_img.svg";
+import inclusive from "../../../../assets/images/inclusive.svg";
+import bold from "../../../../assets/images/bold.svg";
+import agile from "../../../../assets/images/agile.svg";
+import purposeDriven from "../../../../assets/images/purpose_driven.svg";
+import customerObsessed from "../../../../assets/images/customer_obsessed.svg";
 import "./about.scss";
 import Footer from "../../UI/footer";
 
@@ -14,13 +14,9 @@ const AboutPage = () => {
   const mainWrapperRef = useRef();
 
   useEffect(() => {
-    // Scroll to the top of the main wrapper when the component mounts
     mainWrapperRef.current.scrollIntoView({ behavior: "smooth" });
 
-    // Optionally, you can add a cleanup function to handle scrolling when the component unmounts
-    return () => {
-      // Add cleanup logic if needed
-    };
+    return () => {};
   }, []);
   return (
     <>
