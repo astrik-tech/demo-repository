@@ -6,6 +6,7 @@ const AnimationBox = styled(Box)`
   max-width:325px;
   width:100%;
   height:100%;
+  min-height:380px;
   cursor: pointer;
   background-color: rgba(59, 55, 46, 1);
   border-radius: 12px 12px 12px 12px;
@@ -19,7 +20,8 @@ const AnimationBox = styled(Box)`
   })};
 
   @media (max-width:440px) {
-    max-width:100%
+    max-width:100%;
+    min-height:0px;
   }
   &:hover {
     background-color: #3B372E;

@@ -1,4 +1,5 @@
-import React, { useEffect, useRef } from "react";
+import React, { useEffect, useRef, useContext } from "react";
+import { IntlContext } from "../../../../App";
 import { Box, Typography } from "@mui/material";
 import star from "../../../../assets/images/star_astrik.svg";
 import about from "../../../../assets/images/about_img.svg";
@@ -11,6 +12,8 @@ import "./about.scss";
 import Footer from "../../UI/footer";
 
 const AboutPage = () => {
+  const { messages } = useContext(IntlContext);
+  const astrik_lang = messages.en;
   const mainWrapperRef = useRef();
 
   useEffect(() => {
@@ -22,44 +25,30 @@ const AboutPage = () => {
     <>
       <Box className="main-wrapper-about" ref={mainWrapperRef}>
         <Typography className="heading-about-text text-pointer">
-          Who are we?
+          {astrik_lang?.auth?.who_are_we}
         </Typography>
         <p className="text-font text-pointer">
-          We are a dynamic and innovative company, passionate about delivering
-          exceptional results for our clients. Driven by our core values of
-          integrity, creativity, and excellence, we have a strong track record
-          of success in our industry. Our team of highly skilled professionals
-          is committed to providing exceptional service and customized solutions
-          to meet the unique needs of each client. At our company, we believe in
-          building strong, long-lasting partnerships and delivering value that
-          exceeds expectations. That's who we are - a company that puts people
-          first and delivers results that speak for themselves.
+          {astrik_lang?.auth?.who_are_we_content}
         </p>
         <Box className="main-who-astrik-container t-center ">
           <Box className="who-astrik-container">
             <img src={star} className="t-pointer" alt="" />
             <span>
-              <p className="who-astrik-title">ASTRIK</p>
+              <p className="who-astrik-title">{astrik_lang?.auth?.astrik}</p>
             </span>
           </Box>
           <p className="who-astrik-para t-center">
-            "Driven by Passion, Delivering Excellence"
+            {astrik_lang?.auth?.driven_by_passion_delivering_excellence}
           </p>
           <Box className="ellipse-shadow-about-container">
             <img className="abouts-img t-pointer" src={about} alt="" />
           </Box>
         </Box>
         <Typography className="heading-about-text text-pointer">
-          What makes Us Different?
+          {astrik_lang?.auth?.what_makes_us_different}
         </Typography>
         <p className="text-font">
-          Our unique blend of expertise, innovation, and dedication sets us
-          apart. We have a deep understanding of our industry and the needs of
-          our customers, which enables us to provide customized solutions that
-          drive tangible results. We're constantly pushing the boundaries of
-          what's possible, leveraging cutting-edge technology and out-of-the-box
-          thinking to deliver exceptional value and a competitive edge. Simply
-          put, we're a game-changer in our field.
+          {astrik_lang?.auth?.what_makes_us_different_content}
         </p>
         <Box className="abouts-diffrents-main-section">
           <Box className="abouts-diffrents-container t-pointer">

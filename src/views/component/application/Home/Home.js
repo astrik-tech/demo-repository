@@ -1,4 +1,5 @@
-import React, { useState } from "react";
+import React, { useState, useContext } from "react";
+import { IntlContext } from "../../../../App";
 import { Avatar, Box, Grid, Typography } from "@mui/material";
 import { useSpring, animated } from "react-spring";
 import { useInView } from "react-intersection-observer";
@@ -22,6 +23,8 @@ import CustomCard from "../../UI/card";
 import "./home.scss";
 
 const HomePage = () => {
+  const { messages } = useContext(IntlContext);
+  const astrik_lang = messages.en;
   const [isHovered, setIsHovered] = useState(true);
   const [hoveredId, setHoveredId] = useState(1);
 
@@ -49,8 +52,8 @@ const HomePage = () => {
     {
       id: 3,
       image: webDev,
-      subText: `Unleashing the magic of code to shape immersive digital experiences, one pixel at a time.`,
-      title: "Web Development",
+      subText: `Elevating user experiences through intuitive design and seamless interactions, our UI/UX solutions blend form and function to create digital harmony.`,
+      title: "UI/UX Development",
       icon: webDevService,
       gridColumn: "span 4",
     },
@@ -61,7 +64,7 @@ const HomePage = () => {
     {
       id: 4,
       image: aiMlProduct,
-      subText: `Architecting innovative app solutions that redefine user experiences and drive business success.`,
+      subText: `Transforming data into actionable insights, our AI/ML products redefine possibilities in decision-making and efficiency, one algorithm at a time.`,
       title: "AI/ML Products",
       icon: aiMiService,
       gridColumn: "span 4",
@@ -106,51 +109,51 @@ const HomePage = () => {
   const peopleThinkData = [
     {
       id: 1,
-      name: "Sarah Johnson",
+      name: "Alex M.",
       role: "Marketing Manager",
       username: "@SarahMarketer",
       dp: sarahhDp,
-      dec: "My experience working with XYZ company was top-notch! 5 stars all the way. ⭐️⭐️⭐️⭐️⭐️",
+      dec: "The CRM system exceeded expectations, offering a comprehensive solution for customer management. Its intuitive interface and robust features streamlined our processes, making client interactions more efficient. A definite game-changer for enhancing customer relationships.",
     },
     {
       id: 2,
-      name: "Adith Narein T",
+      name: "Michael",
       role: "CEO of Awesome Inc",
       username: "@an1305",
       dp: adithDp,
-      dec: "The team at XYZ was super responsive and delivered a high-quality product that exceeded my expectations. Highly recommend!",
+      dec: "Our experience with the ERP system was incredibly positive. It seamlessly integrated various organizational tasks, significantly improving overall operational efficiency. The system's adaptability and scalability make it a valuable asset for any growing business",
     },
     {
       id: 3,
-      name: "Michael Davis",
+      name: "Erik",
       role: "Sales Representative",
       username: "@MikeSales",
       dp: michaelhDp,
-      dec: "Working with XYZ has been a game-changer for our business. Their expertise and professionalism were unmatched.",
+      dec: "The roof visualizer project showcased innovation and potential. While there's room for improvement in rendering quality, the unique concept captured our interest. With further enhancements, this project could become an invaluable tool in the roofing industry.",
     },
     {
       id: 4,
-      name: "Lisa Anderson",
+      name: "Harsh K.",
       role: "Product Manager",
       username: "@LisaProd",
       dp: lisaDp,
-      dec: "XYZ helped us take our product to the next level.",
+      dec: "ChotaDhobi's mobile app transformed our laundry experience. The app's seamless functionality, coupled with real-time tracking and personalized preferences, made laundry management convenient. A modern and efficient approach that truly benefits both customers and service providers.",
     },
     {
       id: 5,
-      name: "Lisa Anderson",
+      name: "Matteo Dubois",
       role: "Product Manager",
       username: "@LisaProd",
       dp: lisaDp,
-      dec: "XYZ helped us take our product to the next level.",
+      dec: "The UI/UX project is awesome! It's got a sleek look, and using it is mostly a breeze. Occasionally, finding things can be a tad confusing, but overall, it's a great experience. A few tweaks, and it'll be perfect! ",
     },
     {
       id: 6,
-      name: "Michael Davis",
+      name: "Zanele Nkosi",
       role: "Sales Representative",
       username: "@MikeSales",
       dp: lisaDp,
-      dec: "Working with XYZ has been a game-changer for our business. Their expertise and professionalism were unmatched.",
+      dec: "The hotel booking website provided a hassle-free and visually appealing booking experience. The simple yet effective design, coupled with a swift confirmation process, made our hotel reservations a breeze. Highly recommended for its user-friendly interface. ",
     },
     {
       id: 7,
@@ -261,13 +264,13 @@ const HomePage = () => {
               variant="h6"
               className="logo-content-text text-pointer "
             >
-              Welcome to
+              {astrik_lang?.auth?.welcome_to}
             </Typography>
             <Typography
               variant="h2"
               className="logo-content-text-astrik text-pointer "
             >
-              ASTRIK
+              {astrik_lang?.auth?.astrik}
             </Typography>
           </Box>
 
@@ -276,7 +279,7 @@ const HomePage = () => {
               variant="h6"
               className="logo-content-subtext text-pointer "
             >
-              We define
+              {astrik_lang?.auth?.we_define}
             </Typography>
             <Box className="Ellipse-shadow-container t-pointer ">
               <img className="home-img" src={logo} alt="" />
@@ -285,7 +288,7 @@ const HomePage = () => {
               variant="h6"
               className="logo-content-subtext text-pointer "
             >
-              the future.
+              {astrik_lang?.auth?.the_future}
             </Typography>
           </Box>
           <Box className="responsive-logo-main-conainer">
@@ -297,7 +300,7 @@ const HomePage = () => {
               variant="h6"
               className="logo-content-subtext text-pointer "
             >
-              We define the future.
+              {astrik_lang?.auth?.we_define_the_future}
             </Typography>
           </Box>
         </Box>
@@ -305,14 +308,13 @@ const HomePage = () => {
           <Box className="info-main-container">
             <Box className="info-container">
               <p className="text-font-public ">
-                We build software solutions that empower businesses to thrive.
-                Our customer-centric approach and proven technology expertise
-                help us deliver high-performance, scalable applications that
-                drive results for our clients.
+                {astrik_lang?.auth?.we_build_software}
               </p>
             </Box>
             <Box className="content-center ">
-              <p className="text-font-sans t-center">Got an Idea? Jump in!</p>
+              <p className="text-font-sans t-center">
+                {astrik_lang?.auth?.got_an_idea}
+              </p>
               <div
                 style={{
                   position: "relative",
@@ -326,7 +328,7 @@ const HomePage = () => {
                     window.location.href = "/contact";
                   }}
                 >
-                  Let’s Create Something Cool!
+                  {astrik_lang?.auth?.lets_create_something_cool}
                 </Box>
                 <div className="test-border"></div>
               </div>
@@ -339,18 +341,15 @@ const HomePage = () => {
         >
           <div className="test-1-border"></div>
           <Typography className="heading-our-text t-center">
-            Our Process
+            {astrik_lang?.auth?.our_process_title}
           </Typography>
           <Box className="process-container">
-            <p className="text-font">
-              At <span className="text-font-astrik">ASTRIK</span>, we have
-              fine-tuned our approach to deliver exceptional results for our
-              clients. Our methodology centers around a deep understanding of
-              our clients' needs, paired with a continuous drive to innovate.
-              From the initial consultation to deployment, we prioritize
-              collaboration, agility, and quality to deliver tailored solutions
-              that exceed expectations.
-            </p>
+            <Typography
+              className="text-font"
+              dangerouslySetInnerHTML={{
+                __html: astrik_lang?.auth?.our_process_content,
+              }}
+            />
           </Box>
 
           <Box className="our-process-box-container">
@@ -377,19 +376,20 @@ const HomePage = () => {
           <div className="line3"></div>
           <Box className="what-do-title-container">
             <Typography className="what-do-text text-pointer">
-              What do we do?
+              {astrik_lang?.auth?.what_do_we_do}
             </Typography>
-            <Typography className="learn-text text-pointer">
-              Learn <span className="more-text text-pointer">more.</span>
-            </Typography>
+            <Typography
+              className="learn-text text-pointer"
+              dangerouslySetInnerHTML={{
+                __html: astrik_lang?.auth?.learn_more,
+              }}
+            />
           </Box>
           <p
             className="text-font text-pointer"
             style={{ paddingBottom: "60px" }}
           >
-            "We deliver innovative, impactful solutions for your business needs,
-            from tech to design to consulting. Let's collaborate and create
-            something incredible together!"
+            {astrik_lang?.auth?.what_do_we_do_content}
           </p>
         </Box>
 

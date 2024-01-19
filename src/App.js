@@ -1,16 +1,22 @@
-import React, { Fragment, createContext } from "react";
+import React, { Fragment, createContext, useState } from "react";
 import { useRoutes } from "react-router-dom";
 import { adminRoutes } from "./routes";
-import CustomCursor from "./views/component/UI/customCursor";
+import messagesEn from "../src/helpers/locales/en.json";
 
 const Context = createContext();
 
 const App = () => {
+  const [messages, setMessages] = useState({
+    en: { ...messagesEn },
+  });
+
   const routing = useRoutes(adminRoutes);
 
   return (
     <Fragment>
-      {routing}
+      <Context.Provider value={{ messages, setMessages }}>
+        {routing}
+      </Context.Provider>
       {/* <CustomCursor /> */}
     </Fragment>
   );
