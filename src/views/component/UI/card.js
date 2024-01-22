@@ -1,8 +1,8 @@
 import React from "react";
 import { Box } from "@mui/material";
 import work from "../../../assets/images/work-img.svg";
-// import CloudNationCover from "../../../assets/images/CloudNationCover.png";
-// import ChotaDhobiCover from "../../../assets/images/ChotaDhobiCover.png";
+import CloudNationCover from "../../../assets/images/CloudNation Cover.png";
+import ChotaDhobiCover from "../../../assets/images/ChotaDhobiCover.png";
 import "./card.scss";
 import { Carousel } from "3d-react-carousal";
 
@@ -22,7 +22,7 @@ let slides = [
     </div>
   </div>,
   <div className="card-content ">
-    <img className="card-img " src={work} alt="2" />
+    <img className="card-img-chotadhobi" src={CloudNationCover} alt="2" />
     <div className="card-detail-sec ">
       <p className="card-title">Cloudnation</p>
       <p className="card-para">
@@ -35,7 +35,7 @@ let slides = [
     </div>
   </div>,
   <div className="card-content ">
-    <img className="card-img " src={work} alt="3" />
+    <img className="card-img-chotadhobi " src={ChotaDhobiCover} alt="3" />
     <div className="card-detail-sec ">
       <p className="card-title">Chota Dhobi</p>
       <p className="card-para">
