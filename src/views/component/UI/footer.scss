@@ -306,6 +306,13 @@
       .MuiOutlinedInput-notchedOutline {
         border: none;
       }
+      input,
+      select {
+        color: #fff !important;
+        -webkit-text-fill-color: #fff !important;
+        -webkit-background-clip: text !important;
+        background-clip: text !important;
+      }
     }
     .enter-underline-text {
       text-decoration: underline;

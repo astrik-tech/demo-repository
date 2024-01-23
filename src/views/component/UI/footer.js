@@ -20,12 +20,8 @@ const Footer = () => {
   const isContactRoute = location.pathname === "/contact";
 
   const [email, setEmail] = useState("");
-  const [showEmailContent, setShowEmailContent] = useState(false);
+
   const [showContactContent, setShowContactContent] = useState(false);
-  const defaultEmailText = "Email";
-  const dynamicEmailText = "Astrik@123gmail.com";
-  const defaultContactText = "Contact";
-  const dynamicContactText = "8787878787";
 
   const handlePressEnter = () => {
     setEmail("");
@@ -41,13 +37,7 @@ const Footer = () => {
     }
   };
 
-  const handleEmailClick = () => {
-    setShowContactContent(false);
-    setShowEmailContent(!showEmailContent);
-  };
-
   const handleContactClick = () => {
-    setShowEmailContent(false);
     setShowContactContent(!showContactContent);
   };
 
@@ -104,18 +94,8 @@ const Footer = () => {
               </Box>
               <Box>
                 <p className="footer-head-text">Contact Us</p>
-                <p
-                  className="footer-para-text t-pointer"
-                  onClick={handleEmailClick}
-                >
-                  {showEmailContent ? dynamicEmailText : defaultEmailText}
-                </p>
-                <p
-                  className="footer-para-text t-pointer"
-                  onClick={handleContactClick}
-                >
-                  {showContactContent ? dynamicContactText : defaultContactText}
-                </p>
+                <p className="footer-para-text ">Astrik@123gmail.com</p>
+                <p className="footer-para-text ">8787878787</p>
               </Box>
             </Box>
             <Box>
