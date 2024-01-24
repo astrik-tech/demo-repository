@@ -523,7 +523,7 @@
       max-width: 67%;
       background-color: #201d17;
       width: 100%;
-      height: 868px;
+      height: 960px;
 
       @media screen and (min-width: 320px) and (max-width: 440px) {
         padding: 15.5px;
@@ -545,7 +545,7 @@
 
       .people-think-main-sec {
         max-width: 385.5px;
-        min-height: 210px;
+        min-height: 232px;
         width: 100%;
         border: 1px solid #6a665e;
         border-radius: 14px;
@@ -559,18 +559,19 @@
 
         @media screen and (min-width: 768px) and (max-width: 1024px) {
           width: auto;
+          max-width: none;
+          padding: 20px;
+        }
+
+        @media screen and (min-width: 1600px) and (max-width: 2570px) {
+          width: auto;
           max-width: 93%;
           padding: 20px;
         }
 
-        @media screen and (min-width: 1500px) and (max-width: 2570px) {
-          width: auto;
-          // max-width: 93%;
-          padding: 20px;
-        }
-
-        @media screen and (max-width: 1440px) {
-          width: auto;
+        @media screen and (max-width: 1500px) {
+          width: 100%;
+          max-width: 90%;
         }
       }
 
