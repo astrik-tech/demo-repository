@@ -4,13 +4,12 @@ import {
   Dialog,
   DialogTitle,
   Grow,
-  IconButton,
+  Button,
   Typography,
-} from "@material-ui/core";
-import { Close } from "@material-ui/icons";
+} from "@mui/material";
 import "./ui.scss";
 
-const DialogBox = ({ handleClose, open, title, content, closeIcon }) => {
+const DialogBox = ({ handleClose, open, title }) => {
   return (
     <Dialog
       className="custom-dialog"
@@ -26,15 +25,19 @@ const DialogBox = ({ handleClose, open, title, content, closeIcon }) => {
             <Typography variant="h3" className="dialog-title">
               {title}
             </Typography>
-            {closeIcon !== false && (
-              <IconButton className="dialog-close" onClick={handleClose}>
-                <Close />
-              </IconButton>
-            )}
           </Box>
         </DialogTitle>
       </Box>
-      {content}
+      <Box className="pause-sync-btn">
+        <Button
+          className="blue-botton btn-sec"
+          onClick={() => {
+            handleClose();
+          }}
+        >
+          OK
+        </Button>
+      </Box>
     </Dialog>
   );
 };

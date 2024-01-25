@@ -378,12 +378,12 @@ const HomePage = () => {
             <Typography className="what-do-text text-pointer">
               {astrik_lang?.auth?.what_do_we_do}
             </Typography>
-            <Typography
+            {/* <Typography
               className="learn-text text-pointer"
               dangerouslySetInnerHTML={{
                 __html: astrik_lang?.auth?.learn_more,
               }}
-            />
+            /> */}
           </Box>
           <p
             className="text-font text-pointer"

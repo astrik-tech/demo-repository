@@ -62,7 +62,7 @@ const Footer = () => {
               <p className="astrik-add-text">
                 No. 2, Park St. Avenue, New York, USA
               </p>
-              <p className="astrik-email-text">astrik1234@gmail.com</p>
+              {/* <p className="astrik-email-text">astrik1234@gmail.com</p> */}
             </Box>
             <Box className="footer-first-sub-sec">
               <Box>
@@ -117,7 +117,7 @@ const Footer = () => {
           <Divider className="divider" style={{ backgroundColor: "cream" }} />
           <Box className="footer-second-sec">
             <Box>
-              <p className="astrik-copy-right-text">© Astrik 2023</p>
+              <p className="astrik-copy-right-text">© Astrik 2024</p>
             </Box>
             <Box className="astrik-policy-sec">
               <p className="astrik-policy-text">
@@ -141,10 +141,10 @@ const Footer = () => {
             </Box>
           </Box>
 
-          <p className="footer-illustrations-text t-center ">
+          {/* <p className="footer-illustrations-text t-center ">
             Illustrations by Icons 8 from{" "}
             <span style={{ textDecoration: "underline" }}>Ouch!</span>
-          </p>
+          </p> */}
         </Box>
       </Box>
     </>

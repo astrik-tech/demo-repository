@@ -1,4 +1,4 @@
-@import "../../../assets/scss/variable.scss";
+@import "../../../assets/scss/veriables.scss";
 
 //DAILOG BOX
 .custom-dialog {
@@ -7,8 +7,8 @@
     width: 0;
   }
   .dialog-content-box {
-    background: $gradient-blue;
-    color: $color-white;
+    // background: #fff;
+    color: #fff;
   }
   .MuiDialog-paperWidthSm {
     @media (max-width: 1400px) {
@@ -20,10 +20,13 @@
     border-radius: 12px;
     max-width: inherit;
     width: 711px !important;
-    // padding: 18px 18px 13px 18px;
+    padding: 60px;
     max-height: calc(100% - 60px);
-    box-shadow: 0px 3px 9px #00000029;
+    background-color: #201d17 !important;
     word-break: break-word;
+    @media screen and (min-width: 320px) and (max-width: 440px) {
+      padding: 25px;
+    }
     // @media (max-width: 599px) {
     //   padding: 15px 12px;
     // }
@@ -40,8 +43,12 @@
         width: 100%;
         font-size: 22.4px;
         line-height: 24px;
-        font-family: $regulerFont;
+        font-family: $dmSansFont;
         margin-left: 24px;
+        margin-bottom: 20px;
+        @media screen and (min-width: 320px) and (max-width: 440px) {
+          margin: 0px 0px 20px 0px;
+        }
         svg {
           @media (max-width: 599px) {
             width: 15px;
@@ -53,5 +60,24 @@
         color: $color-white;
       }
     }
+  }
+}
+
+.pause-sync-btn {
+  text-align: center;
+  .btn-sec {
+    width: 48%;
+  }
+  .blue-botton {
+    background-color: rgba(49, 116, 45, 0.25) !important;
+    border: 1px solid #31742d;
+    border-radius: $border-radius !important;
+    color: $color-white !important;
+    text-transform: capitalize !important;
+    font-family: $dmSansFont !important;
+    font-size: 18px !important;
+    font-weight: 500 !important;
+    line-height: 20px !important;
+    padding: 9px 0 !important;
   }
 }

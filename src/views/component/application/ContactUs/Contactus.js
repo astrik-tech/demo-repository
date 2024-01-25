@@ -4,6 +4,7 @@ import Footer from "../../UI/footer";
 import logo from "../../../../assets/images/contact_logo.svg";
 import light from "../../../../assets/images/light-img.svg";
 import "./contact.scss";
+import DialogBox from "../../UI/dialogBox";
 
 const ContactUsPage = () => {
   const [name, setName] = useState("");
@@ -16,6 +17,7 @@ const ContactUsPage = () => {
     phoneNumber: "",
     discussionSubject: "",
   });
+  const [openDialog, setOpenDialog] = useState(false);
 
   const handleEnterPress = () => {
     const errors = {};
@@ -43,7 +45,7 @@ const ContactUsPage = () => {
     }
 
     setFieldErrors({});
-
+    setOpenDialog(true);
     setName("");
     setEmail("");
     setPhoneNumber("");
@@ -209,6 +211,11 @@ const ContactUsPage = () => {
         </Box>
       </Box>
       <Footer />
+      <DialogBox
+        handleClose={() => setOpenDialog(false)}
+        open={openDialog}
+        title="Thank you for your submission! Our team will get back to you soon"
+      />
     </>
   );
 };

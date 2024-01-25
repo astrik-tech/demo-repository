@@ -151,7 +151,12 @@ const ProjectsPage = () => {
         />
 
         <Box className="lets-work-together-box">
-          <Box className="lets-work-togethe t-pointer">
+          <Box
+            className="lets-work-togethe t-pointer"
+            onClick={() => {
+              window.location.href = "/contact";
+            }}
+          >
             {astrik_lang?.auth?.lets_work_together}
           </Box>
         </Box>
