@@ -110,7 +110,7 @@ const HomePage = () => {
     {
       id: 1,
       name: "Alex M.",
-      role: "Marketing Manager",
+      // role: "Marketing Manager",
       username: "@SarahMarketer",
       dp: sarahhDp,
       dec: "The CRM system exceeded expectations, offering a comprehensive solution for customer management. Its intuitive interface and robust features streamlined our processes, making client interactions more efficient. A definite game-changer for enhancing customer relationships.",
@@ -118,7 +118,7 @@ const HomePage = () => {
     {
       id: 2,
       name: "Michael",
-      role: "CEO of Awesome Inc",
+      // role: "CEO of Awesome Inc",
       username: "@an1305",
       dp: adithDp,
       dec: "Our experience with the ERP system was incredibly positive. It seamlessly integrated various organizational tasks, significantly improving overall operational efficiency. The system's adaptability and scalability make it a valuable asset for any growing business",
@@ -126,7 +126,7 @@ const HomePage = () => {
     {
       id: 3,
       name: "Erik",
-      role: "Sales Representative",
+      // role: "Sales Representative",
       username: "@MikeSales",
       dp: michaelhDp,
       dec: "The roof visualizer project showcased innovation and potential. While there's room for improvement in rendering quality, the unique concept captured our interest. With further enhancements, this project could become an invaluable tool in the roofing industry.",
@@ -134,7 +134,7 @@ const HomePage = () => {
     {
       id: 4,
       name: "Harsh K.",
-      role: "Product Manager",
+      // role: "Product Manager",
       username: "@LisaProd",
       dp: lisaDp,
       dec: "ChotaDhobi's mobile app transformed our laundry experience. The app's seamless functionality, coupled with real-time tracking and personalized preferences, made laundry management convenient. A modern and efficient approach that truly benefits both customers and service providers.",
@@ -142,7 +142,7 @@ const HomePage = () => {
     {
       id: 5,
       name: "Matteo Dubois",
-      role: "Product Manager",
+      // role: "Product Manager",
       username: "@LisaProd",
       dp: lisaDp,
       dec: "The UI/UX project is awesome! It's got a sleek look, and using it is mostly a breeze. Occasionally, finding things can be a tad confusing, but overall, it's a great experience. A few tweaks, and it'll be perfect! ",
@@ -150,7 +150,7 @@ const HomePage = () => {
     {
       id: 6,
       name: "Zanele Nkosi",
-      role: "Sales Representative",
+      // role: "Sales Representative",
       username: "@MikeSales",
       dp: lisaDp,
       dec: "The hotel booking website provided a hassle-free and visually appealing booking experience. The simple yet effective design, coupled with a swift confirmation process, made our hotel reservations a breeze. Highly recommended for its user-friendly interface. ",
@@ -158,7 +158,7 @@ const HomePage = () => {
     {
       id: 7,
       name: "Michael Davis",
-      role: "Sales Representative",
+      // role: "Sales Representative",
       username: "@MikeSales",
       dp: lisaDp,
       dec: "Working with XYZ has been a game-changer for our business. Their expertise and professionalism were unmatched.",
@@ -166,7 +166,7 @@ const HomePage = () => {
     {
       id: 8,
       name: "Lisa Anderson",
-      role: "Product Manager",
+      // role: "Product Manager",
       username: "@LisaProd",
       dp: lisaDp,
       dec: "XYZ helped us take our product to the next level.",
