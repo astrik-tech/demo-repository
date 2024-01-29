@@ -2,12 +2,13 @@ import React, { useEffect, useRef, useContext } from "react";
 import { IntlContext } from "../../../../App";
 import { Box, Typography } from "@mui/material";
 import star from "../../../../assets/images/star_astrik.svg";
-import about from "../../../../assets/images/about_img.svg";
+// import about from "../../../../assets/images/about_img.svg";
 import inclusive from "../../../../assets/images/inclusive.svg";
 import bold from "../../../../assets/images/bold.svg";
 import agile from "../../../../assets/images/agile.svg";
 import purposeDriven from "../../../../assets/images/purpose_driven.svg";
 import customerObsessed from "../../../../assets/images/customer_obsessed.svg";
+import about from "../../../../assets/images/about_img.jpg";
 import "./about.scss";
 import Footer from "../../UI/footer";
 

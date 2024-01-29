@@ -67,6 +67,9 @@
     width: 649px;
     height: 339px;
     border-radius: 10px;
+    @media screen and (min-width: 320px) and (max-width: 440px) {
+      height: fit-content;
+    }
   }
 
   .projects-detail-sec {

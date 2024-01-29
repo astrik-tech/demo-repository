@@ -530,6 +530,10 @@
         max-width: 87%;
       }
 
+      .MuiGrid-container {
+        width: calc(100% + 5px);
+      }
+
       .people-think-title {
         color: #f0f0dc;
         font-size: 30px;

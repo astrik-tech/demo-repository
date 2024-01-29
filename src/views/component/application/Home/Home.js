@@ -506,13 +506,18 @@ const HomePage = () => {
                               <Typography className="profile-role-text text-pointer">
                                 {item?.role}
                               </Typography>
+                              <Box className="people-profile-info">
+                                <Typography className="profile-mail-text text-pointer">
+                                  {item?.username}
+                                </Typography>
+                              </Box>
                             </Box>
                           </Box>
-                          <Box className="people-profile-info">
+                          {/* <Box className="people-profile-info">
                             <Typography className="profile-mail-text text-pointer">
                               {item?.username}
                             </Typography>
-                          </Box>
+                          </Box> */}
                         </Box>
                         <Box className="people-profile-dec">
                           <Typography className="profile-dec-text text-pointer">
