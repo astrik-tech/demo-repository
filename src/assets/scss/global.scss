@@ -125,7 +125,7 @@ body {
     justify-content: center;
   }
   .heading-public-text {
-    color: #f0f0dc;
+    color: #F0F0DC;
     font-size: 16px;
     font-family: $regulerFont;
     font-weight: 500;
@@ -133,7 +133,7 @@ body {
     word-wrap: break-word;
   }
   .heading-sans-text {
-    color: #f0f0dc;
+    color: #F0F0DC;
     font-size: 16px;
     font-family: $dmSansFont;
     font-weight: 500;
@@ -145,7 +145,7 @@ body {
   .header-right-container {
     border-radius: 12px;
     background-color: rgba(49, 116, 45, 0.25);
-    color: #ffffff;
+    color: #F0F0DC;
     padding: 8px 16px;
     border: 1px solid #31742d;
     font-size: 16px;
@@ -168,7 +168,7 @@ body {
     .MuiDrawer-paper {
       // background-color: rgba(0, 0, 0, 0.9) !important;
       background-color: #201e17 !important;
-      color: #f0f0dc;
+      color: #F0F0DC;
       max-width: 70%;
       width: 100%;
       transition: transform 0.9s ease-in-out !important;

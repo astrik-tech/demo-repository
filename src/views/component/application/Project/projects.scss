@@ -20,7 +20,7 @@
   .heading-projects-text {
     font-size: 30px;
     font-weight: 500;
-    color: #f0f0dc;
+    color: #F0F0DC;
     word-wrap: break-word;
     font-family: $regulerFont;
   }
@@ -107,6 +107,7 @@
       .heading-text {
         font-size: 26px;
         font-weight: 500;
+        color: #F0F0DC;
         font-family: $regulerFont;
         margin: 0px;
 
@@ -118,6 +119,7 @@
       .title-text {
         font-size: 15px;
         font-weight: 400;
+        color: #F0F0DC;
         font-family: $regulerFont;
         text-decoration: underline;
 
@@ -129,6 +131,7 @@
       .info-text {
         font-size: 14px;
         font-weight: 300;
+        color: #F0F0DC;
         font-family: $regulerFont;
         max-width: 250px;
 
@@ -181,7 +184,7 @@
     text-align: center;
     border-radius: 50px;
     cursor: pointer;
-    color: white;
+    color: #F0F0DC;
     font-size: 18px;
     font-weight: 500;
     font-family: $dmSansFont;

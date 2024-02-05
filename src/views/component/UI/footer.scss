@@ -60,6 +60,7 @@
       font-size: 18px;
       font-family: $soraFont;
       font-weight: 400;
+      color: #FFFEE0;
       text-transform: uppercase;
       vertical-align: top;
     }
@@ -68,6 +69,7 @@
       font-family: $regulerFont;
       font-weight: 300;
       line-height: 18px;
+      color: #F0F0DC;
     }
     .astrik-email-text {
       font-size: 14px;
@@ -79,11 +81,13 @@
       font-size: 16px;
       font-family: $dmSansFont;
       font-weight: 700;
+      color: #FFFEE0;
       text-transform: uppercase;
     }
     .footer-para-text {
       font-size: 16px;
       font-weight: 400;
+      color: #FFFEE0;
       font-family: $regulerFont;
     }
     .field-label-text {
@@ -124,6 +128,7 @@
       font-size: 10px;
       font-family: $regulerFont;
       font-weight: 400;
+      color: #FFFEE0;
       text-align: end;
     }
   }
@@ -140,6 +145,7 @@
       font-size: 14px;
       font-family: $regulerFont;
       font-weight: 500;
+      color: #FFFEE0;
       word-wrap: break-word;
       @media screen and (min-width: 320px) and (max-width: 440px) {
         text-align: center;
@@ -152,6 +158,7 @@
         font-size: 12px;
         font-family: $regulerFont;
         font-weight: 300;
+        color: #FFFEE0;
         word-wrap: break-word;
         @media (max-width: 320px) {
           font-size: 9px;
@@ -265,6 +272,7 @@
       font-family: $regulerFont;
       font-weight: 300;
       line-height: 18px;
+      color: #F0F0DC;
     }
     .astrik-email-text {
       font-size: 14px;
@@ -276,11 +284,14 @@
       font-size: 16px;
       font-family: $dmSansFont;
       font-weight: 700;
+      color: #FFFEE0;
       text-transform: uppercase;
+
     }
     .footer-para-text {
       font-size: 16px;
       font-weight: 400;
+      color: #FFFEE0;
       font-family: $regulerFont;
     }
     .field-label-text {
@@ -321,6 +332,7 @@
       font-size: 10px;
       font-family: $regulerFont;
       font-weight: 400;
+      color: #FFFEE0;
       text-align: end;
     }
   }
@@ -337,6 +349,7 @@
       font-size: 14px;
       font-family: $regulerFont;
       font-weight: 500;
+      color: #FFFEE0;
       word-wrap: break-word;
       @media screen and (min-width: 320px) and (max-width: 440px) {
         text-align: center;
@@ -349,6 +362,7 @@
         font-size: 12px;
         font-family: $regulerFont;
         font-weight: 300;
+        color: #FFFEE0;
         word-wrap: break-word;
         @media (max-width: 320px) {
           font-size: 9px;
