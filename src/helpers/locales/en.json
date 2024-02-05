@@ -96,5 +96,134 @@
       "info": "Introducing Partuma, your go-to hotel booking website for a seamless and delightful travel experience. With a user-friendly interface, Partuma allows users to effortlessly browse, compare, and book hotels worldwide. The platform offers a diverse range of accommodations to suit various preferences and budgets. Its intuitive design ensures easy navigation, enabling users to find the perfect stay with just a few clicks. Partuma also features secure payment options, real-time availability updates, and personalized recommendations, enhancing the overall booking process. Whether for business or leisure, Partuma simplifies the hotel booking journey, ensuring travelers can focus on creating memorable experiences. Elevate your travel plans with Partuma – your gateway to hassle-free hotel reservations.",
       "image": "require('../../../../assets/images/project3.svg').default"
     }
+  ],
+  "whatToDoList": [
+    {
+      "id": 1,
+      "image": "webDev",
+      "subText": "Unleashing the magic of code to shape immersive digital experiences, one pixel at a time.",
+      "title": "Web Development",
+      "icon": "webDevService",
+      "gridColumn": "span 4"
+    },
+    {
+      "id": 2,
+      "image": "appDev",
+      "subText": "Architecting innovative app solutions that redefine user experiences and drive business success.",
+      "title": "App Development",
+      "icon": "webDevService",
+      "gridColumn": "span 4"
+    },
+    {
+      "id": 3,
+      "image": "webDev",
+      "subText": "Elevating user experiences through intuitive design and seamless interactions, our UI/UX solutions blend form and function to create digital harmony.",
+      "title": "UI/UX Development",
+      "icon": "webDevService",
+      "gridColumn": "span 4"
+    },
+    {
+      "id": 7,
+      "gridColumn": "span 2"
+    },
+    {
+      "id": 4,
+      "image": "aiMlProduct",
+      "subText": "Transforming data into actionable insights, our AI/ML products redefine possibilities in decision-making and efficiency, one algorithm at a time.",
+      "title": "AI/ML Products",
+      "icon": "aiMiService",
+      "gridColumn": "span 4"
+    },
+    {
+      "id": 5,
+      "image": "cloudServiceLogo",
+      "subText": "Unlocking the digital sky's power to securely store, scale, and elevate your business to new horizons.",
+      "title": "Cloud Services",
+      "icon": "cloudService",
+      "gridColumn": "span 4"
+    },
+    {
+      "id": 6,
+      "gridColumn": "span 2"
+    }
+  ],
+  "ourProcess": [
+    {
+      "id": 1,
+      "title": "Explore & Understand"
+    },
+    {
+      "id": 2,
+      "title": "Create & Develop"
+    },
+    {
+      "id": 3,
+      "title": "Refine & Reflect"
+    },
+    {
+      "id": 4,
+      "title": "Launch & Support"
+    },
+    {
+      "id": 5,
+      "title": "Thrive & Adapt"
+    }
+  ],
+  "peopleThinkData": [
+    {
+      "id": 1,
+      "name": "Alex M.",
+      "dp": "sarahhDp",
+      "dec": "The CRM system exceeded expectations, offering a comprehensive solution for customer management. Its intuitive interface and robust features streamlined our processes, making client interactions more efficient. A definite game-changer for enhancing customer relationships."
+    },
+    {
+      "id": 2,
+      "name": "Michael",
+      "dp": "adithDp",
+      "dec": "Our experience with the ERP system was incredibly positive. It seamlessly integrated various organizational tasks, significantly improving overall operational efficiency. The system's adaptability and scalability make it a valuable asset for any growing business"
+    },
+    {
+      "id": 3,
+      "name": "Erik",
+      "dp": "michaelhDp",
+      "dec": "The roof visualizer project showcased innovation and potential. While there's room for improvement in rendering quality, the unique concept captured our interest. With further enhancements, this project could become an invaluable tool in the roofing industry."
+    },
+    {
+      "id": 4,
+      "name": "Harsh K.",
+      "dp": "lisaDp",
+      "dec": "ChotaDhobi's mobile app transformed our laundry experience. The app's seamless functionality, coupled with real-time tracking and personalized preferences, made laundry management convenient. A modern and efficient approach that truly benefits both customers and service providers."
+    },
+    {
+      "id": 5,
+      "name": "Matteo Dubois",
+      "dp": "lisaDp",
+      "dec": "The UI/UX project is awesome! It's got a sleek look, and using it is mostly a breeze. Occasionally, finding things can be a tad confusing, but overall, it's a great experience. A few tweaks, and it'll be perfect! "
+    },
+    {
+      "id": 6,
+      "name": "Zanele Nkosi",
+      "dp": "lisaDp",
+      "dec": "The hotel booking website provided a hassle-free and visually appealing booking experience. The simple yet effective design, coupled with a swift confirmation process, made our hotel reservations a breeze. Highly recommended for its user-friendly interface. "
+    },
+    {
+      "id": 7,
+      "name": "Michael Davis",
+      "username": "@MikeSales",
+      "dp": "lisaDp",
+      "dec": "Working with XYZ has been a game-changer for our business. Their expertise and professionalism were unmatched."
+    },
+    {
+      "id": 8,
+      "name": "Lisa Anderson",
+      "dp": "lisaDp",
+      "dec": "XYZ helped us take our product to the next level."
+    },
+    {
+      "id": 9,
+      "name": "New Person",
+      "dp": "defaultDp",
+      "dec": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed ac efficitur turpis, vel euismod libero. In hac habitasse platea dictumst."
+    }
   ]
 }
