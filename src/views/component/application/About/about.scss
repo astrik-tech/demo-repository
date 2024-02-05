@@ -14,8 +14,8 @@
   .heading-about-text {
     font-size: 36px;
     font-weight: 500;
-    color: #FFFFFF;
     word-wrap: break-word;
+    color: #FFFFFF;
     font-family: $dmSansFont;
     @media screen and (min-width: 320px) and (max-width: 440px) {
       font-size: 24px;
@@ -24,8 +24,8 @@
   .text-font {
     margin: 20px 0px 100px 0px;
     font-size: 20px;
-    font-weight: 400;
     color: #F0F0DC;
+    font-weight: 400;
     font-family: $regulerFont;
     text-align: start;
     @media screen and (min-width: 320px) and (max-width: 425px) {
