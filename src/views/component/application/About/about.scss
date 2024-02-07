@@ -28,7 +28,7 @@
     font-weight: 400;
     font-family: $regulerFont;
     text-align: start;
-    @media screen and (min-width: 320px) and (max-width: 425px) {
+    @media screen and (min-width: 320px) and (max-width: 440px) {
       font-size: 15px;
       margin: 20px 0px 50px 0px;
     }
@@ -130,7 +130,7 @@
     flex-direction: column;
     align-items: center;
     margin-bottom: 55.3px;
-    // @media screen and (min-width: 320px) and (max-width: 425px) {
+    // @media screen and (min-width: 320px) and (max-width: 440px) {
     //   margin: 0px;
     // }
     // @media (max-width: 1024px) {
@@ -146,12 +146,12 @@
       justify-content: space-between;
       border: 0.5px solid #6a665e;
       margin-bottom: 25px;
-      @media screen and (min-width: 320px) and (max-width: 425px) {
+      @media screen and (min-width: 320px) and (max-width: 440px) {
         display: block;
       }
       .diffrents-imgs {
         padding: 32.5px;
-        @media screen and (min-width: 320px) and (max-width: 425px) {
+        @media screen and (min-width: 320px) and (max-width: 440px) {
           padding: 0px;
         }
       }
@@ -174,13 +174,13 @@
       }
       .t-end {
         text-align: end;
-        @media screen and (min-width: 320px) and (max-width: 425px) {
+        @media screen and (min-width: 320px) and (max-width: 440px) {
           text-align: start;
         }
       }
       .t-start {
         text-align: start;
-        @media screen and (min-width: 320px) and (max-width: 425px) {
+        @media screen and (min-width: 320px) and (max-width: 440px) {
           text-align: start;
         }
       }
@@ -204,12 +204,12 @@
       justify-content: space-between;
       border: 0.5px solid #6a665e;
       margin-bottom: 25px;
-      @media screen and (min-width: 320px) and (max-width: 425px) {
+      @media screen and (min-width: 320px) and (max-width: 440px) {
         display: block;
       }
       .diffrents-imgs {
         padding: 32.5px;
-        @media screen and (min-width: 320px) and (max-width: 425px) {
+        @media screen and (min-width: 320px) and (max-width: 440px) {
           padding: 0px;
         }
       }
@@ -217,12 +217,14 @@
         font-size: 24px;
         line-height: 26px;
         font-weight: 500;
+        color: #FFFFFF;
         font-family: $dmSansFont;
       }
       .diffrents-para {
         font-size: 20px;
         line-height: 26px;
         font-weight: 500;
+        color: #C3C5AC;
         font-family: $regulerFont;
         @media screen and (min-width: 320px) and (max-width: 440px) {
           font-size: 16px;
@@ -230,13 +232,13 @@
       }
       .t-end {
         text-align: end;
-        @media screen and (min-width: 320px) and (max-width: 425px) {
+        @media screen and (min-width: 320px) and (max-width: 440px) {
           text-align: start;
         }
       }
       .t-start {
         text-align: start;
-        @media screen and (min-width: 320px) and (max-width: 425px) {
+        @media screen and (min-width: 320px) and (max-width: 440px) {
           text-align: start;
         }
       }
