@@ -4,7 +4,7 @@ import ContactUsPage from "../../component/application/ContactUs/Contactus";
 
 const ContactUsView = () => {
   return (
-    <Page title="About">
+    <Page>
       <ContactUsPage />
     </Page>
   );

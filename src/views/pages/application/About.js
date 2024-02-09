@@ -4,7 +4,7 @@ import AboutPage from "../../component/application/About/About";
 
 const AboutView = () => {
   return (
-    <Page title="About">
+    <Page>
       <AboutPage />
     </Page>
   );

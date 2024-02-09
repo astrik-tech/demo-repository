@@ -4,7 +4,7 @@ import HomePage from "../../component/application/Home/Home";
 
 const HomeView = () => {
   return (
-    <Page title="About">
+    <Page>
       <HomePage />
     </Page>
   );
