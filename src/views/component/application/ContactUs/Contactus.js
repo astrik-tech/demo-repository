@@ -5,6 +5,7 @@ import logo from "../../../../assets/images/contact_logo.svg";
 import light from "../../../../assets/images/light-img.svg";
 import "./contact.scss";
 import DialogBox from "../../UI/dialogBox";
+import emailjs from '@emailjs/browser';
 
 const ContactUsPage = () => {
   const [name, setName] = useState("");
@@ -44,8 +45,76 @@ const ContactUsPage = () => {
       return;
     }
 
+    // let message = "\nNew message from " + email + "\n"
+    // if(name && name != ''){
+    //   message += '\n Name : '+ name
+    // }
+    // if(email && email != ''){
+    //   message += '\n Email : '+ email
+    // }
+    // if(phoneNumber && phoneNumber != ''){
+    //   message += '\n Ph. Number : '+ phoneNumber
+    // } 
+    // if(discussionSubject && discussionSubject != ''){
+    //   message += '\n Subject : '+ discussionSubject
+    // } 
+
+
+    // var settings = {
+    //   "crossDomain": true,
+    //   "url": "https://api.twilio.com/2010-04-01/Accounts/AC48e9bec02c2df9d512f6c3b485402b57/Messages.json",
+    //   "method": "POST",
+    //   "headers": {
+    //     "Content-Type": "application/x-www-form-urlencoded",
+    //     "Authorization": "Basic "+ btoa('AC48e9bec02c2df9d512f6c3b485402b57' + ':' + "ae93d86fb3aaa455fb7c4c6e59b04b4e"),
+    //   },
+    //   "body": new URLSearchParams({
+    //     From: "+16592465721",
+    //     To: "+917567993550",
+    //     Body: message
+    //   })
+    // }
+
+    // console.log("setting", settings);
+    // fetch(settings.url, {
+    //   method: settings.method,
+    //   headers: settings.headers,
+    //   body: settings.body
+    // })
+    // .then(response => {
+    //   if (!response.ok) {
+    //     throw new Error('Network response was not ok');
+    //   }
+    //   return response.json();
+    // })
+    // .then(data => {
+    //   // console.log(data);
+    //   setOpenDialog(true);
+    // })
+    // .catch(error => {
+    //   console.error('There was an error!', error);
+    // });
+
+    let templateData = {
+      from_name: name,
+      from_no: phoneNumber,
+      from_email: email,
+      message: discussionSubject
+    }
+
+    emailjs.send(process.env.REACT_APP_EMAILJS_SERVICE_ID, process.env.REACT_APP_EMAILJS_TEMPLATE_ID, templateData, {
+      publicKey: process.env.REACT_APP_EMAILJS_PUBLIC_KEY,
+    }).then(
+      function (response) {
+        console.log('SUCCESS!', response.status, response.text);
+        setOpenDialog(true);
+      },
+      function (err) {
+        console.log('FAILED...', err);
+      },
+    );
+
     setFieldErrors({});
-    setOpenDialog(true);
     setName("");
     setEmail("");
     setPhoneNumber("");
@@ -189,9 +258,9 @@ const ContactUsPage = () => {
                           discussionSubject: "",
                         }));
                       }}
-                      // onKeyDown={(e) => {
-                      //   if (e.key === "Enter") handleEnterPress();
-                      // }}
+                    // onKeyDown={(e) => {
+                    //   if (e.key === "Enter") handleEnterPress();
+                    // }}
                     />
                     {fieldErrors.discussionSubject && (
                       <Typography className="error-message mt-35">
