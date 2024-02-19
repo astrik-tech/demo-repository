@@ -1,0 +1,234 @@
+{
+  "auth": {
+    "welcome_to": "Welcome to",
+    "astrik": "ASTRIK",
+    "we_define": "We define",
+    "the_future": "the future.",
+    "we_define_the_future": "We define the future.",
+    "we_build_software": "We build software solutions that empower businesses to thrive. Our customer-centric approach and proven technology expertise help us deliver high-performance, scalable applications that drive results for our clients.",
+    "got_an_idea": "Got an Idea? Jump in!",
+    "lets_create_something_cool": "Let’s Create Something Cool!",
+    "our_process_title": "Our Process",
+    "our_process_content": "At <span class='text-font-astrik'>ASTRIK</span>, we have fine-tuned our approach to deliver exceptional results for our clients. Our methodology centers around a deep understanding of our clients' needs, paired with a continuous drive to innovate. From the initial consultation to deployment, we prioritize collaboration, agility, and quality to deliver tailored solutions that exceed expectations.",
+    "what_do_we_do": "What do we do?",
+    "learn_more": "Learn <span class='more-text text-pointer'>more.</span>",
+    "what_do_we_do_content": "We deliver innovative, impactful solutions for your business needs, from tech to design to consulting. Let's collaborate and create something incredible together!",
+    "all_projects": "All Projects",
+    "all_projects_content": "Our portfolio showcases a range of stunning, innovative projects that exemplify our creativity, expertise, and attention to detail. Each project is a unique blend of thoughtful design, cutting-edge technology, and flawless execution, and every one is a testament to our passion for delivering exceptional results. Come see for yourself what makes our work truly stand out.",
+    "lets_work_together": "Lets Work Together!",
+    "who_are_we": "Who are we?",
+    "who_are_we_content": "We are a dynamic and innovative company, passionate about delivering exceptional results for our clients. Driven by our core values of integrity, creativity, and excellence, we have a strong track record of success in our industry. Our team of highly skilled professionals is committed to providing exceptional service and customized solutions to meet the unique needs of each client. At our company, we believe in building strong, long-lasting partnerships and delivering value that exceeds expectations. That's who we are - a company that puts people first and delivers results that speak for themselves.",
+    "driven_by_passion_delivering_excellence": "Driven by Passion, Delivering Excellence",
+    "what_makes_us_different": "What makes Us Different?",
+    "what_makes_us_different_content": "Our unique blend of expertise, innovation, and dedication sets us apart. We have a deep understanding of our industry and the needs of our customers, which enables us to provide customized solutions that drive tangible results. We're constantly pushing the boundaries of what's possible, leveraging cutting-edge technology and out-of-the-box thinking to deliver exceptional value and a competitive edge. Simply put, we're a game-changer in our field.",
+    "inclusive": "Inclusive",
+    "inclusive_content": "We embrace diversity and welcome all with open arms, creating a culture of belonging.",
+    "purpose_driven": "Purpose-driven",
+    "purpose_driven_content": "We're driven by a clear sense of purpose and a desire to make a positive difference in the world.",
+    "agile": "Agile",
+    "agile_content": "We're flexible and adaptable, able to pivot quickly and stay ahead of the curve."
+  },
+  "projects": [
+    {
+      "heading": "Cloudnation",
+      "title": "WEB APP ",
+      "info": "Cloudnation is a Platform-as-a-Service (PaaS) cloud-based service that automates deployment and infrastructure management. Our focus is on simplicity, ensuring a stress-free experience in handling cloud infrastructure, allowing businesses to concentrate on growth rather than infrastructure management.",
+      "image": "CloudNationCover"
+    },
+    {
+      "heading": "InstaTickets",
+      "title": "WEB APP ",
+      "info": "Say goodbye to long queues and hello to hassle-free ticket booking for movies, operas, concerts, and more. With a delightful and user-friendly interface, InstaTickets brings joy and excitement to your fingertips. Get ready to dive into a world of entertainment with just a few taps. From blockbuster movies to show-stopping performances, InstaTickets is your go-to companion for all things fun and fabulous!",
+      "image": "InstaticketProject"
+    },
+    {
+      "heading": "CRM",
+      "title": "WEB APP & MOBILE APP",
+      "info": "Fungataua's CRM (Customer Relationship Management) project aims to enhance the company's customer interactions and streamline business processes. The CRM system will centralize customer data, enabling Fungataua to manage relationships more effectively, analyze customer preferences, and tailor their services accordingly. With features such as contact management, sales automation, and customer support tools, Fungataua's CRM project seeks to improve overall customer satisfaction, increase sales efficiency, and foster long-term client loyalty. The implementation of this CRM solution is poised to strengthen Fungataua's ability to understand and meet customer needs while optimizing internal workflows for better business outcomes.",
+      "image": "Project2"
+    },
+    {
+      "heading": "Vosupport.ai",
+      "title": "WEB APP ",
+      "info": "We're proud to have developed a game-changing AI-based Support Calling system for our client. Our project seamlessly integrates with their support module, emulating the capabilities of a live support representative. The impact has been remarkable – a 70-80% reduction in call volumes to customer care, allowing our client to optimize their resources and respond to customer queries more efficiently. Our solution has not only saved them valuable time but has also elevated their customer support to new levels. It's gratifying to see our technology in action, making a real difference for our client and enhancing their customer service experience.",
+      "image": "Project3"
+    },
+    {
+      "heading": "ERP",
+      "title": "WEB APP",
+      "info": "The ERP (Enterprise Resource Planning) project for the Qatar-based company aims to integrate and streamline various business processes across departments, providing a comprehensive solution to enhance overall efficiency. This ERP system will encompass modules for finance, human resources, supply chain, and customer relationship management, allowing the company to manage resources, track transactions, and improve decision-making through real-time data analysis. With a focus on scalability and adaptability to Qatar's specific business environment, the ERP implementation will enable the company to achieve better visibility into its operations, reduce manual work, and optimize workflows for increased productivity. The ultimate goal is to facilitate informed decision-making, enhance collaboration among different departments, and contribute to the company's growth and competitiveness in the Qatari market.",
+      "image": "Project4"
+    },
+    {
+      "heading": "Roof Visualizer",
+      "title": "WEB APP ",
+      "info": "The roof visualizer project, designed for a New Zealand-based roofing company, leverages AI technology to revolutionize the customer experience in choosing roofing solutions. Using advanced image recognition algorithms, the system can accurately detect existing roofs in photos submitted by users and seamlessly replace them with customized roof options. This innovative tool not only allows customers to visualize different roofing styles on their own homes but also streamlines the decision-making process by providing a realistic preview of how the chosen roof will look. The AI-driven roof visualizer enhances customer engagement, expedites the selection process, and empowers clients to make informed decisions tailored to their preferences, thereby contributing to increased customer satisfaction and potentially boosting sales for the roofing company.",
+      "image": "Project1"
+    },
+    {
+      "heading": "ChotaDhobi",
+      "title": " MOBILE APP",
+      "info": "The ChotaDhobi project introduces a seamless and efficient solution to laundry services through a user-friendly mobile application. Customers can easily submit their laundry requests via the app, track the status of their clothes in real-time, and receive notifications upon completion. The system is equipped with an intuitive interface, allowing users to customize their preferences and streamline the laundry process. On the administrative side, the laundry shop gains control through a dedicated app, facilitating order management, inventory tracking, and communication with customers. This automation not only enhances customer convenience by offering a digital platform for laundry services but also optimizes operational workflows for the laundry shop. The ChotaDhobi app ultimately provides a modern, efficient, and user-centric approach to laundry management, benefitting both customers and the laundry service providers.",
+      "image": "ChotaDhobiCover"
+    },
+    {
+      "heading": "DropTaxi",
+      "title": "WEB APP & MOBILE APP",
+      "info": "DropTaxi's website introduces a user-friendly platform for convenient and efficient cab booking services. Users can easily access the website to book taxis, specifying their location, destination, and preferred time. The platform provides real-time availability of cabs, allowing customers to choose from a fleet of vehicles based on their preferences and requirements. The website is designed with a secure and straightforward payment system, ensuring a seamless booking experience. With features such as live tracking, booking history, and fare estimates, DropTaxi's website enhances customer satisfaction by providing transparency and reliability in the taxi booking process. The user-centric design aims to simplify the entire experience, making it accessible for a diverse range of customers seeking reliable transportation services.",
+      "image": "Project3"
+    },
+    {
+      "heading": "Certificate Verification",
+      "title": "WEB APP ",
+      "info": "Introducing our cutting-edge Certificate Verification and Distribution SDK, a seamlessly integrable solution for any online portal. Our flexible SDK ensures hassle-free implementation, allowing organizations to effortlessly verify and distribute certificates to participants. With user-friendly features and robust security measures, our system guarantees a streamlined and efficient process. Customizable to suit unique needs, the SDK supports various certificate formats and ensures a user-centric experience. Empower your platform with our solution to authenticate credentials swiftly, providing participants with credible certifications. Elevate the trustworthiness of your services and enhance user satisfaction with our innovative Certificate Verification and Distribution SDK – the epitome of simplicity and reliability for your organization.",
+      "image": "Project4"
+    },
+    {
+      "heading": "Stock Tracker",
+      "title": "WEB APP ",
+      "info": "a comprehensive solution tailored for our esteemed client in the USA. This user-friendly platform enables seamless tracking and advanced analysis of stock data, offering a plethora of features for investors. With real-time updates and intuitive interfaces, users can monitor stocks, conduct in-depth analyses, and access a range of stock-related features. Our application empowers investors with timely insights, customizable alerts, and a user-centric design for a superior trading experience. From robust data tracking to personalized portfolio management, this application is designed to meet the diverse needs of stock enthusiasts. Elevate your investment journey with our Stock Tracker – your gateway to efficient and informed stock market decisions.",
+      "image": "Project1"
+    },
+    {
+      "heading": "Cryptsend",
+      "title": "WEB APP ",
+      "info": "Introducing CryptSend, our innovative application for secure file transfers within and beyond your organization. With a state-of-the-art encryption algorithm and no database dependencies, CryptSend ensures end-to-end security for seamless file sharing. Enjoy peace of mind as sensitive data travels securely both internally and externally, safeguarded by robust encryption measures. This user-friendly solution prioritizes privacy, providing a secure channel for confidential information without compromising on efficiency. CryptSend's intuitive interface and streamlined process make it an indispensable tool for organizations prioritizing data integrity. Experience the next level of secure file sharing with CryptSend – where cutting-edge encryption meets effortless usability.",
+      "image": "Project2"
+    },
+    {
+      "heading": "Partuma Booking",
+      "title": "WEB APP & MOBILE APP",
+      "info": "Introducing Partuma, your go-to hotel booking website for a seamless and delightful travel experience. With a user-friendly interface, Partuma allows users to effortlessly browse, compare, and book hotels worldwide. The platform offers a diverse range of accommodations to suit various preferences and budgets. Its intuitive design ensures easy navigation, enabling users to find the perfect stay with just a few clicks. Partuma also features secure payment options, real-time availability updates, and personalized recommendations, enhancing the overall booking process. Whether for business or leisure, Partuma simplifies the hotel booking journey, ensuring travelers can focus on creating memorable experiences. Elevate your travel plans with Partuma – your gateway to hassle-free hotel reservations.",
+      "image": "Project3"
+    }
+  ],
+  "whatToDoList": [
+    {
+      "id": 1,
+      "image": "webDev",
+      "subText": "Unleashing the magic of code to shape immersive digital experiences, one pixel at a time.",
+      "title": "Web Development",
+      "icon": "webDevService",
+      "gridColumn": "span 4"
+    },
+    {
+      "id": 2,
+      "image": "appDev",
+      "subText": "Architecting innovative app solutions that redefine user experiences and drive business success.",
+      "title": "App Development",
+      "icon": "webDevService",
+      "gridColumn": "span 4"
+    },
+    {
+      "id": 3,
+      "image": "webDev",
+      "subText": "Elevating user experiences through intuitive design and seamless interactions, our UI/UX solutions blend form and function to create digital harmony.",
+      "title": "UI/UX Development",
+      "icon": "webDevService",
+      "gridColumn": "span 4"
+    },
+    {
+      "id": 7,
+      "gridColumn": "span 2"
+    },
+    {
+      "id": 4,
+      "image": "aiMlProduct",
+      "subText": "Transforming data into actionable insights, our AI/ML products redefine possibilities in decision-making and efficiency, one algorithm at a time.",
+      "title": "AI/ML Products",
+      "icon": "aiMiService",
+      "gridColumn": "span 4"
+    },
+    {
+      "id": 5,
+      "image": "cloudServiceLogo",
+      "subText": "Unlocking the digital sky's power to securely store, scale, and elevate your business to new horizons.",
+      "title": "Cloud Services",
+      "icon": "cloudService",
+      "gridColumn": "span 4"
+    },
+    {
+      "id": 6,
+      "gridColumn": "span 2"
+    }
+  ],
+  "ourProcess": [
+    {
+      "id": 1,
+      "title": "Explore & Understand"
+    },
+    {
+      "id": 2,
+      "title": "Create & Develop"
+    },
+    {
+      "id": 3,
+      "title": "Refine & Reflect"
+    },
+    {
+      "id": 4,
+      "title": "Launch & Support"
+    },
+    {
+      "id": 5,
+      "title": "Thrive & Adapt"
+    }
+  ],
+  "peopleThinkData": [
+    {
+      "id": 1,
+      "name": "Alex M.",
+      "dp": "sarahhDp",
+      "dec": "The CRM system exceeded expectations, offering a comprehensive solution for customer management. Its intuitive interface and robust features streamlined our processes, making client interactions more efficient. A definite game-changer for enhancing customer relationships."
+    },
+    {
+      "id": 2,
+      "name": "Michael",
+      "dp": "adithDp",
+      "dec": "Our experience with the ERP system was incredibly positive. It seamlessly integrated various organizational tasks, significantly improving overall operational efficiency. The system's adaptability and scalability make it a valuable asset for any growing business"
+    },
+    {
+      "id": 3,
+      "name": "Erik",
+      "dp": "michaelhDp",
+      "dec": "The roof visualizer project showcased innovation and potential. While there's room for improvement in rendering quality, the unique concept captured our interest. With further enhancements, this project could become an invaluable tool in the roofing industry."
+    },
+    {
+      "id": 4,
+      "name": "Harsh K.",
+      "dp": "lisaDp",
+      "dec": "ChotaDhobi's mobile app transformed our laundry experience. The app's seamless functionality, coupled with real-time tracking and personalized preferences, made laundry management convenient. A modern and efficient approach that truly benefits both customers and service providers."
+    },
+    {
+      "id": 5,
+      "name": "Matteo Dubois",
+      "dp": "lisaDp",
+      "dec": "The UI/UX project is awesome! It's got a sleek look, and using it is mostly a breeze. Occasionally, finding things can be a tad confusing, but overall, it's a great experience. A few tweaks, and it'll be perfect! "
+    },
+    {
+      "id": 6,
+      "name": "Zanele Nkosi",
+      "dp": "lisaDp",
+      "dec": "The hotel booking website provided a hassle-free and visually appealing booking experience. The simple yet effective design, coupled with a swift confirmation process, made our hotel reservations a breeze. Highly recommended for its user-friendly interface. "
+    },
+    {
+      "id": 7,
+      "name": "Michael Davis",
+      "username": "@MikeSales",
+      "dp": "lisaDp",
+      "dec": "Working with XYZ has been a game-changer for our business. Their expertise and professionalism were unmatched."
+    },
+    {
+      "id": 8,
+      "name": "Lisa Anderson",
+      "dp": "lisaDp",
+      "dec": "XYZ helped us take our product to the next level."
+    },
+    {
+      "id": 9,
+      "name": "New Person",
+      "dp": "defaultDp",
+      "dec": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed ac efficitur turpis, vel euismod libero. In hac habitasse platea dictumst."
+    }
+  ]
+}
