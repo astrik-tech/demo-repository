@@ -112,7 +112,7 @@ const Footer = () => {
               <p className="press-enter-text" onClick={handlePressEnter}>
                 Press <span className="enter-underline-text">ENTER</span>
               </p>
-            </Box>
+            </Box> 
           </Box>
           <Divider className="divider" style={{ backgroundColor: "cream" }} />
           <Box className="footer-second-sec">
