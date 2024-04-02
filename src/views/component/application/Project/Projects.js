@@ -240,7 +240,7 @@ export default ProjectsPage;
 //     title: "WEB APP & MOBILE APP",
 //     info: "Introducing our cutting-edge Certificate Verification and Distribution SDK, a seamlessly integrable solution for any online portal. Our flexible SDK ensures hassle-free implementation, allowing organizations to effortlessly verify and distribute certificates to participants. With user-friendly features and robust security measures, our system guarantees a streamlined and efficient process. Customizable to suit unique needs, the SDK supports various certificate formats and ensures a user-centric experience. Empower your platform with our solution to authenticate credentials swiftly, providing participants with credible certifications. Elevate the trustworthiness of your services and enhance user satisfaction with our innovative Certificate Verification and Distribution SDK – the epitome of simplicity and reliability for your organization.",
 //     image: require("../../../../assets/images/project4.svg").default,
-//   },
+//   }, 
 //   {
 //     heading: "Stock Tracker",
 //     title: "WEB APP & MOBILE APP",
