@@ -46,10 +46,10 @@ const Footer = () => {
       <Box className="t-pointer">
         <Box
           className={`${isContactRoute || isAboutRoute || isProjectsRoute
-              ? "footer-main-container"
-              : isHomeRoute
-                ? "footer-main-container-blur"
-                : ""
+            ? "footer-main-container"
+            : isHomeRoute
+              ? "footer-main-container-blur"
+              : ""
             }`}
         >
           <Box className="footer-first-sec">
@@ -58,9 +58,9 @@ const Footer = () => {
                 <img className="astrik-img" src={star} alt="" />
                 <span className="astrik-title-text">Astrik</span>
               </Box>
-              <p className="astrik-add-text">
-                Param row house,Surat, Gujarat, India
-              </p>
+              <p className="astrik-add-text">Offices:-</p>
+              <p className="astrik-add-text">India - Ahmedabad, Gujarat</p>
+              <p className="astrik-add-text">New Zealand - Manukau, Auckland</p>
               {/* <p className="astrik-email-text">astrik1234@gmail.com</p> */}
             </Box>
             <Box className="footer-first-sub-sec">
@@ -93,9 +93,9 @@ const Footer = () => {
               </Box>
               <Box>
                 <p className="footer-head-text">Contact Us</p>
-                <p className="footer-para-text ">sales@astrik.tech
-                </p>
+                <p className="footer-para-text "><a href="mailto:sales@astrik.tech">sales@astrik.tech</a></p>
                 <p className="footer-para-text ">8866190761</p>
+                <p className="footer-para-text ">0800 659 692</p>
               </Box>
             </Box>
             <Box>
