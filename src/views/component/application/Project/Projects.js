@@ -2,26 +2,26 @@ import React, { useEffect, useRef, useContext, useState } from "react";
 import { IntlContext } from "../../../../App";
 import { Box, Divider, Typography } from "@mui/material";
 // import Vector from "../../../../assets/images/arrow.svg";
-// import CloudNationCover from "../../../../assets/images/cloudnation_covers_border.png";
+import CloudNationCover from "../../../../assets/images/cloudnation_covers_border.png";
 // import ChotaDhobiCover from "../../../../assets/images/chotadhobicovers_border.png";
-// import InstaticketProject from "../../../../assets/images/instaticket_projects_border.png";
+import InstaticketProject from "../../../../assets/images/instaticket_projects_border.png";
 import Footer from "../../UI/footer";
 import CustomPagination from "../../UI/pagination";
 import "./projects.scss";
 
 const Projects = [
-  // {
-  //   heading: "Cloudnation",
-  //   title: "WEB APP ",
-  //   info: "Cloudnation is a Platform-as-a-Service (PaaS) cloud-based service that automates deployment and infrastructure management. Our focus is on simplicity, ensuring a stress-free experience in handling cloud infrastructure, allowing businesses to concentrate on growth rather than infrastructure management.",
-  //   image: CloudNationCover,
-  // },
-  // {
-  //   heading: "InstaTickets",
-  //   title: "WEB APP ",
-  //   info: "Say goodbye to long queues and hello to hassle-free ticket booking for movies, operas, concerts, and more. With a delightful and user-friendly interface, InstaTickets brings joy and excitement to your fingertips. Get ready to dive into a world of entertainment with just a few taps. From blockbuster movies to show-stopping performances, InstaTickets is your go-to companion for all things fun and fabulous!",
-  //   image: InstaticketProject,
-  // },
+  {
+    heading: "Cloudnation",
+    title: "WEB APP ",
+    info: "Cloudnation is a Platform-as-a-Service (PaaS) cloud-based service that automates deployment and infrastructure management. Our focus is on simplicity, ensuring a stress-free experience in handling cloud infrastructure, allowing businesses to concentrate on growth rather than infrastructure management.",
+    image: CloudNationCover,
+  },
+  {
+    heading: "InstaTickets",
+    title: "WEB APP ",
+    info: "Say goodbye to long queues and hello to hassle-free ticket booking for movies, operas, concerts, and more. With a delightful and user-friendly interface, InstaTickets brings joy and excitement to your fingertips. Get ready to dive into a world of entertainment with just a few taps. From blockbuster movies to show-stopping performances, InstaTickets is your go-to companion for all things fun and fabulous!",
+    image: InstaticketProject,
+  },
   {
     heading: "CRM",
     title: "WEB APP & MOBILE APP",

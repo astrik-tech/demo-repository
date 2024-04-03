@@ -112,7 +112,7 @@ const Footer = () => {
               <p className="press-enter-text" onClick={handlePressEnter}>
                 Press <span className="enter-underline-text">ENTER</span>
               </p>
-            </Box> 
+            </Box>
           </Box>
           <Divider className="divider" style={{ backgroundColor: "cream" }} />
           <Box className="footer-second-sec">
@@ -135,9 +135,11 @@ const Footer = () => {
               <p className="astrik-policy-text">Security</p>
             </Box>
             <Box className="social-media-icons">
-              <img style={{ paddingRight: "15px" }} src={twitter} alt="" />
-              <img style={{ paddingRight: "15px" }} src={linkdin} alt="" />
-              <img src={github} alt="" />
+              {/* <img style={{ paddingRight: "15px" }} src={twitter} alt="" /> */}
+              <a href="https://www.linkedin.com/company/astrik-tech" target="_blank">
+                <img style={{ paddingRight: "15px" }} src={linkdin} alt="" />
+              </a>
+              {/* <img src={github} alt="" /> */}
             </Box>
           </Box>
 
