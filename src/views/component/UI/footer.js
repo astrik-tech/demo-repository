@@ -93,9 +93,8 @@ const Footer = () => {
               </Box>
               <Box>
                 <p className="footer-head-text">Contact Us</p>
-                <p className="footer-para-text "><a href="mailto:sales@astrik.tech">sales@astrik.tech</a></p>
+                <p className="footer-para-text "><a href="mailto:sales@astrik.dev">sales@astrik.dev</a></p>
                 <p className="footer-para-text ">8866190761</p>
-                <p className="footer-para-text ">0800 659 692</p>
               </Box>
             </Box>
             <Box>
@@ -117,7 +116,7 @@ const Footer = () => {
           <Divider className="divider" style={{ backgroundColor: "cream" }} />
           <Box className="footer-second-sec">
             <Box>
-              <p className="astrik-copy-right-text">© Astrik 2024</p>
+              <p className="astrik-copy-right-text">© Astrik {new Date().getFullYear()}</p>
             </Box>
             <Box className="astrik-policy-sec">
               <p className="astrik-policy-text">
@@ -136,7 +135,7 @@ const Footer = () => {
             </Box>
             <Box className="social-media-icons">
               {/* <img style={{ paddingRight: "15px" }} src={twitter} alt="" /> */}
-              <a href="https://www.linkedin.com/company/astrik-tech" target="_blank">
+              <a href="https://www.linkedin.com/company/astrik-dev/?viewAsMember=true" target="_blank">
                 <img style={{ paddingRight: "15px" }} src={linkdin} alt="" />
               </a>
               {/* <img src={github} alt="" /> */}
