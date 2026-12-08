@@ -1,9 +1,7 @@
 import React, { useState } from "react";
 import { Box, Divider, TextField } from "@mui/material";
-import twitter from "../../../assets/images/uil_twitter.svg";
 import linkdin from "../../../assets/images/uil_linkedin.svg";
 import dot from "../../../assets/images/dot.svg";
-import github from "../../../assets/images/uil_github.svg";
 import star from "../../../assets/images/star.svg";
 import "./footer.scss";
 import { useLocation } from "react-router-dom";
@@ -135,7 +133,7 @@ const Footer = () => {
             </Box>
             <Box className="social-media-icons">
               {/* <img style={{ paddingRight: "15px" }} src={twitter} alt="" /> */}
-              <a href="https://www.linkedin.com/company/astrik-dev/?viewAsMember=true" target="_blank">
+              <a href="https://www.linkedin.com/company/astrik-dev/?viewAsMember=true" target="_blank" rel="noreferrer">
                 <img style={{ paddingRight: "15px" }} src={linkdin} alt="" />
               </a>
               {/* <img src={github} alt="" /> */}
